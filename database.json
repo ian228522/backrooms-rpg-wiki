@@ -1,19 +1,3887 @@
 {
   "tutorial": [],
-  "floors": [],
-  "items": [],
+  "floors": [
+    {
+      "id": "mxaehjoikpqff",
+      "code": "0",
+      "name": "大廳",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": [
+        {
+          "code": "1",
+          "name": "停車場",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "188",
+          "name": "窗之中庭",
+          "event": "牆上的窗戶",
+          "eventId": "mxav61gcjell9",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxaehw9j5011i",
+      "code": "1",
+      "name": "停車場",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": [
+        {
+          "code": "2",
+          "name": "管道夢境",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxav88ejqnp37",
+      "code": "188",
+      "name": "窗之中庭",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": []
+    },
+    {
+      "id": "mxavanr5n1hlg",
+      "code": "Level. LX",
+      "name": "盡力彌補",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": [
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxawpc828p252",
+      "code": "757",
+      "name": "櫻花不說謊",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxawqbaohyo42",
+      "code": "0.01",
+      "name": "出口？",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6f8fetzxh1",
+      "code": "0.02",
+      "name": "空虛恐懼",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6fkolg0ond",
+      "code": "0.1",
+      "name": "深層空虛",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6g7c20ewep",
+      "code": "0.11",
+      "name": "水損",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6ipovhfspg",
+      "code": "14.2",
+      "name": "下班之後",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6ixf4vmpyv",
+      "code": "37 ",
+      "name": "崇高",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6j6yx7vnds",
+      "code": "499",
+      "name": "無盡的保齡球館",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6jjnm21cij",
+      "code": "611",
+      "name": "恐變症",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6jz3ypdnx2",
+      "code": "樞紐",
+      "name": "The Hub",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6kdlwbdn3d",
+      "code": "2",
+      "name": "管道夢境",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6kmlhdzmh6",
+      "code": "3",
+      "name": "發電站",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6kvev103zb",
+      "code": "4.3",
+      "name": "辦公隔間",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6l5b0haqmh",
+      "code": "5",
+      "name": "恐怖旅館",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6mvyqspf1s",
+      "code": "6",
+      "name": "熄燈",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6n7qw7b0p4",
+      "code": "0.2",
+      "name": "欠繳的帳單",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6nfwjhpnxd",
+      "code": "0.22",
+      "name": "全面翻修",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6noza0qohu",
+      "code": "0.41",
+      "name": "病",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6nzrzzyd84",
+      "code": "0.5",
+      "name": "混沌結構",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6oczeqg8d4",
+      "code": "0.66",
+      "name": "冰冷的大廳",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6olqo82wch",
+      "code": "0.7",
+      "name": "幽閉恐懼",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6ort3kty3j",
+      "code": "0.8",
+      "name": "淹沒",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb6p5c60971z",
+      "code": "0.99",
+      "name": "更深的區域",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb726ene0vrw",
+      "code": "595",
+      "name": "OS-95 綠洲",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "9",
+          "name": "黑暗郊區",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "154",
+          "name": "霓虹車站",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "499",
+          "name": "下一站",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "369",
+          "name": "晴朗預報",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "947",
+          "name": "失落的療養院",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": [
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "1",
+          "name": "停車場",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "2",
+          "name": "管道夢境",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "9",
+          "name": "黑暗郊區",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxb72ykapr4ky",
+      "code": "4",
+      "name": "廢棄辦公室",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb74dz3smcyn",
+      "code": "399",
+      "name": "霓虹天堂",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb74ugw04l9n",
+      "code": "143",
+      "name": "藝術家的奢華",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb75ja4fxe3i",
+      "code": "終點",
+      "name": "The End",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxb7d2q0n6tlc",
+      "code": "10",
+      "name": "豐收麥田",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "5.1",
+          "name": "避暑勝地",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "7.5",
+          "name": "碼頭",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "8.1",
+          "name": "對稱洞窟",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "9.1",
+          "name": "遠離家鄉",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10.1",
+          "name": "過度的超現實",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10.4",
+          "name": "麥田的盡頭",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "21",
+          "name": "編號的門",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "25",
+          "name": "故障中",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "28",
+          "name": "閣樓",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "31",
+          "name": "溜冰場",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "36",
+          "name": "荒涼的航廈",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "352",
+          "name": "記憶裡的盛夏",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10.4",
+          "name": "收成季",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "9.99",
+          "name": "暴風雨郊區",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "757",
+          "name": "櫻花不說謊",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "941",
+          "name": "節日氣氛",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": [
+        {
+          "code": "7",
+          "name": "深海恐懼",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxb89ozlxa0hf",
+      "code": "9",
+      "name": "黑暗郊區",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "188",
+          "name": "窗之中庭",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": []
+    },
+    {
+      "id": "mxbze80s7hxht",
+      "code": "1",
+      "name": "停電的樓上",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzerbpfnv3v",
+      "code": "1.01",
+      "name": "地下室",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzg6qp4hdyn",
+      "code": "5.1",
+      "name": "避暑聖地",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzgie7ez160",
+      "code": "7",
+      "name": "深海恐懼",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzguwn2uwzj",
+      "code": "8",
+      "name": "洞穴系統",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzh5p2b9me3",
+      "code": "11",
+      "name": "水泥叢林",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "4.3",
+          "name": "辦公隔間",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "8.1",
+          "name": "對稱洞窟",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "9.99",
+          "name": "暴風雨郊區",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10.4",
+          "name": "收成季",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "11.6",
+          "name": "紅綠燈",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "14.2",
+          "name": "下班之後",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "21",
+          "name": "編號的門",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "34",
+          "name": "下水道",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "36",
+          "name": "荒涼的航廈",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "37.2",
+          "name": "陽光泳池",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "42",
+          "name": "超現實連續體",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "63",
+          "name": "平靜之雲",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "69",
+          "name": "希爾伯特旅館",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "84",
+          "name": "千篇一律的天際線",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "154",
+          "name": "霓虹車站",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "159",
+          "name": "峇里島轉機",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "499",
+          "name": "無盡的保齡球館",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "595",
+          "name": "OS-95 綠洲",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "806",
+          "name": "回到學校",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "Level Fun",
+          "name": "派對",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "214",
+          "name": "MeJo 火鍋宮",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "109",
+          "name": "噪音污染",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "411",
+          "name": "公車總站",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": [
+        {
+          "code": "2",
+          "name": "管道夢境",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "10.4",
+          "name": "收成季",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "11.3",
+          "name": "天際樓群",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "11.6",
+          "name": "紅綠燈",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "69",
+          "name": "希爾伯特旅館",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "21",
+          "name": "編號的門",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "83.1",
+          "name": "木槿之丘",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "84",
+          "name": "千篇一律的天際線",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "352",
+          "name": "記憶裡的盛夏",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "411",
+          "name": "公車總站",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "Level Fun",
+          "name": "派對",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "聖劍與因果之地",
+          "name": "砍特瑞雷大陸",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxbzi2qysq891",
+      "code": "941",
+      "name": "節日氣氛",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzigbz7nyxx",
+      "code": "955",
+      "name": "搬家日",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzjf2zpwts0",
+      "code": "The Fragmentation ",
+      "name": "碎片化",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzk3muwnk78",
+      "code": "The Void",
+      "name": "虛空",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzm9ng0ouze",
+      "code": "Level. !",
+      "name": "快跑",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzmm50qi9a5",
+      "code": "Level Fun",
+      "name": "派對",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbznaxbc6hyo",
+      "code": "The Worst Fate",
+      "name": "最糟的命運",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbznsji2uona",
+      "code": "聖劍與因果之地",
+      "name": "砍特瑞雷大陸",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzolby8qsn7",
+      "code": "Silent Horizon ",
+      "name": "寂靜的地平線",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzoxmr5d6fo",
+      "code": "1000",
+      "name": "永遠到不了的地方",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzpczu8wi78",
+      "code": "995",
+      "name": "因果之地遊樂園",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzrhykmxjty",
+      "code": "806",
+      "name": "回到學校",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzru1onqvfx",
+      "code": "777",
+      "name": "幻覺",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzs1oi3cznx",
+      "code": "770",
+      "name": "黑光醫院",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzsgwinlwjw",
+      "code": "747",
+      "name": "無盡的航班",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzusgk8yc5h",
+      "code": "666.6",
+      "name": "墨染血祭",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzv67po4vw2",
+      "code": "666",
+      "name": "不全是血紅",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzvntmwdb5i",
+      "code": "7.5",
+      "name": "碼頭",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzvxu66yd2t",
+      "code": "7.77",
+      "name": "亞特蘭提斯",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzw9s7xm7cw",
+      "code": "8.1",
+      "name": "對稱洞窟",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzwor60knok",
+      "code": "9.1",
+      "name": "遠離家鄉",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzwyw3lv4mh",
+      "code": "9.31",
+      "name": "不給糖就搗蛋！",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzx9nifcjdj",
+      "code": "9.9",
+      "name": "樹蔭底下",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzxlv78x3lb",
+      "code": "9.99",
+      "name": "暴風雨郊區",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzymogkl6es",
+      "code": "10.1",
+      "name": "過度的超現實",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzyxlo56q7k",
+      "code": "10.4",
+      "name": "收成季",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzzn9ykavjk",
+      "code": "10.99",
+      "name": "燃燒的田野",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxbzzzrq8sgcm",
+      "code": "11.3",
+      "name": "天際樓群",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc007b1kj1ip",
+      "code": "11.6",
+      "name": "紅綠燈",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc00lrolxohh",
+      "code": "12",
+      "name": "血肉之屋",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc00ulc4fxzm",
+      "code": "13",
+      "name": "玻璃之狂",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc016ttblgcq",
+      "code": "14",
+      "name": "冷漠病院",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc01fqbtnxkc",
+      "code": "14.1",
+      "name": "兒童遊戲",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc01p3wmwzhe",
+      "code": "15",
+      "name": "未來感的走廊",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc02isqenmad",
+      "code": "16",
+      "name": "J • 巴瑞精神療養院",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0326m8wyov",
+      "code": "19",
+      "name": "深淵旅館",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc03els6599g",
+      "code": "20",
+      "name": "物資倉庫",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc03qzddz9il",
+      "code": "25",
+      "name": "故障中",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc041pdzddi8",
+      "code": "27",
+      "name": "木之荒蕪",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc04d25rlxaj",
+      "code": "28",
+      "name": "閣樓",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc04iim9ow4s",
+      "code": "34",
+      "name": "下水道",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc051jazdve7",
+      "code": "35",
+      "name": "第零天",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc05hjcn14hp",
+      "code": "36",
+      "name": "荒涼的航廈",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc05pg5gqpym",
+      "code": "37.1",
+      "name": "深水區",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc05z284i2xn",
+      "code": "37.2",
+      "name": "陽光泳池",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc068w2nbauk",
+      "code": "37.6",
+      "name": "真正的永恆",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc06lkk51cra",
+      "code": "40",
+      "name": "有害的衰敗",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc06t4tqmdo2",
+      "code": "41",
+      "name": "無盡的貪婪",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc078ijmqrpf",
+      "code": "42",
+      "name": "超現實連續體",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc07mpyqspj7",
+      "code": "43",
+      "name": "無題水族館",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc086xq309wg",
+      "code": "45",
+      "name": "異星森林",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc08fe84ayx4",
+      "code": "47",
+      "name": "問句危害？",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc08r1e2c9ru",
+      "code": "48",
+      "name": "不便利商店",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc09rigufklz",
+      "code": "51",
+      "name": "無限神殿",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0a5r0njqfr",
+      "code": "58",
+      "name": "不穩定的賣場",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0aexwkf1f5",
+      "code": "59",
+      "name": "商場之罪",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0bb17g61b7",
+      "code": "63",
+      "name": "平靜之雲",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0bit47kq9c",
+      "code": "68",
+      "name": "想想水費",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0c67vxrkeq",
+      "code": "79",
+      "name": "郊區的弦音",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0cmh5bncng",
+      "code": "83.1",
+      "name": "木槿之丘",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0cztpvg9i9",
+      "code": "84",
+      "name": "千篇一律的天際線",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0der1ww55e",
+      "code": "85",
+      "name": "舊時光的永恆",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0duj7pdz8h",
+      "code": "92",
+      "name": "長不大的孩子",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0e5nee5cel",
+      "code": "109",
+      "name": "噪音污染",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0ekfuva4pf",
+      "code": "142",
+      "name": "左手，藍色",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0f4us1zz4i",
+      "code": "150",
+      "name": "花開忘憂",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0fp3jhepdg",
+      "code": "154",
+      "name": "霓虹車站",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0gcfhxh9o7",
+      "code": "154.1",
+      "name": "破敗的月台",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0gwymjh4sf",
+      "code": "161",
+      "name": "阿帕拉契的荒涼",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0hf7xjjwhe",
+      "code": "161.1",
+      "name": "阿帕拉契渡假村",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0i8a470we1",
+      "code": "69",
+      "name": "希爾伯特旅館",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0jwhm8yz6m",
+      "code": "159",
+      "name": "峇里島轉機",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0knz77qof4",
+      "code": "194",
+      "name": "你來得太早了",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0kzakz9qfd",
+      "code": "197",
+      "name": "打烊的量販店",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0lklixgwh0",
+      "code": "214",
+      "name": "MeJo 火鍋宮",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "330",
+          "name": "溫水旅館",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": [
+        {
+          "code": "909",
+          "name": "最後的雪",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ]
+    },
+    {
+      "id": "mxc0lv7dab0cx",
+      "code": "241",
+      "name": "轉變之風",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0mh7mz2qqj",
+      "code": "330",
+      "name": "溫水旅館",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0n0nsqpbf7",
+      "code": "352",
+      "name": "記憶裡的盛夏",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0nla7j7i20",
+      "code": "361",
+      "name": "嘎吱作響的樓梯",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0ok4pi9dnq",
+      "code": "366",
+      "name": "最大飯店",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0oywprsezh",
+      "code": "398",
+      "name": "慘無人道的惡作劇",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0pjvtneee6",
+      "code": "399.1",
+      "name": "熄滅的天堂",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0q0lc5lxyw",
+      "code": "400",
+      "name": "星際邊疆與復古未來",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0qbzpm8woa",
+      "code": "411",
+      "name": "公車總站",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0qv9g6a6g2",
+      "code": "413",
+      "name": "流液夕落",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0re14i06w1",
+      "code": "487",
+      "name": "衛城遺跡",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0s5lp2deii",
+      "code": "627",
+      "name": "神之胃",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0sm2gej94w",
+      "code": "699",
+      "name": "蔚藍深淵",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0t02lmlvfu",
+      "code": "810",
+      "name": "單調的瘋狂",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxc0temfuwqmu",
+      "code": "909",
+      "name": "最後的雪",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    }
+  ],
+  "items": [
+    {
+      "id": "mxaek2dohk8k8",
+      "name": "杏仁水",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "0",
+      "sanity": "3",
+      "hunger": "0",
+      "thirst": "8",
+      "source": "",
+      "detail": "可以治療 [[statuses:mxaej3p5xz2it|感染]] 以及 [[statuses:mxaejb2ok07mj|咳嗽]]\n",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxaelxrs0o4rn",
+      "name": "開山刀",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手",
+        "雙手"
+      ],
+      "oneCount": "1",
+      "oneSides": "6",
+      "twoCount": "1",
+      "twoSides": "8",
+      "weaponAttr": "敏捷",
+      "source": "",
+      "detail": "",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponRange": "近戰",
+      "durability": 22,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "initiative": 0,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxallua2s1vtf",
+      "name": "瓶裝水",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "合成材料"
+      ],
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "13",
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxalmeqkc5e61",
+      "name": "手電筒",
+      "kind": "裝備",
+      "slot": "飾品",
+      "bagSlots": 0,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "defense": 0,
+      "combatSanityReduction": 0,
+      "globalSanityReduction": 0,
+      "initiative": 0,
+      "escape": 0,
+      "source": "",
+      "detail": "[[combatSkills:mxaleg2aarg7b|強光照射]]",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxalo2p8rho4c",
+      "name": "運動攝影機（莉莉專屬）",
+      "kind": "道具",
+      "characterExclusive": true,
+      "source": "",
+      "detail": "還在錄影，有時會看到肉眼看不到的東西。",
+      "tags": [],
+      "statusImmune": false
+    },
+    {
+      "id": "mxatr8bt3e3bg",
+      "name": "罐頭",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態",
+        "合成材料"
+      ],
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "13",
+      "thirst": "0",
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau3k1ja74v4",
+      "name": "繃帶",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "3",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "source": "",
+      "detail": "可治療 [[statuses:mxamfgeu4qzrz|出血]] 以及 [[statuses:mxavmbdznwd15|扭傷]]",
+      "characterExclusive": false,
+      "statusImmune": false,
+      "craftMaterial": false
+    },
+    {
+      "id": "mxau4jcjeq0uz",
+      "name": "能量棒",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "合成材料"
+      ],
+      "hp": "1",
+      "sanity": "0",
+      "hunger": "8",
+      "thirst": "0",
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau55buzqdy6",
+      "name": "巧克力",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "合成材料"
+      ],
+      "hp": "0",
+      "sanity": "2",
+      "hunger": "5",
+      "thirst": "0",
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau5tczd2un6",
+      "name": "繩子",
+      "kind": "道具",
+      "tags": [
+        "合成材料",
+        "強化材料",
+        "事件或其他特殊道具"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau62ubohiyo",
+      "name": "打火機",
+      "kind": "道具",
+      "tags": [
+        "合成材料",
+        "事件或其他特殊道具"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau6podjekf7",
+      "name": "粉筆",
+      "kind": "道具",
+      "tags": [
+        "事件或其他特殊道具"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau7uzj62ed5",
+      "name": "破舊的背包",
+      "kind": "裝備",
+      "slot": "背包",
+      "bagSlots": 2,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "defense": 0,
+      "combatSanityReduction": 0,
+      "globalSanityReduction": 0,
+      "initiative": 0,
+      "escape": 0,
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau8d4f70lcy",
+      "name": "膠帶",
+      "kind": "道具",
+      "tags": [
+        "合成材料",
+        "強化材料"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau8s5zojwsl",
+      "name": "破布",
+      "kind": "道具",
+      "tags": [
+        "合成材料"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau95go7pkus",
+      "name": "鋼珠",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxau9hl8b9u56",
+      "name": "箭",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxaubjcg18vup",
+      "name": "生鏽的水管",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手",
+        "雙手"
+      ],
+      "oneCount": "1",
+      "oneSides": "4",
+      "twoCount": "1",
+      "twoSides": "6",
+      "weaponAttr": "力量",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponRange": "近戰",
+      "durability": 6,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "initiative": 2,
+      "source": "",
+      "detail": "[[combatSkills:mxaudijvr5p28|砸凹]]",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxauixoj86suz",
+      "name": "長木棍",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手",
+        "雙手"
+      ],
+      "oneCount": "1",
+      "oneSides": "4",
+      "twoCount": "1",
+      "twoSides": "6",
+      "weaponAttr": "力量",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponRange": "近戰",
+      "durability": 9,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "initiative": 1,
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxauxmguffhpy",
+      "name": "隨身聽",
+      "kind": "裝備",
+      "slot": "飾品",
+      "bagSlots": 0,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 1,
+      "defense": 0,
+      "combatSanityReduction": 0,
+      "globalSanityReduction": 0,
+      "initiative": 0,
+      "escape": 0,
+      "source": "",
+      "detail": "戰鬥中理智傷害 -1",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxav1wmb63qvh",
+      "name": "絕緣橡膠手套",
+      "kind": "裝備",
+      "slot": "手部",
+      "statusImmune": true,
+      "bagSlots": 0,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "defense": 0,
+      "combatSanityReduction": 0,
+      "globalSanityReduction": 0,
+      "initiative": 0,
+      "escape": 0,
+      "source": "",
+      "detail": "免疫 [[statuses:mxavijevbj94s|中毒]]",
+      "characterExclusive": false,
+      "craftMaterial": false
+    },
+    {
+      "id": "mxavegomt5twa",
+      "name": "拐杖糖",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "hp": "0",
+      "sanity": "2",
+      "hunger": "0",
+      "thirst": "0",
+      "source": "",
+      "detail": "",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxavfjaorpyyc",
+      "name": "熱可可",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "0",
+      "sanity": "2",
+      "hunger": "3",
+      "thirst": "5",
+      "source": "",
+      "detail": "治療 [[statuses:mxavro28fv19t|失溫]]",
+      "characterExclusive": false,
+      "statusImmune": false,
+      "craftMaterial": false
+    },
+    {
+      "id": "mxawzo3m0k8t5",
+      "name": "登山背包",
+      "kind": "裝備",
+      "slot": "背包",
+      "bagSlots": 5,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "defense": 0,
+      "combatSanityReduction": 0,
+      "globalSanityReduction": 0,
+      "initiative": 0,
+      "escape": 0,
+      "source": "",
+      "detail": "",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxax0ldxj6ao2",
+      "name": "運動鞋",
+      "kind": "裝備",
+      "slot": "腳部",
+      "bagSlots": 0,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "defense": 0,
+      "combatSanityReduction": 0,
+      "globalSanityReduction": 0,
+      "initiative": 2,
+      "escape": 2,
+      "source": "",
+      "detail": "",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxax3yuapgmmd",
+      "name": "特里普斯合金",
+      "kind": "道具",
+      "tags": [
+        "合成材料",
+        "強化材料"
+      ],
+      "source": "",
+      "detail": "",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxax5ubvf0hs4",
+      "name": "皇家口糧",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "1",
+      "sanity": "0",
+      "hunger": "18",
+      "thirst": "0",
+      "source": "",
+      "detail": "可治療 [[statuses:mxaludjnxxncl|貧血]] 以及[[statuses:mxau008ziid00|虛弱]]",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxax6skt7m1vk",
+      "name": "胃藥",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "1",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "source": "",
+      "detail": "可治療 作嘔感",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxax9ke6bn7nl",
+      "name": "火把",
+      "kind": "武器",
+      "craftMaterial": true,
+      "weaponTypes": [
+        "單手"
+      ],
+      "oneCount": "1",
+      "oneSides": "4",
+      "weaponAttr": "力量",
+      "damageTypes": [
+        "火焰"
+      ],
+      "weaponRange": "近戰",
+      "durability": 0,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "initiative": 0,
+      "source": "",
+      "detail": "戰鬥技能：火焰揮擊 使用火焰攻擊 必定燃燒（普通目標三回合 怕光目標四回合）額外消耗 1 耐久",
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxb5lnezwcs71",
+      "name": "急救包",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "6",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "source": "",
+      "detail": "可治療\n[[statuses:mxavmbdznwd15|扭傷]] \n[[statuses:mxaej3p5xz2it|感染]]\n[[statuses:mxamfgeu4qzrz|出血]]\n[[statuses:mxavo15094k17|骨折]]\n[[statuses:mxavijevbj94s|中毒]]\n[[statuses:mxaty74mlmi93|高燒]]\n[[statuses:mxavjzwhzrylg|毒素擴散]]",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxb5nkmannqja",
+      "name": "鎮靜劑",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "-1",
+      "sanity": "7",
+      "hunger": "0",
+      "thirst": "0",
+      "source": "",
+      "detail": "治療\n[[statuses:mxb5anymubv9p|失落]]\n[[statuses:mxb5fu2a6wi62|疑神疑鬼]]\n[[statuses:mxb5iwgjy6hx6|絕望]]\n[[statuses:mxb5owfiwvnup|被注視]]",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxb5wifbmjexh",
+      "name": "熱杏仁水",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "0",
+      "sanity": "4",
+      "hunger": "0",
+      "thirst": "8",
+      "source": "",
+      "detail": "治療\n[[statuses:mxaej3p5xz2it|感染]]\n[[statuses:mxavro28fv19t|失溫]]",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxb5xdlgcaumw",
+      "name": "熱湯",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "0",
+      "sanity": "1",
+      "hunger": "15",
+      "thirst": "8",
+      "source": "",
+      "detail": "治療\n[[statuses:mxaludjnxxncl|貧血]]\n[[statuses:mxavro28fv19t|失溫]]\n[[statuses:mxavu0erib2rr|凍傷]]\n[[statuses:mxau008ziid00|虛弱]]",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxb5yx19r0zif",
+      "name": "拼湊的營火包(葛雷專屬)",
+      "kind": "道具",
+      "characterExclusive": true,
+      "source": "",
+      "detail": "\n視為火源",
+      "tags": [],
+      "craftMaterial": false,
+      "statusImmune": false
+    },
+    {
+      "id": "mxb8jzowkerf2",
+      "name": "麥粥",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "15",
+      "thirst": "3",
+      "source": "",
+      "detail": "",
+      "craftMaterial": false,
+      "characterExclusive": false,
+      "statusImmune": false
+    }
+  ],
   "monsters": [],
-  "quests": [],
+  "quests": [
+    {
+      "id": "mxb8isety3e1v",
+      "name": "最高的樓頂",
+      "conditions": "前往 level11 爬上最高的樓頂插上旗子",
+      "source": "10",
+      "rewards": [],
+      "detail": ""
+    }
+  ],
   "unique": [],
   "craft": [],
-  "characters": [],
+  "characters": [
+    {
+      "id": "mxajb9cedr98g",
+      "name": "湯瑪斯",
+      "alias": "退休水電工",
+      "race": "人類",
+      "力量": "3",
+      "體質": "2",
+      "敏捷": "1",
+      "感知": "2",
+      "智力": "3",
+      "魅力": "2",
+      "detail": "[[abilities:mxaj8fd4fkzl0|機械維修]]\n[[combatSkills:mxaidzywt09ta|電擊陷阱]]\n[[abilities:mxaj95b7um976|野外求生]]\n[[combatSkills:mxaj79cy637l4|咬牙撐住]]",
+      "characterEvents": "",
+      "stats": {
+        "力量": "3",
+        "體質": "2",
+        "敏捷": "1",
+        "感知": "2",
+        "智力": "3",
+        "魅力": "2"
+      },
+      "initialItems": ""
+    },
+    {
+      "id": "mxalk94hucjtc",
+      "name": "莉莉",
+      "alias": "都市探險網紅",
+      "race": "人類",
+      "力量": "1",
+      "體質": "1",
+      "敏捷": "4",
+      "感知": "3",
+      "智力": "2",
+      "魅力": "2",
+      "detail": "[[abilities:mxal9y0y2m7wq|都市探險]]\n[[combatSkills:mxaleg2aarg7b|強光照射]]\n[[abilities:mxalcjf9dliaq|方向感]]\n[[combatSkills:mxalfyh41449m|撤退路線]]",
+      "initialItems": "[[items:mxalo2p8rho4c|運動攝影機（莉莉專屬）]]",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "體質": "1",
+        "敏捷": "4",
+        "感知": "3",
+        "智力": "2",
+        "魅力": "2"
+      }
+    },
+    {
+      "id": "mxb2k75vjgf5k",
+      "name": "艾琳",
+      "alias": "急診室護理師",
+      "race": "人類",
+      "力量": "1",
+      "體質": "2",
+      "敏捷": "2",
+      "感知": "2",
+      "智力": "4",
+      "魅力": "3",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "體質": "2",
+        "敏捷": "2",
+        "感知": "2",
+        "智力": "4",
+        "魅力": "3"
+      }
+    },
+    {
+      "id": "mxb3y0sh7o6f5",
+      "name": "馬可",
+      "alias": "夜班保全",
+      "race": "人類",
+      "力量": "4",
+      "體質": "3",
+      "敏捷": "2",
+      "感知": "2",
+      "智力": "1",
+      "魅力": "1",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "4",
+        "體質": "3",
+        "敏捷": "2",
+        "感知": "2",
+        "智力": "1",
+        "魅力": "1"
+      }
+    },
+    {
+      "id": "mxb47yp4hrg0p",
+      "name": "理查",
+      "alias": "業務經理",
+      "race": "人類",
+      "力量": "1",
+      "體質": "2",
+      "敏捷": "2",
+      "感知": "2",
+      "智力": "3",
+      "魅力": "4",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "體質": "2",
+        "敏捷": "2",
+        "感知": "2",
+        "智力": "3",
+        "魅力": "4"
+      }
+    },
+    {
+      "id": "mxb52qg2debaj",
+      "name": "諾亞",
+      "alias": "熬夜的高中生",
+      "race": "人類",
+      "力量": "1",
+      "體質": "1",
+      "敏捷": "3",
+      "感知": "3",
+      "智力": "4",
+      "魅力": "1",
+      "detail": "[[abilities:mxalcjf9dliaq|方向感]]\n[[combatSkills:mxalfyh41449m|撤退路線]]\n[[abilities:mxb4jzrjzr5eg|急救訓練]]\n[[combatSkills:mxb4omy2fhhhd|緊急處置]]",
+      "initialItems": "[[items:mxaek2dohk8k8|杏仁水]]",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "體質": "1",
+        "敏捷": "3",
+        "感知": "3",
+        "智力": "4",
+        "魅力": "1"
+      }
+    },
+    {
+      "id": "mxb60k43j9ktj",
+      "name": "七夜兩儀",
+      "alias": "看得見岔路的卜卦人",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "5",
+      "體質": "1",
+      "感知": "5",
+      "智力": "1",
+      "魅力": "1",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "5",
+        "體質": "1",
+        "感知": "5",
+        "智力": "1",
+        "魅力": "1"
+      }
+    },
+    {
+      "id": "mxb61esatelo8",
+      "name": "奇美拉",
+      "alias": "掉進後室的虛擬歌姬",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "0",
+      "感知": "4",
+      "智力": "0",
+      "魅力": "5",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "0",
+        "感知": "4",
+        "智力": "0",
+        "魅力": "5"
+      }
+    },
+    {
+      "id": "mxb62175x8o5q",
+      "name": "愛娜",
+      "alias": "完美的白毛女僕",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "2",
+      "體質": "2",
+      "感知": "2",
+      "智力": "2",
+      "魅力": "5",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "2",
+        "體質": "2",
+        "感知": "2",
+        "智力": "2",
+        "魅力": "5"
+      }
+    },
+    {
+      "id": "mxb62tgnu2a73",
+      "name": "玄",
+      "alias": "不再失去的改造兵",
+      "race": "人類",
+      "力量": "5",
+      "敏捷": "2",
+      "體質": "3",
+      "感知": "0",
+      "智力": "3",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "5",
+        "敏捷": "2",
+        "體質": "3",
+        "感知": "0",
+        "智力": "3",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxb63spn1wx1q",
+      "name": "Entity-1?",
+      "alias": "友善的擬態",
+      "race": "人類",
+      "力量": "2",
+      "敏捷": "2",
+      "體質": "2",
+      "感知": "2",
+      "智力": "2",
+      "魅力": "2",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "2",
+        "敏捷": "2",
+        "體質": "2",
+        "感知": "2",
+        "智力": "2",
+        "魅力": "2"
+      }
+    },
+    {
+      "id": "mxb64h6jpqo9s",
+      "name": "Kiia",
+      "alias": "遊走各地的寶藏獵人",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "3",
+      "感知": "5",
+      "智力": "1",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "3",
+        "感知": "5",
+        "智力": "1",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxb651988aw2l",
+      "name": "赫曼特",
+      "alias": "向著山頂的登山家",
+      "race": "人類",
+      "力量": "2",
+      "敏捷": "1",
+      "體質": "3",
+      "感知": "3",
+      "智力": "3",
+      "魅力": "1",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "2",
+        "敏捷": "1",
+        "體質": "3",
+        "感知": "3",
+        "智力": "3",
+        "魅力": "1"
+      }
+    },
+    {
+      "id": "mxb65kpknk5wo",
+      "name": "守約",
+      "alias": "退役的斥候",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "2",
+      "感知": "4",
+      "智力": "3",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "2",
+        "感知": "4",
+        "智力": "3",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxclypel943nt",
+      "name": "亨婷",
+      "alias": "被狼養大的少女",
+      "race": "人類",
+      "力量": "4",
+      "敏捷": "4",
+      "體質": "5",
+      "感知": "0",
+      "智力": "0",
+      "魅力": "0",
+      "detail": "[[abilities:mxb6btrvhbwvs|狼 一起 強大]]\n[[combatSkills:mxb67bbb3zudz|狼嚎]]\n[[abilities:mxb6e4k29t1ad|狼群狩獵技巧]]\n[[combatSkills:mxb69kpes1sok|撲]]",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "4",
+        "敏捷": "4",
+        "體質": "5",
+        "感知": "0",
+        "智力": "0",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxclz9bywcgg7",
+      "name": "綴流",
+      "alias": "亡靈之地的列車員",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "2",
+      "體質": "1",
+      "感知": "3",
+      "智力": "4",
+      "魅力": "3",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "2",
+        "體質": "1",
+        "感知": "3",
+        "智力": "4",
+        "魅力": "3"
+      }
+    },
+    {
+      "id": "mxclzymqlka41",
+      "name": "廓特斯特",
+      "alias": "追獵扭曲的獵人",
+      "race": "人類",
+      "力量": "3",
+      "敏捷": "4",
+      "體質": "2",
+      "感知": "4",
+      "智力": "0",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "3",
+        "敏捷": "4",
+        "體質": "2",
+        "感知": "4",
+        "智力": "0",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxcm0dv05qzic",
+      "name": "卡爾",
+      "alias": "守護騎士",
+      "race": "人類",
+      "力量": "5",
+      "敏捷": "4",
+      "體質": "0",
+      "感知": "0",
+      "智力": "0",
+      "魅力": "4",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "5",
+        "敏捷": "4",
+        "體質": "0",
+        "感知": "0",
+        "智力": "0",
+        "魅力": "4"
+      }
+    },
+    {
+      "id": "mxcm18aj9tnwe",
+      "name": "口口口",
+      "alias": "異常探查型前線特工",
+      "race": "人類",
+      "力量": "1",
+      "敏捷": "5",
+      "體質": "2",
+      "感知": "5",
+      "智力": "0",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "敏捷": "5",
+        "體質": "2",
+        "感知": "5",
+        "智力": "0",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxcmrqrh2ys05",
+      "name": "灰獵",
+      "alias": "北原來的獵妖人",
+      "race": "人類",
+      "力量": "3",
+      "敏捷": "4",
+      "體質": "2",
+      "感知": "3",
+      "智力": "1",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "3",
+        "敏捷": "4",
+        "體質": "2",
+        "感知": "3",
+        "智力": "1",
+        "魅力": "0"
+      }
+    }
+  ],
   "updates": [],
   "events": [],
   "special": [],
-  "statuses": [],
+  "statuses": [
+    {
+      "id": "mxaej3p5xz2it",
+      "name": "感染",
+      "effect": "",
+      "detail": "傷口在發燙",
+      "six0": 0,
+      "six1": -2,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "高燒",
+      "treatment": "抗生素\n急救包\n[[items:mxaek2dohk8k8|杏仁水]]\n熱杏仁水"
+    },
+    {
+      "id": "mxaejb2ok07mj",
+      "name": "咳嗽",
+      "effect": "戰鬥中逃跑-1 \n攜帶 防毒面具 可以避免",
+      "detail": "吸了太多髒空氣 殼個不停",
+      "six0": 0,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": -1,
+      "statusType": "負面",
+      "worsening": "肺部發炎",
+      "treatment": "[[items:mxaek2dohk8k8|杏仁水]]\n好好休息"
+    },
+    {
+      "id": "mxaludjnxxncl",
+      "name": "貧血",
+      "effect": "戰鬥中先攻-1\n逃跑-1\n",
+      "detail": "留了太多血 站起來會兩眼發黑",
+      "six0": -1,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "吃點真正的食物（罐頭 熱湯 皇家扣辣）\n好好休息"
+    },
+    {
+      "id": "mxamfgeu4qzrz",
+      "name": "出血",
+      "effect": "每走幾步 每幾回合都有機率扣體力",
+      "detail": "傷口一直滲血",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "[[statuses:mxaludjnxxncl|貧血]]",
+      "treatment": "繃帶\n急救包\n等待惡化變為 [[statuses:mxaludjnxxncl|貧血]]"
+    },
+    {
+      "id": "mxaty74mlmi93",
+      "name": "高燒",
+      "effect": "每走幾步都可能失去體力\n戰鬥中傷害+1",
+      "detail": "感染拖太久 整個人都燒了起來",
+      "six0": 0,
+      "six1": -3,
+      "six2": 0,
+      "six3": 0,
+      "six4": -1,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "抗生素\n急救包"
+    },
+    {
+      "id": "mxau008ziid00",
+      "name": "虛弱",
+      "effect": "戰鬥中傷害-1",
+      "detail": "吃太多不會腐爛的麥子，身體似乎比昨天輕了一點",
+      "six0": -1,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "吃點真正的東西（[[items:mxatr8bt3e3bg|罐頭]] 熱湯 皇家扣辣）\n好好休息"
+    },
+    {
+      "id": "mxavijevbj94s",
+      "name": "中毒",
+      "effect": "",
+      "detail": "血液裡似乎有東西在慢慢凝固 ， 拖太久會擴散",
+      "six0": 0,
+      "six1": -2,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "[[statuses:mxavjzwhzrylg|毒素擴散]]",
+      "treatment": "抗生素\n急救包"
+    },
+    {
+      "id": "mxavjzwhzrylg",
+      "name": "毒素擴散",
+      "effect": "沒走一步都可能失去體力",
+      "detail": "毒素已經擴散全身",
+      "six0": -1,
+      "six1": -3,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "抗生素\n急救包\n草藥膏"
+    },
+    {
+      "id": "mxavmbdznwd15",
+      "name": "扭傷",
+      "effect": "戰鬥中逃跑 -2 ",
+      "detail": "每走一步都在痛",
+      "six0": -1,
+      "six1": 0,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "繃帶\n急救包\n好好休息"
+    },
+    {
+      "id": "mxavo15094k17",
+      "name": "骨折",
+      "effect": "戰鬥中逃跑-3\n",
+      "detail": "骨頭斷了",
+      "six0": -2,
+      "six1": 0,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "急救包"
+    },
+    {
+      "id": "mxavro28fv19t",
+      "name": "失溫",
+      "effect": "戰鬥中先攻-2",
+      "detail": "冷到手指不聽使喚 喝點熱的或好好休息能好",
+      "six0": -1,
+      "six1": 0,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "[[statuses:mxavu0erib2rr|凍傷]]",
+      "treatment": "熱飲\n好好休息"
+    },
+    {
+      "id": "mxavu0erib2rr",
+      "name": "凍傷",
+      "effect": "每走一步都可能失去體力\n戰鬥中先攻-2",
+      "detail": "手指和腳趾發黑 沒有知覺",
+      "six0": -2,
+      "six1": 0,
+      "six2": -2,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "急救包\n熱湯\n草藥膏"
+    },
+    {
+      "id": "mxavz39hfw6fe",
+      "name": "肺部發炎",
+      "effect": "每走一步都可能失去體力\n戰鬥中逃跑-3",
+      "detail": "咳到胸口發痛 呼吸帶著雜音",
+      "six0": 0,
+      "six1": -2,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": -1,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "抗生素\n急救包"
+    },
+    {
+      "id": "mxaw44td8s7sw",
+      "name": "中暑",
+      "effect": "每走一步都可能失去體力",
+      "detail": "頭痛到彷彿要裂開，全身發燙卻流不出汗，在涼的地方好好休息就會好",
+      "six0": -1,
+      "six1": -2,
+      "six2": 0,
+      "six3": 0,
+      "six4": -1,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "急救包"
+    },
+    {
+      "id": "mxaw9feq4z7lr",
+      "name": "燙傷",
+      "effect": "",
+      "detail": "燙到的地方起了水泡 一碰就痛",
+      "six0": 0,
+      "six1": -1,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "隔熱凝膠\n急救包\n草藥膏\n好好休息"
+    },
+    {
+      "id": "mxb5anymubv9p",
+      "name": "失落",
+      "effect": "理智傷害+1 戰鬥中恐懼檢定+2",
+      "detail": "也許... 根本沒有出口",
+      "six0": 0,
+      "six2": 0,
+      "six1": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": -1,
+      "statusType": "負面",
+      "worsening": "絕望",
+      "treatment": "鎮靜劑\n好好休息"
+    },
+    {
+      "id": "mxb5fu2a6wi62",
+      "name": "疑神疑鬼",
+      "effect": "戰鬥中先攻+2",
+      "detail": "總覺得有什麼東西在看你--也許真的有。",
+      "six0": 0,
+      "six2": 0,
+      "six1": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": -2,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "鎮靜劑能治好"
+    },
+    {
+      "id": "mxb5iwgjy6hx6",
+      "name": "絕望",
+      "effect": "理智傷害+2 \n每走一步都可能失去理智\n戰鬥中恐懼檢定+3\n你造成的傷害+1",
+      "detail": "不會有出口的 這裡不會有出口的",
+      "six0": 0,
+      "six2": 0,
+      "six1": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": -2,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "鎮靜劑"
+    },
+    {
+      "id": "mxb5owfiwvnup",
+      "name": "被注視",
+      "effect": "理智傷害+1\n戰鬥中先攻+2",
+      "detail": "總覺得有什麼再看著自己--離開那個地方很久以後也是",
+      "six0": 0,
+      "six2": 0,
+      "six1": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": -1,
+      "statusType": "負面",
+      "worsening": "",
+      "treatment": "[[items:mxb5nkmannqja|鎮靜劑]]"
+    }
+  ],
   "monsterAffixes": [],
-  "enchantAffixes": [],
-  "gameEvents": [],
-  "abilities": [],
-  "combatSkills": []
+  "enchantAffixes": [
+    {
+      "id": "mxaxdh2ewz2j8",
+      "name": "穿甲",
+      "effect": "無視敵人抗性",
+      "detail": ""
+    },
+    {
+      "id": "mxaxegstsd4n9",
+      "name": "精準",
+      "effect": "命中 +1",
+      "detail": ""
+    }
+  ],
+  "gameEvents": [
+    {
+      "id": "mxav61gcjell9",
+      "name": "牆上的窗戶",
+      "eventType": "切層事件",
+      "detail": "黃色的牆上有一扇小小的方窗--但這層從來沒有看到過窗戶，窗戶外面是一座中庭 石板地 四周是一扇一扇方窗。窗戶沒有鎖 推得開",
+      "questIds": [],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "推開窗戶爬進去",
+          "effect": "前往 [[floors:mxav88ejqnp37|188｜窗之中庭]]"
+        },
+        {
+          "name": "隔著玻璃看一會兒 (感知檢定)",
+          "effect": ""
+        },
+        {
+          "name": "不要理他",
+          "effect": "無事發生"
+        }
+      ]
+    },
+    {
+      "id": "mxb7g7mub7lj0",
+      "name": "散落的硬幣",
+      "eventType": "普通事件",
+      "detail": "",
+      "options": "撿起來   (獲得兩枚硬幣/一枚硬幣+幸運硬幣)\n只拿一枚當護身符",
+      "questIds": []
+    },
+    {
+      "id": "mxb7kapzx3v83",
+      "name": "尋人啟事",
+      "eventType": "普通事件",
+      "detail": "",
+      "options": "把尋人啟事撕下來帶走     (無事發生)\n在旁邊寫下你自己的名字\n繼續走",
+      "questIds": []
+    },
+    {
+      "id": "mxb7okejd1dht",
+      "name": "可以上鎖的小辦公室",
+      "eventType": "普通事件",
+      "triggerName": "",
+      "detail": "",
+      "options": [
+        {
+          "name": "鎖上門好好睡一覺",
+          "effect": "好好休息  可觸發休息時觸發的技能"
+        },
+        {
+          "name": "搜刮辦公桌(感知檢定)",
+          "effect": "獲得隨機補給品"
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "mxb7syl7tkqhg",
+      "name": "下雨的窗",
+      "eventType": "普通事件",
+      "triggerName": "往那扇沒拉窗簾的窗走",
+      "detail": "",
+      "options": [
+        {
+          "name": "用瓶子接窗台上的雨水",
+          "effect": "口渴+? 獲得?硬幣 獲得[[items:mxallua2s1vtf|瓶裝水]]"
+        },
+        {
+          "name": "把額頭貼在玻璃上聽雨",
+          "effect": ""
+        },
+        {
+          "name": "敲敲玻璃",
+          "effect": ""
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "mxb80uqfa1ufv",
+      "name": "換景色",
+      "eventType": "普通事件",
+      "triggerName": "",
+      "detail": "",
+      "options": [
+        {
+          "name": "撿起那隻鞋子",
+          "effect": ""
+        },
+        {
+          "name": "對著海灘的窗大喊",
+          "effect": "無事發生"
+        },
+        {
+          "name": "記住 拉開窗簾的人 會去到窗裡的地方",
+          "effect": ""
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "mxb872kr0uqtr",
+      "name": "打開的窗",
+      "eventType": "普通事件",
+      "triggerName": "",
+      "detail": "",
+      "options": [
+        {
+          "name": "爬進黃色那扇",
+          "effect": "前往 [[floors:mxaehjoikpqff|0｜大廳]]"
+        },
+        {
+          "name": "爬進藍色的水那扇",
+          "effect": "前往[[floors:mxb6ixf4vmpyv|37 ｜崇高]]"
+        },
+        {
+          "name": "爬進灰色那扇",
+          "effect": "前往 level483 灰階走廊"
+        },
+        {
+          "name": "爬進晚上街道那扇",
+          "effect": "前往9 「黑暗郊區」。"
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "mxb8dtfetng9e",
+      "name": "樹屋酒吧",
+      "eventType": "安頓/結局事件",
+      "triggerName": "",
+      "detail": "位於 [[floors:mxb89ozlxa0hf|9｜黑暗郊區]]\n魅力夠高能安頓",
+      "options": [],
+      "questIds": []
+    },
+    {
+      "id": "mxb8h89ver883",
+      "name": "通往草地的步道",
+      "eventType": "切層事件",
+      "triggerName": "",
+      "detail": "",
+      "options": [
+        {
+          "name": "走上步道",
+          "effect": "前往[[floors:mxb7d2q0n6tlc|10｜豐收麥田]]",
+          "requirement": {
+            "type": "",
+            "attr": "",
+            "value": ""
+          }
+        },
+        {
+          "name": "走向粉紅色的路燈",
+          "effect": "前往 Level9.1 或 [[floors:mxb7d2q0n6tlc|10｜豐收麥田]]",
+          "requirement": {
+            "type": "",
+            "attr": "",
+            "value": ""
+          }
+        }
+      ],
+      "questIds": []
+    }
+  ],
+  "abilities": [
+    {
+      "id": "mxaj8fd4fkzl0",
+      "name": "機械維修",
+      "abilityType": "其他能力",
+      "inGame": true,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "修得好電器 機關 門鎖",
+      "skillText": "[[combatSkills:mxaidzywt09ta|電擊陷阱]]"
+    },
+    {
+      "id": "mxaj95b7um976",
+      "name": "野外求生",
+      "abilityType": "其他能力",
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "飢餓 口渴下降的比較慢",
+      "skillText": "[[combatSkills:mxaj79cy637l4|咬牙撐住]]",
+      "inGame": false
+    },
+    {
+      "id": "mxal9y0y2m7wq",
+      "name": "都市探險",
+      "abilityType": "其他能力",
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "看得懂廢棄建築的記號和暗門",
+      "skillText": "[[combatSkills:mxaleg2aarg7b|強光照射]]",
+      "inGame": false
+    },
+    {
+      "id": "mxalcjf9dliaq",
+      "name": "方向感",
+      "abilityType": "其他能力",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "比別人更容易察覺前方的路通往哪裡",
+      "skillText": "[[combatSkills:mxalfyh41449m|撤退路線]]",
+      "inGame": false
+    },
+    {
+      "id": "mxb4jzrjzr5eg",
+      "name": "急救訓練",
+      "abilityType": "碎片商店",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "回復體力的道具效果+2 \n可以將體力歸零的隊友拉起 每層能對每名隊友各使用一次 (智力檢定)",
+      "skillText": "[[combatSkills:mxb4omy2fhhhd|緊急處置]]",
+      "inGame": false
+    },
+    {
+      "id": "mxb6btrvhbwvs",
+      "name": "狼 一起 強大",
+      "abilityType": "其他能力",
+      "six0": 0,
+      "six2": 0,
+      "six1": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "每場戰鬥前兩個回合 先攻順序排在自己旁邊的隊友命中+2 傷害+1\n若附近沒有隊友則改為標記敵人 所有人攻擊目標的命中+2",
+      "skillText": "[[combatSkills:mxb67bbb3zudz|狼嚎]]",
+      "inGame": false
+    },
+    {
+      "id": "mxb6e4k29t1ad",
+      "name": "狼群狩獵技巧",
+      "abilityType": "其他能力",
+      "six0": 0,
+      "six2": 1,
+      "six1": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "先攻+2 每到一層 摸隊友的臉使隊友理智+1",
+      "skillText": "[[combatSkills:mxb69kpes1sok|撲]]",
+      "inGame": false
+    }
+  ],
+  "combatSkills": [
+    {
+      "id": "mxaidzywt09ta",
+      "name": "電擊陷阱",
+      "effect": "在地上佈滿通電的線\n每名敵人各擲一次智力檢定\n踩到的受到 2+智力/2 的傷害\n手中金屬武器耐久減少2+敵人數量\n若手中沒有金屬武器 自己承受造成的最高傷害的三分之一 (每場戰鬥一次）"
+    },
+    {
+      "id": "mxaj79cy637l4",
+      "name": "咬牙撐住",
+      "effect": "恢復自己 3+體質/2 體力 \n並擺出防禦姿勢\n（每場一次）"
+    },
+    {
+      "id": "mxaleg2aarg7b",
+      "name": "強光照射",
+      "effect": "所有敵人下次行動命中-3（被強光吸引的除外），怕光的額外受到三成最大體力的傷害（每場一次）"
+    },
+    {
+      "id": "mxalfyh41449m",
+      "name": "撤退路線",
+      "effect": "指出退路：\n自己和願意跟著走的隊友使用額外點敏捷來逃跑（每場一次）"
+    },
+    {
+      "id": "mxaudijvr5p28",
+      "name": "砸凹",
+      "effect": "瞄準外殼砸下去（命中-1） 命中使敵人這場戰鬥防禦-2 (最多-3） 額外消耗1耐久"
+    },
+    {
+      "id": "mxaumej9ytl5c",
+      "name": "橫掃",
+      "effect": "攻擊所有敵人 每個敵人擲一次命中（命中-2） 每打一下耐久 -1 攻擊完額外耐久 -2 \n並且你的防禦-2 一回合"
+    },
+    {
+      "id": "mxauw9qj5oqzu",
+      "name": "放首歌",
+      "effect": "全隊理智 +1 （每場戰鬥一次）"
+    },
+    {
+      "id": "mxauzuwgjixif",
+      "name": "撬擊",
+      "effect": "命中+4 傷害-1 "
+    },
+    {
+      "id": "mxav0hyp329hu",
+      "name": "劈砍",
+      "effect": "命中-2 傷害+3 使用後自己防禦-3持續一回合"
+    },
+    {
+      "id": "mxb4omy2fhhhd",
+      "name": "緊急處置",
+      "effect": "替狀態最差的隊友恢復4 + 智力/2 體力，1 理智 (每場戰鬥一次)"
+    },
+    {
+      "id": "mxb67bbb3zudz",
+      "name": "狼嚎",
+      "effect": "嚎叫一聲，三輪內 自己受到的體力傷害每次少 體質/3(至少受到一點傷害) ，撲 的命中+2，持續時間內只能攻擊和撲 (每場戰鬥一次)"
+    },
+    {
+      "id": "mxb69kpes1sok",
+      "name": "撲",
+      "effect": "撲向一個敵人或隊友，若選擇敵人 力量檢定 命中造成1D4+(力量+體質)/2 的傷害且隊友攻擊目標命中+2\n若選擇隊友 抱住他 隊友理智+2且隊友受到理智傷害-1"
+    }
+  ]
 }
