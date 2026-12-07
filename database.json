@@ -2150,9 +2150,13 @@
       "hunger": "0",
       "thirst": "8",
       "source": "",
-      "detail": "可以治療 [[statuses:mxaej3p5xz2it|感染]] 以及 [[statuses:mxaejb2ok07mj|咳嗽]]\n",
+      "detail": "",
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "感染\n咳嗽",
+      "extraTags": [],
+      "craftMaterial": false
     },
     {
       "id": "mxaelxrs0o4rn",
@@ -2221,7 +2225,12 @@
       "source": "",
       "detail": "[[combatSkills:mxaleg2aarg7b|強光照射]]",
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "extraTags": [
+        "光源"
+      ],
+      "dropMonsters": "",
+      "craftMaterial": false
     },
     {
       "id": "mxalo2p8rho4c",
@@ -2264,10 +2273,13 @@
       "hunger": "0",
       "thirst": "0",
       "source": "",
-      "detail": "可治療 [[statuses:mxamfgeu4qzrz|出血]] 以及 [[statuses:mxavmbdznwd15|扭傷]]",
+      "detail": "",
       "characterExclusive": false,
       "statusImmune": false,
-      "craftMaterial": false
+      "craftMaterial": false,
+      "dropMonsters": "",
+      "cures": "出血\n扭傷",
+      "extraTags": []
     },
     {
       "id": "mxau4jcjeq0uz",
@@ -2328,7 +2340,13 @@
       "source": "",
       "detail": "",
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "extraTags": [
+        "熱源"
+      ],
+      "dropMonsters": "",
+      "cures": "",
+      "craftMaterial": false
     },
     {
       "id": "mxau6podjekf7",
@@ -2514,9 +2532,12 @@
       "initiative": 0,
       "escape": 0,
       "source": "",
-      "detail": "免疫 [[statuses:mxavijevbj94s|中毒]]",
+      "detail": "",
       "characterExclusive": false,
-      "craftMaterial": false
+      "craftMaterial": false,
+      "dropMonsters": "",
+      "immuneStatuses": " [[statuses:mxavijevbj94s|中毒]]",
+      "extraTags": []
     },
     {
       "id": "mxavegomt5twa",
@@ -2547,10 +2568,13 @@
       "hunger": "3",
       "thirst": "5",
       "source": "",
-      "detail": "治療 [[statuses:mxavro28fv19t|失溫]]",
+      "detail": "",
       "characterExclusive": false,
       "statusImmune": false,
-      "craftMaterial": false
+      "craftMaterial": false,
+      "dropMonsters": "",
+      "cures": "失溫",
+      "extraTags": []
     },
     {
       "id": "mxawzo3m0k8t5",
@@ -2625,10 +2649,13 @@
       "hunger": "18",
       "thirst": "0",
       "source": "",
-      "detail": "可治療 [[statuses:mxaludjnxxncl|貧血]] 以及[[statuses:mxau008ziid00|虛弱]]",
+      "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "貧血\n虛弱",
+      "extraTags": []
     },
     {
       "id": "mxax6skt7m1vk",
@@ -2643,10 +2670,13 @@
       "hunger": "0",
       "thirst": "0",
       "source": "",
-      "detail": "可治療 作嘔感",
+      "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "作嘔感",
+      "extraTags": []
     },
     {
       "id": "mxax9ke6bn7nl",
@@ -2689,10 +2719,13 @@
       "hunger": "0",
       "thirst": "0",
       "source": "",
-      "detail": "可治療\n[[statuses:mxavmbdznwd15|扭傷]] \n[[statuses:mxaej3p5xz2it|感染]]\n[[statuses:mxamfgeu4qzrz|出血]]\n[[statuses:mxavo15094k17|骨折]]\n[[statuses:mxavijevbj94s|中毒]]\n[[statuses:mxaty74mlmi93|高燒]]\n[[statuses:mxavjzwhzrylg|毒素擴散]]",
+      "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "扭傷\n感染\n出血\n骨折\n高燒\n中毒\n毒素擴散",
+      "extraTags": []
     },
     {
       "id": "mxb5nkmannqja",
@@ -2707,10 +2740,13 @@
       "hunger": "0",
       "thirst": "0",
       "source": "",
-      "detail": "治療\n[[statuses:mxb5anymubv9p|失落]]\n[[statuses:mxb5fu2a6wi62|疑神疑鬼]]\n[[statuses:mxb5iwgjy6hx6|絕望]]\n[[statuses:mxb5owfiwvnup|被注視]]",
+      "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "失落\n疑神疑鬼\n絕望\n被注視",
+      "extraTags": []
     },
     {
       "id": "mxb5wifbmjexh",
@@ -2725,10 +2761,13 @@
       "hunger": "0",
       "thirst": "8",
       "source": "",
-      "detail": "治療\n[[statuses:mxaej3p5xz2it|感染]]\n[[statuses:mxavro28fv19t|失溫]]",
+      "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "感染\n失溫",
+      "extraTags": []
     },
     {
       "id": "mxb5xdlgcaumw",
@@ -2743,10 +2782,13 @@
       "hunger": "15",
       "thirst": "8",
       "source": "",
-      "detail": "治療\n[[statuses:mxaludjnxxncl|貧血]]\n[[statuses:mxavro28fv19t|失溫]]\n[[statuses:mxavu0erib2rr|凍傷]]\n[[statuses:mxau008ziid00|虛弱]]",
+      "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "dropMonsters": "",
+      "cures": "[[statuses:mxaludjnxxncl|貧血]]\n[[statuses:mxavro28fv19t|失溫]]\n[[statuses:mxavu0erib2rr|凍傷]]\n[[statuses:mxau008ziid00|虛弱]]",
+      "extraTags": []
     },
     {
       "id": "mxb5yx19r0zif",
@@ -2754,10 +2796,15 @@
       "kind": "道具",
       "characterExclusive": true,
       "source": "",
-      "detail": "\n視為火源",
+      "detail": "視為火源",
       "tags": [],
       "craftMaterial": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "extraTags": [
+        "熱源"
+      ],
+      "dropMonsters": "",
+      "cures": ""
     },
     {
       "id": "mxb8jzowkerf2",
@@ -3250,6 +3297,121 @@
         "智力": "1",
         "魅力": "0"
       }
+    },
+    {
+      "id": "mxcn0wo8r32d5",
+      "name": "洛伊林",
+      "alias": "被選中的聖騎士?",
+      "race": "人類",
+      "力量": "1",
+      "敏捷": "3",
+      "體質": "5",
+      "感知": "0",
+      "智力": "0",
+      "魅力": "4",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "敏捷": "3",
+        "體質": "5",
+        "感知": "0",
+        "智力": "0",
+        "魅力": "4"
+      }
+    },
+    {
+      "id": "mxcn27ocigjld",
+      "name": "艾緹",
+      "alias": "暗影劍的魔導士",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "3",
+      "感知": "1",
+      "智力": "5",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "3",
+        "感知": "1",
+        "智力": "5",
+        "魅力": "0"
+      }
+    },
+    {
+      "id": "mxcn33fi431kp",
+      "name": "索拉爾",
+      "alias": "神出鬼沒的流浪商人",
+      "race": "人類",
+      "力量": "3",
+      "敏捷": "4",
+      "體質": "0",
+      "感知": "4",
+      "智力": "1",
+      "魅力": "1",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "3",
+        "敏捷": "4",
+        "體質": "0",
+        "感知": "4",
+        "智力": "1",
+        "魅力": "1"
+      }
+    },
+    {
+      "id": "mxcn42kgdel1h",
+      "name": "LA",
+      "alias": "刻過宙斯腳毛的雕刻家",
+      "race": "人類",
+      "力量": "1",
+      "敏捷": "4",
+      "體質": "3",
+      "感知": "0",
+      "智力": "1",
+      "魅力": "4",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "1",
+        "敏捷": "4",
+        "體質": "3",
+        "感知": "0",
+        "智力": "1",
+        "魅力": "4"
+      }
+    },
+    {
+      "id": "mxcn55p7et5i4",
+      "name": "琳",
+      "alias": "有原則的法外狂徒",
+      "race": "人類",
+      "力量": "0",
+      "敏捷": "5",
+      "體質": "1",
+      "感知": "5",
+      "智力": "2",
+      "魅力": "0",
+      "detail": "",
+      "initialItems": "",
+      "characterEvents": "",
+      "stats": {
+        "力量": "0",
+        "敏捷": "5",
+        "體質": "1",
+        "感知": "5",
+        "智力": "2",
+        "魅力": "0"
+      }
     }
   ],
   "updates": [],
@@ -3299,7 +3461,7 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "吃點真正的食物（罐頭 熱湯 皇家扣辣）\n好好休息"
+      "treatment": "吃點真正的食物（罐頭 熱湯 皇家口糧）\n好好休息"
     },
     {
       "id": "mxamfgeu4qzrz",
