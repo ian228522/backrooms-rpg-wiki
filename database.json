@@ -267,7 +267,7 @@
           "detail": ""
         },
         {
-          "code": "!",
+          "code": "Level !",
           "name": "快跑！",
           "event": "",
           "eventId": "",
@@ -2232,7 +2232,7 @@
     },
     {
       "id": "mxbzm9ng0ouze",
-      "code": "!",
+      "code": "Level !",
       "name": "快跑！",
       "intro": "",
       "dangers": "",
@@ -2725,6 +2725,47 @@
         {
           "code": "909",
           "name": "最後的雪",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        }
+      ],
+      "entrances": []
+    },
+    {
+      "id": "c9fcddea1709489ab2f553b4a85ebda6",
+      "code": "13?",
+      "name": "被遺忘的公寓",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "3",
+          "name": "發電站",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "",
+          "eventId": "",
+          "detail": ""
+        },
+        {
+          "code": "5",
+          "name": "恐怖旅館",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -6976,44 +7017,135 @@
       "entrances": []
     },
     {
-      "id": "c9fcddea1709489ab2f553b4a85ebda6",
-      "code": "13?",
-      "name": "被遺忘的公寓",
+      "id": "6584e2be9a18435e",
+      "name": "撞球間",
+      "code": "86",
       "intro": "",
       "dangers": "",
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [
-        {
-          "code": "11",
-          "name": "水泥叢林",
-          "event": "",
-          "eventId": "",
-          "detail": ""
-        },
-        {
-          "code": "3",
-          "name": "發電站",
-          "event": "",
-          "eventId": "",
-          "detail": ""
-        },
-        {
-          "code": "4",
-          "name": "廢棄辦公室",
-          "event": "",
-          "eventId": "",
-          "detail": ""
-        },
-        {
-          "code": "5",
-          "name": "恐怖旅館",
-          "event": "",
-          "eventId": "",
-          "detail": ""
-        }
-      ],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "960adda3bcd54ca7",
+      "name": "夜曲航程",
+      "code": "267",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "4121fa992cd64ae0",
+      "name": "扭曲的巷子",
+      "code": "9.7",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "53150f53239644e5",
+      "name": "震動的展覽廳",
+      "code": "719",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "d803ff4188db437b",
+      "name": "無盡舞台",
+      "code": "850",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "d60a754bc852440e",
+      "name": "腐朽的記憶",
+      "code": "18.66",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "422bbe736e964439",
+      "name": "比原子還小",
+      "code": "567",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "70c8640dff884813",
+      "name": "農業烏托邦",
+      "code": "783",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "a18eb6e5ffa74aaa",
+      "name": "零食後室",
+      "code": "610",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "77a12f338a284b11",
+      "name": "黑暗聖所",
+      "code": "505",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "e19529124c2a4229",
+      "name": "淹水的圖書館",
+      "code": "687",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
       "entrances": []
     }
   ],
@@ -7035,9 +7167,10 @@
       "characterExclusive": false,
       "statusImmune": false,
       "dropMonsters": "",
-      "cures": "感染\n咳嗽",
+      "cures": "感染\n咳嗽\n孢子入肺\n扭曲的視覺",
       "extraTags": [],
-      "craftMaterial": false
+      "craftMaterial": false,
+      "price": 5
     },
     {
       "id": "mxaelxrs0o4rn",
@@ -7093,7 +7226,8 @@
       "extraTags": [
         "怪物掉落物"
       ],
-      "dropMonsters": "無面者"
+      "dropMonsters": "無面者",
+      "price": 3
     },
     {
       "id": "mxalmeqkc5e61",
@@ -7569,7 +7703,8 @@
       "statusImmune": false,
       "dropMonsters": "",
       "cures": "貧血\n虛弱",
-      "extraTags": []
+      "extraTags": [],
+      "price": 8
     },
     {
       "id": "mxax6skt7m1vk",
@@ -7590,7 +7725,8 @@
       "statusImmune": false,
       "dropMonsters": "",
       "cures": "作嘔感",
-      "extraTags": []
+      "extraTags": [],
+      "price": 4
     },
     {
       "id": "mxax9ke6bn7nl",
@@ -7641,7 +7777,7 @@
       "characterExclusive": false,
       "statusImmune": false,
       "dropMonsters": "護士剪影",
-      "cures": "扭傷\n感染\n出血\n骨折\n高燒\n中毒\n毒素擴散",
+      "cures": "扭傷\n感染\n出血\n骨折\n高燒\n中毒\n毒素擴散\n凍傷\n肺部發炎\n燙傷",
       "extraTags": [
         "怪物掉落物"
       ]
@@ -7882,7 +8018,9 @@
       "statusImmune": false,
       "immuneStatuses": "",
       "skillText": "",
-      "combatSanityReduction": 1
+      "combatSanityReduction": 1,
+      "price": 3,
+      "effect": "戰鬥中理智傷害-1"
     },
     {
       "id": "4e20f2973f404",
@@ -8343,7 +8481,8 @@
         "怪物掉落物"
       ],
       "dropMonsters": "護士剪影",
-      "kind": "道具"
+      "kind": "道具",
+      "price": 8
     },
     {
       "id": "c773c788e21a4",
@@ -9153,6 +9292,27 @@
       "slot": "腰間",
       "characterExclusive": true,
       "bagSlots": 2
+    },
+    {
+      "id": "128beac9c7a34ffd",
+      "name": "釘子",
+      "price": 4
+    },
+    {
+      "id": "6262024d2db0437f",
+      "name": "醫療手套",
+      "kind": "裝備",
+      "slot": "手部",
+      "price": 3,
+      "effect": "戴著不會感染"
+    },
+    {
+      "id": "e91fb36019e34aee",
+      "name": "防割背心",
+      "kind": "裝備",
+      "slot": "身體",
+      "price": 12,
+      "effect": "防禦+2\n先攻-1\n逃跑-2"
     }
   ],
   "monsters": [
@@ -9370,6 +9530,36 @@
       "source": "10",
       "rewards": [],
       "detail": ""
+    },
+    {
+      "id": "193bd7812ab74b36",
+      "name": "流浪商人的信",
+      "source": "1",
+      "targetFloor": "1",
+      "conditions": "把流浪商人的信，送到 Level 1 後室殖民者那裡",
+      "reportRequired": false,
+      "detail": "接取位置：流浪商人（商店）",
+      "rewards": []
+    },
+    {
+      "id": "90a095eb6b3a4ba0",
+      "name": "跑進管子裡的貓",
+      "source": "1",
+      "targetFloor": "2",
+      "conditions": "到 Level 2 的管線走廊找到一隻橘色的貓，帶回 Level 1 給殖民者的小孩",
+      "reportRequired": true,
+      "detail": "接取事件：哭著的小孩\n回報位置：Level 1 殖民者的小孩",
+      "rewards": []
+    },
+    {
+      "id": "33d018d6a1fa4f38",
+      "name": "補給站的杏仁水",
+      "source": "1",
+      "targetFloor": "2",
+      "conditions": "把一箱杏仁水，送到 Level 2 四處遊走的管線商人那裡",
+      "reportRequired": false,
+      "detail": "接取位置：霧裡的補給站（商店）",
+      "rewards": []
     }
   ],
   "unique": [],
@@ -9999,6 +10189,26 @@
       "characterSkills": "[[abilities:008b8b6d8cb549b6|有原則的惡]]\n[[combatSkills:eaf1ffd0a23140ec|留下買路錢]]\n[[abilities:3f4aa8d555b34ad7|執掌荒謬與改變的外神]]\n[[combatSkills:b7c891166b244cdd|骰娘的恩賜／懲戒]]"
     },
     {
+      "id": "47f816ebd96a4a50",
+      "name": "白洛祈",
+      "alias": "幽都來的夜血軍醫",
+      "race": "人類",
+      "stats": {
+        "力量": "0",
+        "敏捷": "3",
+        "體質": "1",
+        "感知": "2",
+        "智力": "5",
+        "魅力": "2"
+      },
+      "力量": "0",
+      "敏捷": "3",
+      "體質": "1",
+      "感知": "2",
+      "智力": "5",
+      "魅力": "2"
+    },
+    {
       "id": "be580e69c43b4ac6",
       "name": "白桃",
       "alias": "宅在家的機械薩摩耶",
@@ -10339,6 +10549,26 @@
       "魅力": "0"
     },
     {
+      "id": "1de06465ebb74d99",
+      "name": "赤月狼",
+      "alias": "身披聖焰的赤狼",
+      "race": "犬與狼",
+      "stats": {
+        "力量": "4",
+        "敏捷": "3",
+        "體質": "5",
+        "感知": "0",
+        "智力": "0",
+        "魅力": "1"
+      },
+      "力量": "4",
+      "敏捷": "3",
+      "體質": "5",
+      "感知": "0",
+      "智力": "0",
+      "魅力": "1"
+    },
+    {
       "id": "4f46fbe246ac4e3a",
       "name": "狐深",
       "alias": "穿越時空的旅人",
@@ -10636,6 +10866,26 @@
       "體質": "2",
       "感知": "4",
       "智力": "1",
+      "魅力": "0"
+    },
+    {
+      "id": "e6b2756b8aff435f",
+      "name": "克伊",
+      "alias": "星歌森林的貝斯手",
+      "race": "狐狸",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "1",
+        "感知": "4",
+        "智力": "4",
+        "魅力": "0"
+      },
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "1",
+      "感知": "4",
+      "智力": "4",
       "魅力": "0"
     },
     {
@@ -11777,9 +12027,36 @@
       "感知": "3",
       "智力": "3",
       "魅力": "3"
+    },
+    {
+      "id": "e74003f9d8404396",
+      "name": "阿帕",
+      "alias": "下凡衝業績的雲端主管",
+      "race": "特殊角色",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "2",
+        "感知": "4",
+        "智力": "1",
+        "魅力": "2"
+      },
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "2",
+      "感知": "4",
+      "智力": "1",
+      "魅力": "2"
     }
   ],
-  "updates": [],
+  "updates": [
+    {
+      "id": "527b9b8c413e4db7",
+      "name": "12/11",
+      "date": "12/11",
+      "detail": "4名新角色\n[[characters:47f816ebd96a4a50|白洛祈]]、[[characters:1de06465ebb74d99|赤月狼]]、[[characters:e6b2756b8aff435f|克伊]]、[[characters:e74003f9d8404396|阿帕]]\n11個樓層\n[[floors:6584e2be9a18435e|撞球間]]\n[[floors:960adda3bcd54ca7|夜曲航程]]\n[[floors:4121fa992cd64ae0|扭曲的巷子]]\n[[floors:53150f53239644e5|震動的展覽廳]]\n[[floors:d803ff4188db437b|無盡舞台]]\n[[floors:d60a754bc852440e|腐朽的記憶]]\n[[floors:422bbe736e964439|比原子還小]]\n[[floors:70c8640dff884813|農業烏托邦]]\n[[floors:a18eb6e5ffa74aaa|零食後室]]\n[[floors:77a12f338a284b11|黑暗聖所]]\n[[floors:e19529124c2a4229|淹水的圖書館]]\n新功能：斷線暫停，不斷地發生在戰鬥中意外斷線，回來的時候房主已經被毆死了，現在有人斷線後，遊戲會短時間的暫停等他回來，對方回來or全隊投票跳過or時間太久後會結束這個暫停\n修正舊有的出入口大約30多個\n所有123個角色加入第二件劇情獲得專屬道具\n遊樂模式第二期(第一期將保留，直到第三期出現時才會刪掉第一期)\n遊樂模式第二期boss 卡爾 亨婷 艾提\n新增存檔功能 有六格空位保存屬性調整 取名 保存自訂角色設定\n自訂角色增強 新增數種自訂角色技能 專屬武器等"
+    }
+  ],
   "events": [],
   "special": [],
   "statuses": [
@@ -11787,7 +12064,7 @@
       "id": "mxaej3p5xz2it",
       "name": "感染",
       "effect": "",
-      "detail": "傷口在發燙",
+      "detail": "傷口在發燙。",
       "six0": 0,
       "six1": -2,
       "six2": 0,
@@ -11795,14 +12072,14 @@
       "six4": 0,
       "six5": 0,
       "statusType": "負面",
-      "worsening": "高燒",
-      "treatment": "抗生素\n急救包\n[[items:mxaek2dohk8k8|杏仁水]]\n熱杏仁水"
+      "worsening": "[[statuses:mxaty74mlmi93|高燒]]",
+      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]\n[[items:mxaek2dohk8k8|杏仁水]]\n[[items:mxb5wifbmjexh|熱杏仁水]]"
     },
     {
       "id": "mxaejb2ok07mj",
       "name": "咳嗽",
-      "effect": "戰鬥中逃跑-1 \n攜帶 防毒面具 可以避免",
-      "detail": "吸了太多髒空氣 殼個不停",
+      "effect": "戰鬥中逃跑-1",
+      "detail": "吸了太多髒空氣，咳個不停。\n戴著防毒面具可預防",
       "six0": 0,
       "six1": -1,
       "six2": 0,
@@ -11810,14 +12087,14 @@
       "six4": 0,
       "six5": -1,
       "statusType": "負面",
-      "worsening": "肺部發炎",
+      "worsening": "[[statuses:mxavz39hfw6fe|肺部發炎]]",
       "treatment": "[[items:mxaek2dohk8k8|杏仁水]]\n好好休息"
     },
     {
       "id": "mxaludjnxxncl",
       "name": "貧血",
-      "effect": "戰鬥中先攻-1\n逃跑-1\n",
-      "detail": "留了太多血 站起來會兩眼發黑",
+      "effect": "戰鬥中先攻-1\n逃跑-1",
+      "detail": "流了太多血，站起來眼前會發黑。",
       "six0": -1,
       "six1": -1,
       "six2": 0,
@@ -11826,13 +12103,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "吃點真正的食物（罐頭 熱湯 皇家口糧）\n好好休息"
+      "treatment": "吃點真正的食物(罐頭、熱湯、皇家口糧)\n好好休息"
     },
     {
       "id": "mxamfgeu4qzrz",
       "name": "出血",
-      "effect": "每走幾步 每幾回合都有機率扣體力",
-      "detail": "傷口一直滲血",
+      "effect": "每走幾步、每走幾回合都有機率失去1點體力。",
+      "detail": "傷口一直在滲血。",
       "six0": 0,
       "six1": 0,
       "six2": 0,
@@ -11841,13 +12118,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "[[statuses:mxaludjnxxncl|貧血]]",
-      "treatment": "繃帶\n急救包\n等待惡化變為 [[statuses:mxaludjnxxncl|貧血]]"
+      "treatment": "過一陣子會自己止住\n[[items:mxau3k1ja74v4|繃帶]]\n[[items:mxb5lnezwcs71|急救包]]"
     },
     {
       "id": "mxaty74mlmi93",
       "name": "高燒",
-      "effect": "每走幾步都可能失去體力\n戰鬥中傷害+1",
-      "detail": "感染拖太久 整個人都燒了起來",
+      "effect": "每走一步都可能失去體力。\n戰鬥中傷害+1(燒到感覺不到痛)",
+      "detail": "感染拖太久，整個人燒了起來",
       "six0": 0,
       "six1": -3,
       "six2": 0,
@@ -11856,13 +12133,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "抗生素\n急救包"
+      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]"
     },
     {
       "id": "mxau008ziid00",
       "name": "虛弱",
       "effect": "戰鬥中傷害-1",
-      "detail": "吃太多不會腐爛的麥子，身體似乎比昨天輕了一點",
+      "detail": "吃了太多不會腐爛的麥子......身體好像比昨天輕了一點。",
       "six0": -1,
       "six1": -1,
       "six2": 0,
@@ -11871,13 +12148,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "吃點真正的東西（[[items:mxatr8bt3e3bg|罐頭]] 熱湯 皇家扣辣）\n好好休息"
+      "treatment": "吃點真正的食物(罐頭、熱湯、皇家口糧)\n好好休息"
     },
     {
       "id": "mxavijevbj94s",
       "name": "中毒",
       "effect": "",
-      "detail": "血液裡似乎有東西在慢慢凝固 ， 拖太久會擴散",
+      "detail": "血管裡像是有東西在慢慢凝固。",
       "six0": 0,
       "six1": -2,
       "six2": 0,
@@ -11886,13 +12163,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "[[statuses:mxavjzwhzrylg|毒素擴散]]",
-      "treatment": "抗生素\n急救包"
+      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]"
     },
     {
       "id": "mxavjzwhzrylg",
       "name": "毒素擴散",
-      "effect": "沒走一步都可能失去體力",
-      "detail": "毒素已經擴散全身",
+      "effect": "每走一步都可能失去體力。",
+      "detail": "毒已經走遍全身了。",
       "six0": -1,
       "six1": -3,
       "six2": 0,
@@ -11901,13 +12178,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "抗生素\n急救包\n草藥膏"
+      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]\n草藥膏"
     },
     {
       "id": "mxavmbdznwd15",
       "name": "扭傷",
-      "effect": "戰鬥中逃跑 -2 ",
-      "detail": "每走一步都在痛",
+      "effect": "戰鬥中逃跑-2",
+      "detail": "每走一步都在痛。",
       "six0": -1,
       "six1": 0,
       "six2": -1,
@@ -11916,28 +12193,28 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "繃帶\n急救包\n好好休息"
+      "treatment": "[[items:mxau3k1ja74v4|繃帶]]\n[[items:mxb5lnezwcs71|急救包]]\n好好休息"
     },
     {
       "id": "mxavo15094k17",
       "name": "骨折",
-      "effect": "戰鬥中逃跑-3\n",
-      "detail": "骨頭斷了",
-      "six0": -2,
+      "effect": "戰鬥中逃跑-3",
+      "detail": "骨頭斷了。",
+      "six0": 1,
       "six1": 0,
-      "six2": -1,
+      "six2": -2,
       "six3": 0,
       "six4": 0,
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "急救包"
+      "treatment": "[[items:mxb5lnezwcs71|急救包]]\n臨時夾板"
     },
     {
       "id": "mxavro28fv19t",
       "name": "失溫",
       "effect": "戰鬥中先攻-2",
-      "detail": "冷到手指不聽使喚 喝點熱的或好好休息能好",
+      "detail": "冷到手指都不聽使喚。\n穿著保暖的衣物可預防",
       "six0": -1,
       "six1": 0,
       "six2": -1,
@@ -11946,13 +12223,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "[[statuses:mxavu0erib2rr|凍傷]]",
-      "treatment": "熱飲\n好好休息"
+      "treatment": "喝點熱的\n好好休息"
     },
     {
       "id": "mxavu0erib2rr",
       "name": "凍傷",
-      "effect": "每走一步都可能失去體力\n戰鬥中先攻-2",
-      "detail": "手指和腳趾發黑 沒有知覺",
+      "effect": "",
+      "detail": "手指和腳趾發黑、沒有感覺。",
       "six0": -2,
       "six1": 0,
       "six2": -2,
@@ -11961,13 +12238,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "急救包\n熱湯\n草藥膏"
+      "treatment": "[[items:mxb5lnezwcs71|急救包]]\n[[items:mxb5xdlgcaumw|熱湯]]\n草藥膏"
     },
     {
       "id": "mxavz39hfw6fe",
       "name": "肺部發炎",
-      "effect": "每走一步都可能失去體力\n戰鬥中逃跑-3",
-      "detail": "咳到胸口發痛 呼吸帶著雜音",
+      "effect": "每走一步都可能失去體力。\n戰鬥中逃跑-3",
+      "detail": "咳到胸口發痛，呼吸帶著雜音。",
       "six0": 0,
       "six1": -2,
       "six2": 0,
@@ -11976,7 +12253,7 @@
       "six5": -1,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "抗生素\n急救包"
+      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]"
     },
     {
       "id": "mxaw44td8s7sw",
@@ -11997,7 +12274,7 @@
       "id": "mxaw9feq4z7lr",
       "name": "燙傷",
       "effect": "",
-      "detail": "燙到的地方起了水泡 一碰就痛",
+      "detail": "燙到的地方起了水泡，一碰就痛。",
       "six0": 0,
       "six1": -1,
       "six2": -1,
@@ -12006,13 +12283,13 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "隔熱凝膠\n急救包\n草藥膏\n好好休息"
+      "treatment": "隔熱凝膠\n草藥膏\n[[items:mxb5lnezwcs71|急救包]]\n好好休息"
     },
     {
       "id": "mxb5anymubv9p",
       "name": "失落",
-      "effect": "理智傷害+1 戰鬥中恐懼檢定+2",
-      "detail": "也許... 根本沒有出口",
+      "effect": "理智傷害+1\n戰鬥中恐懼檢定+2(反正也沒什麼好怕的)",
+      "detail": "「也許根本沒有出口。」",
       "six0": 0,
       "six2": 0,
       "six1": 0,
@@ -12020,14 +12297,14 @@
       "six4": 0,
       "six5": -1,
       "statusType": "負面",
-      "worsening": "絕望",
-      "treatment": "鎮靜劑\n好好休息"
+      "worsening": "[[statuses:mxb5iwgjy6hx6|絕望]]",
+      "treatment": "[[items:mxb5nkmannqja|鎮靜劑]]\n好好休息"
     },
     {
       "id": "mxb5fu2a6wi62",
       "name": "疑神疑鬼",
-      "effect": "戰鬥中先攻+2",
-      "detail": "總覺得有什麼東西在看你--也許真的有。",
+      "effect": "戰鬥中先攻+2(一直在堤防)",
+      "detail": "總覺得有什麼東西在看你──也許真的有。",
       "six0": 0,
       "six2": 0,
       "six1": 0,
@@ -12036,7 +12313,7 @@
       "six5": -2,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "鎮靜劑能治好"
+      "treatment": "[[items:mxb5nkmannqja|鎮靜劑]]\n有機率在某些樓層可解除"
     },
     {
       "id": "mxb5iwgjy6hx6",
@@ -12082,21 +12359,851 @@
       "detail": "吸進了毒煙裡的細菌，它在肺裡長得飛快，咳出來的痰是綠的。抗生素治得好；越熱，它長得越快。",
       "treatment": "[[items:230f17b2988f4|抗生素]]",
       "worsening": ""
+    },
+    {
+      "id": "10a1f0d939964",
+      "name": "耳鳴",
+      "statusType": "負面",
+      "detail": "",
+      "effect": "",
+      "treatment": "",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "aac56b2758e34",
+      "name": "吸進毒氣",
+      "statusType": "負面",
+      "detail": "頭暈、喘不過去、頭一直痛。\n戴著防毒面具可預防",
+      "effect": "每走一步都可能失去體力",
+      "treatment": "離開那裡\n呼吸到新鮮空氣",
+      "worsening": "[[statuses:mxavz39hfw6fe|肺部發炎]]",
+      "six0": 0,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "2f963183ca3a4",
+      "name": "孢子入肺",
+      "statusType": "負面",
+      "detail": "黴菌的孢子卡在鼻子和喉嚨裡，想咳又咳不出來，每吸一口氣都有一股霉味。\n可戴著防毒面具預防",
+      "effect": "戰鬥中逃跑-1",
+      "treatment": "[[items:mxaek2dohk8k8|杏仁水]]\n[[items:230f17b2988f4|抗生素]]",
+      "worsening": "[[statuses:4373da12deeb4|窒息]]",
+      "six0": 0,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": -1
+    },
+    {
+      "id": "4373da12deeb4",
+      "name": "窒息",
+      "statusType": "負面",
+      "detail": "",
+      "effect": "",
+      "treatment": "",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "5b23268d560b4",
+      "name": "水疫",
+      "statusType": "負面",
+      "detail": "碰到了髒水裡的細菌:發燒、全身無力、腦袋昏昏沉沉的。",
+      "effect": "",
+      "treatment": "[[items:230f17b2988f4|抗生素]]",
+      "worsening": "[[statuses:a7f2cc417c544|重症水疫]]",
+      "six0": 0,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "a7f2cc417c544",
+      "name": "重症水疫",
+      "statusType": "負面",
+      "detail": "",
+      "effect": "",
+      "treatment": "[[items:230f17b2988f4|抗生素]]",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "fa482cb1db7f4",
+      "name": "曬傷",
+      "statusType": "負面",
+      "detail": "",
+      "effect": "",
+      "treatment": "",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "8b194ec393ce4",
+      "name": "疲憊",
+      "statusType": "負面",
+      "detail": "眼皮越來越重，走著走著會突然睡著一秒。",
+      "effect": "戰鬥中先攻-2",
+      "treatment": "[[items:b467d6efcc344|能量飲料]]\n好好休息",
+      "worsening": "[[statuses:fd7d9552ee914|精疲力竭]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -1,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "fd7d9552ee914",
+      "name": "精疲力竭",
+      "statusType": "負面",
+      "detail": "累到看什麼都是兩個。",
+      "effect": "戰鬥中先攻-3\n逃跑-2",
+      "treatment": "[[items:b467d6efcc344|能量飲料]]\n好好休息",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": -1,
+      "six3": -2,
+      "six4": -2,
+      "six5": 0
+    },
+    {
+      "id": "84f64442f7c14",
+      "name": "睏",
+      "statusType": "負面",
+      "detail": "睡不飽。",
+      "effect": "先攻-3",
+      "treatment": "咖啡",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -2,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "3574ea3c67c64",
+      "name": "偏頭痛",
+      "statusType": "負面",
+      "detail": "眼睛後面有東西在一跳一跳地敲，視野的邊邊有一塊鋸齒狀的高光。是被那間店的燈吵出來的。\n來源樓層/位置-待確認",
+      "effect": "",
+      "treatment": "離開那裏、好好休息",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -1,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "2bc8d31cefe64",
+      "name": "髒手",
+      "statusType": "負面",
+      "detail": "手上沾著那間店裡的東西，黏黏的，洗不掉的酸味。\n帶著手套的話，髒的只是手套。\n來源樓層/位置-待確認",
+      "effect": "拿東西吃、喝、包紮、餵食他人，會把它帶進身體。",
+      "treatment": "拿乾淨的水洗手(消耗1瓶裝水/杏仁水)",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "bf8ff56cb6504",
+      "name": "派對熱",
+      "statusType": "負面",
+      "detail": "好累、全身痠痛，而且一直好熱──怎麼吃都不夠，腦袋也越來越不清楚。\n來源樓層/位置-Level FUN",
+      "effect": "",
+      "treatment": "[[items:230f17b2988f4|抗生素]]",
+      "worsening": "",
+      "six0": 0,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "4ab114f2b9a84",
+      "name": "吉茲尼亞病毒(起疹)",
+      "statusType": "負面",
+      "detail": "皮膚一片一片地起疹、脫落。\n來源樓層/位置-待確認\n該症狀其他階段-待收集\n狀態說明[杏仁水能讓它退回去一點。]實際可行性-待確認",
+      "effect": "每走一步失去1點體力，有機率失去理智。",
+      "treatment": "[[items:230f17b2988f4|抗生素]]",
+      "worsening": "",
+      "six0": -2,
+      "six1": -2,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": -1
+    },
+    {
+      "id": "76678c76857d4",
+      "name": "洪黴症(重)",
+      "statusType": "負面",
+      "detail": "頭痛欲裂、看不清楚、神智不清──而且一直很想往更深的水裡去。\n來源樓層/位置-待確認\n該症狀其他階段-待收集",
+      "effect": "每走一步都可能失去理智和智力",
+      "treatment": "[[items:230f17b2988f4|抗生素]]",
+      "worsening": "末期",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -1,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "209f0b4585ed4",
+      "name": "輻射灼傷",
+      "statusType": "負面",
+      "detail": "皮膚又紅又燙，一陣一陣地想吐。",
+      "effect": "",
+      "treatment": "碘片",
+      "worsening": "",
+      "six0": -1,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "ec3428714f3b4",
+      "name": "急性輻射症候群",
+      "statusType": "負面",
+      "detail": "噁心、發燒、皮膚一塊一塊地紅起來。一九八六年，屋頂上的那些人也是這樣。\n只能繼續走，走到走不動的那一天。",
+      "effect": "理智傷害+1",
+      "treatment": "無",
+      "worsening": "",
+      "six0": -1,
+      "six1": -3,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "1ba0fb321a1c4",
+      "name": "扭曲的視覺",
+      "statusType": "負面",
+      "detail": "看出去的走廊全是彎的，一圈一圈地繞，地板好像斜的，站都站不穩。頭痛、想吐。",
+      "effect": "每一步都可能失去1點傷害",
+      "treatment": "[[items:mxaek2dohk8k8|杏仁水]]",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": -1,
+      "six3": -2,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "458c2cfb76f84",
+      "name": "這裡很好",
+      "statusType": "負面",
+      "detail": "你很確定:這裡乾淨、溫暖──跟你說不是的人，一定是看錯了。\n來源樓層/位置-待確認",
+      "effect": "你看到的每一條路，都是好路。",
+      "treatment": "離開該這個地方、才會醒過來",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "05e842581de14",
+      "name": "眼前的熱氣球",
+      "statusType": "負面",
+      "detail": "眼前一直有一顆熱氣球，別人都看不到;耳鳴、看遠的東西糊糊的。\n來源樓層/位置-Level 91西境 -天文台:感知沒過",
+      "effect": "",
+      "treatment": "躲進又暗又封閉的地方\n離開那一層",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": -1,
+      "six3": -2,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "230e1c7bc60f4",
+      "name": "小時候的自己",
+      "statusType": "負面",
+      "detail": "說話的聲音越來越像小孩，一直想回去那間有很多玩具的房間。\n來源樓層/位置-Level 92長不大的孩子、Level 14.1",
+      "effect": "理智傷害+1",
+      "treatment": "離開那一層",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -1,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "44d38c083e8d4",
+      "name": "不想走",
+      "statusType": "負面",
+      "detail": "好暖、好安全，什麼都不用做──為什麼要走?",
+      "effect": "戰鬥中理智傷害-1(心裡太平靜了)",
+      "treatment": "要有人拉一把，才起得來",
+      "worsening": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": -1,
+      "six3": 0,
+      "six4": -2,
+      "six5": 0
+    },
+    {
+      "id": "b269f5e11dda4",
+      "name": "矽肺",
+      "statusType": "負面",
+      "detail": "肺裡積了太多灰塵\n來源 Level 960 (混凝土迷宮)",
+      "effect": "吃的東西回的會比較少，偶爾會喘不過氣",
+      "treatment": "很久很久才能治好，無藥方可解",
+      "worsening": "",
+      "six0": 0,
+      "six1": -1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "311b53f6df7b488f",
+      "name": "飽足",
+      "detail": "吃得飽飽的，渾身是勁。\n獲得條件：飢餓值維持≥30",
+      "effect": "傷害+2",
+      "statusType": "正面",
+      "treatment": "",
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "7c459a71dcba4a2a",
+      "name": "水分充足",
+      "detail": "水喝夠了，腦袋很清楚。\n獲得條件：口渴值維持≥30",
+      "effect": "戰鬥中理智傷害-1",
+      "statusType": "正面",
+      "treatment": "",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 1,
+      "six5": 0
+    },
+    {
+      "id": "7db1d55c15ab434b",
+      "name": "輕度口渴",
+      "detail": "喉嚨乾乾的，不太能專心。\n獲得條件：口渴值過低（待確認）",
+      "effect": "",
+      "statusType": "負面",
+      "treatment": "補充口渴值，並維持中高口渴值一定步數以上（待確認）",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -1,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "589c94bc0f184751",
+      "name": "中度口渴",
+      "detail": "渴得頭有點暈。\n獲得條件：口渴值過低（待確認）",
+      "effect": "",
+      "statusType": "負面",
+      "treatment": "補充口渴值，並維持中高口渴值一定步數以上（待確認）",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -1,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "872d60a3e0b44860",
+      "name": "重度口渴",
+      "detail": "渴到眼前發黑，連想事情都很吃力。\n獲得條件：口渴值過低（待確認）",
+      "effect": "受到的理智傷害+1",
+      "statusType": "負面",
+      "treatment": "補充口渴值，並維持中高口渴值一定步數以上（待確認）",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": -2,
+      "six4": -1,
+      "six5": 0
+    },
+    {
+      "id": "78270ada466149db",
+      "name": "輕度飢餓",
+      "detail": "有點餓，使不上力。\n獲得條件：飢餓值過低（待確認）",
+      "effect": "傷害-1",
+      "statusType": "負面",
+      "treatment": "補充飢餓值，並維持中高飢餓值一定步數以上（待確認）",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "6c0a063c36b34f2f",
+      "name": "中度飢餓",
+      "detail": "餓得手腳發軟。\n獲得條件：飢餓值過低（待確認）",
+      "effect": "傷害-1",
+      "statusType": "負面",
+      "treatment": "補充飢餓值，並維持中高飢餓值一定步數以上（待確認）",
+      "six0": 0,
+      "six1": 0,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "ed6cc8569afa4b43",
+      "name": "重度飢餓",
+      "detail": "餓得站不太穩，手一直在抖。\n獲得條件：飢餓值過低（待確認）",
+      "effect": "傷害-2",
+      "statusType": "負面",
+      "treatment": "補充飢餓值，並維持中高飢餓值一定步數以上（待確認）",
+      "six0": 0,
+      "six1": -1,
+      "six2": -1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0
     }
   ],
-  "monsterAffixes": [],
+  "monsterAffixes": [
+    {
+      "id": "c7a83317673d4445",
+      "name": "巨大的",
+      "effect": "該實體體力 + 60%（BOSS 為 +40%）\n該實體傷害 + 2\n該實體先攻 -3",
+      "detail": ""
+    },
+    {
+      "id": "f0b90d18b286479b",
+      "name": "強壯的",
+      "effect": "該實體體力 + 20%\n該實體傷害 + 2",
+      "detail": ""
+    },
+    {
+      "id": "f079eb9255f14c88",
+      "name": "不死的",
+      "effect": "每回合結束，該實體存活時會恢復 2 的體力",
+      "detail": ""
+    },
+    {
+      "id": "0bdded94b33d40e5",
+      "name": "嗜血的",
+      "effect": "該實體攻擊命中時，會恢復造成傷害的 50% 的體力\n該實體傷害 + 1",
+      "detail": ""
+    },
+    {
+      "id": "679de03fb1e64374",
+      "name": "恐怖的",
+      "effect": "該實體命中玩家時，玩家理智 -2",
+      "detail": ""
+    },
+    {
+      "id": "0829e67a89fb4915",
+      "name": "敏捷的",
+      "effect": "該實體防禦 +1\n該實體先攻 +4\n該實體命中 +2",
+      "detail": ""
+    },
+    {
+      "id": "b8d5e6f1e33f4c13",
+      "name": "堅硬的",
+      "effect": "該實體體力 +15%\n該實體防禦 +20%",
+      "detail": ""
+    },
+    {
+      "id": "2ed2df7af8334991",
+      "name": "惡夢般的",
+      "effect": "該實體體力 +50%\n該實體傷害 +3\n該實體命中 +2\n該實體防禦 +2\n每回合結束，該實體存活時會恢復 1 的體力\n該實體命中玩家時，玩家理智 -1",
+      "detail": ""
+    },
+    {
+      "id": "8075a14fe01d4474",
+      "name": "飢餓的",
+      "effect": "該實體攻擊玩家時，會更頻繁使用 QTE 攻擊",
+      "detail": ""
+    },
+    {
+      "id": "92b0068df520439c",
+      "name": "狂暴的",
+      "effect": "該實體會更頻繁使用強力攻擊\n該實體防禦 -1",
+      "detail": ""
+    },
+    {
+      "id": "201066448f0e4e30",
+      "name": "殘影的",
+      "effect": "該實體有時候能躲開即將被命中的單體攻擊，範圍攻擊不受影響",
+      "detail": ""
+    },
+    {
+      "id": "94f9f34b1a75469e",
+      "name": "守護的",
+      "effect": "其他實體受到玩家的傷害 -2 (其他實體有相同前綴時，不會疊加)",
+      "detail": ""
+    },
+    {
+      "id": "05858da0275d4069",
+      "name": "呼喚的",
+      "effect": "該實體體力 50% 以下時，會消耗行動來隨機呼喚這一層可能出現的敵人",
+      "detail": ""
+    },
+    {
+      "id": "6ce2a38ed19d4f83",
+      "name": "被叫來的",
+      "effect": "該實體因為呼喚的實體而來，擊敗後不給經驗也不掉東西",
+      "detail": ""
+    },
+    {
+      "id": "30da753b64c84a9e",
+      "name": "時間錯亂的",
+      "effect": "該實體體力 - 15%\n該實體一個回合內行動兩次",
+      "detail": ""
+    },
+    {
+      "id": "e12a2067f1314b0a",
+      "name": "獵殺的",
+      "effect": "該實體優先攻擊目前戰鬥中體力最低的玩家",
+      "detail": ""
+    },
+    {
+      "id": "a97a924981f3462d",
+      "name": "吞噬的",
+      "effect": "有任意單位滿血或倒下時 (優先選最左邊開始吞噬)，該實體恢復 25% 體力並且傷害 +1\n被吞噬的實體，戰鬥結束後不會給予金幣與物品",
+      "detail": ""
+    },
+    {
+      "id": "1238c80a63574350",
+      "name": "群體的",
+      "effect": "該實體體力 -10%\n該實體受到單體攻擊的傷害減半，受到範圍攻擊的傷害提升為 1.5 倍",
+      "detail": ""
+    },
+    {
+      "id": "2574726e72084c03",
+      "name": "脆弱的",
+      "effect": "該實體體力 -35%\n該實體傷害 +3",
+      "detail": ""
+    },
+    {
+      "id": "7992ffe70724469d",
+      "name": "統率的",
+      "effect": "該實體存活時，其他實體傷害 +3 (其他實體有相同前綴時，不會疊加)\n該實體存活時，其他實體命中 +1 (其他實體有相同前綴時，不會疊加)\n該實體擊倒時，其他實體命中 -1 (其他實體有相同前綴時，不會疊加)",
+      "detail": ""
+    },
+    {
+      "id": "a04885b4b94046bd",
+      "name": "不可名狀的",
+      "effect": "該實體存活時，每個回合挑隨機一名玩家進行魅力檢定，失敗 -2 理智",
+      "detail": ""
+    },
+    {
+      "id": "ee5654d1ad58425f",
+      "name": "吞光的",
+      "effect": "未持有光源的玩家攻擊該實體時，命中 -2 (其他實體有相同前綴時，不會疊加)",
+      "detail": ""
+    },
+    {
+      "id": "41d1fe87eaa84cfa",
+      "name": "適應的",
+      "effect": "該實體受到的傷害類型會在下一次減半\n不斷交替攻擊類型才能正常造成傷害",
+      "detail": ""
+    },
+    {
+      "id": "1ccc85c596e14b25",
+      "name": "越打越兇的",
+      "effect": "該實體每次受到傷害時，傷害會提高(累積)，直到發起攻擊重製\n該實體被上【流血】與【燃燒】的狀態時，傷害會提高(累積)，直到發起攻擊重製",
+      "detail": ""
+    },
+    {
+      "id": "cc0ed13b1f1d46c3",
+      "name": "不滅的",
+      "effect": "該實體首次倒下時，會以剩下一半的血量復活",
+      "detail": ""
+    },
+    {
+      "id": "d060296510b54157",
+      "name": "貪婪的",
+      "effect": "該實體命中玩家時，偷走玩家 1~4 硬幣 (待確認)\n該實體擊倒後，才能拿回被偷走的硬幣",
+      "detail": ""
+    },
+    {
+      "id": "4971d25708c04841",
+      "name": "帶刺的",
+      "effect": "該實體受到近戰傷害時，會以 1d4 進行反傷",
+      "detail": ""
+    },
+    {
+      "id": "d6955e81405e409d",
+      "name": "黏人的",
+      "effect": "該實體命中玩家時，使該玩家的逃跑判定 -6\n被黏人的敵人黏著時，攻擊命中該實體可以暫時解除黏著，直到下次再被該實體命中",
+      "detail": ""
+    }
+  ],
   "enchantAffixes": [
     {
-      "id": "mxaxdh2ewz2j8",
-      "name": "穿甲",
-      "effect": "無視敵人抗性",
-      "detail": ""
+      "id": "1745a1285ba54a72",
+      "name": "鋒利",
+      "detail": "",
+      "effect": "傷害骰等級 +1/+2/+3/+4/+5\n每級傷害骰等級 +1"
     },
     {
       "id": "mxaxegstsd4n9",
       "name": "精準",
-      "effect": "命中 +1",
+      "effect": "命中 +1/+2/+3/+4/+5/+6/+7/+8/+9/+10\n每級命中 +1",
       "detail": ""
+    },
+    {
+      "id": "3e15dc12f1bc48f9",
+      "name": "輕巧",
+      "detail": "",
+      "effect": "先攻 +2/+3/+4/+5/+6/+7/+8\n每級先攻 +1"
+    },
+    {
+      "id": "74eb505a476846dd",
+      "name": "破甲",
+      "detail": "",
+      "effect": "忽略抗性"
+    },
+    {
+      "id": "1d6cf1d752db45d2",
+      "name": "搜刮",
+      "detail": "",
+      "effect": "打倒的敵人會多擲一次戰利品掉落"
+    },
+    {
+      "id": "d18b84682c514df3",
+      "name": "沉重",
+      "detail": "",
+      "effect": "傷害骰等級 +1；先攻 -2"
+    },
+    {
+      "id": "18573f9a9b5f4402",
+      "name": "堅固",
+      "detail": "",
+      "effect": "耐久 +50%/100%\n每級耐久 +50%"
+    },
+    {
+      "id": "a1c0d0c12c494b23",
+      "name": "脆刃",
+      "detail": "",
+      "effect": "傷害骰等級 +1；耐久只有一半"
+    },
+    {
+      "id": "314e2270e5db4197",
+      "name": "渴血",
+      "detail": "",
+      "effect": "恢復造成傷害20%/25%/30%/35%/40%的體力；戰鬥開始時理智 -5%\n每級體力恢復比例 +5%"
+    },
+    {
+      "id": "50225ba2cb5d41a8",
+      "name": "吸魂",
+      "detail": "",
+      "effect": "打倒敵人時理智 +1/+2/+3/+4/+5\n每級理智 +1"
+    },
+    {
+      "id": "78bcdd5ddb3d4070",
+      "name": "捨身",
+      "detail": "",
+      "effect": "傷害骰等級 +2；命中時體力 -1"
+    },
+    {
+      "id": "82dfcaa0bf8c4b3f",
+      "name": "不祥",
+      "detail": "",
+      "effect": "命中 +2；命中時理智 -2%"
+    },
+    {
+      "id": "14445eb3d0f640c4",
+      "name": "回聲",
+      "detail": "",
+      "effect": "命中時有20%/25%/30%/35%/40%/45%再攻擊一次，傷害一半\n每級再次攻擊機率 +5%"
+    },
+    {
+      "id": "3c60d5f0787948b8",
+      "name": "橫掃",
+      "detail": "",
+      "effect": "命中時有20%/25%/30%/35%/40%/45%也攻擊旁邊的敵人，傷害一半\n每級額外攻擊機率 +5%"
+    },
+    {
+      "id": "1fd01ca85cf1404f",
+      "name": "雙生",
+      "detail": "",
+      "effect": "每一次攻擊都打兩下，第二下傷害一半"
+    },
+    {
+      "id": "d7953da16073444f",
+      "name": "燃燒",
+      "detail": "",
+      "effect": "轉為火焰傷害；命中時附帶燃燒的機率 +10%/15%/20%/25%/30%/35%/40%\n每級燃燒機率 +5%"
+    },
+    {
+      "id": "b5f55cd9cb4f4423",
+      "name": "寒霜",
+      "detail": "",
+      "effect": "轉為寒冷傷害；命中時附帶暈眩的機率 +10%/15%/20%/25%/30%/35%/40%\n每級暈眩機率 +5%"
+    },
+    {
+      "id": "107f2941859b4bfa",
+      "name": "帶電",
+      "detail": "",
+      "effect": "轉為雷擊傷害；命中時附帶暈眩的機率 +10%/15%/20%/25%/30%/35%/40%\n每級暈眩機率 +5%"
+    },
+    {
+      "id": "74dcc300219f4cf1",
+      "name": "撕裂",
+      "detail": "",
+      "effect": "命中時15%附帶流血"
+    },
+    {
+      "id": "8b9a8ed844904a73",
+      "name": "先手",
+      "detail": "",
+      "effect": "每場戰鬥中的第一次攻擊命中 +3/+4/+5/+6/+7/+8/+9\n每級首次攻擊命中 +1"
+    },
+    {
+      "id": "c9fae6011aaa42a5",
+      "name": "護手",
+      "detail": "",
+      "effect": "被近身攻擊時受到傷害 -1/-2/-3/-4\n每級傷害減免 +1"
+    },
+    {
+      "id": "0d82eb1d34294304",
+      "name": "傳說(力量/敏捷/體質/感知/智力/魅力)",
+      "detail": "",
+      "effect": "屬性 +1"
+    },
+    {
+      "id": "994225ff5bb14b44",
+      "name": "強裝",
+      "detail": "",
+      "effect": "傷害骰等級 +1/+2/+3/+4/+5\n每級傷害骰等級 +1"
+    },
+    {
+      "id": "dfd35ada74754408",
+      "name": "校準",
+      "detail": "",
+      "effect": "命中 +1/+2/+3/+4/+5/+6/+7/+8/+9/+10\n每級命中 +1"
+    },
+    {
+      "id": "ce11f7d5bb67476e",
+      "name": "快拔",
+      "detail": "",
+      "effect": "先攻 +2/+3/+4/+5/+6/+7/+8\n每級先攻 +1"
+    },
+    {
+      "id": "mxaxdh2ewz2j8",
+      "name": "穿甲",
+      "effect": "忽略抗性",
+      "detail": ""
+    },
+    {
+      "id": "0269c2f57e234253",
+      "name": "獵人",
+      "detail": "",
+      "effect": "打倒的敵人會多擲一次戰利品掉落"
+    },
+    {
+      "id": "03be66a6705e4b27",
+      "name": "致命",
+      "detail": "",
+      "effect": "命中骰19也算大成功"
+    },
+    {
+      "id": "365cd4d1fd4f48cf",
+      "name": "走火",
+      "detail": "",
+      "effect": "傷害骰等級 +1；命中骰1、2都算大失敗"
+    },
+    {
+      "id": "41b785f00cbd404b",
+      "name": "卡彈",
+      "detail": "",
+      "effect": "命中 +2；10%射擊失敗（不消耗彈藥）"
+    },
+    {
+      "id": "72eca859b14e4244",
+      "name": "快裝",
+      "detail": "",
+      "effect": "每場1/2/3次，換彈不消耗回合\n每級免費換彈次數 +1"
+    },
+    {
+      "id": "2c1abd50897e4c88",
+      "name": "省彈",
+      "detail": "",
+      "effect": "20%/25%/30%/35%/40%/45%機率不消耗彈藥\n每級不消耗彈藥機率 +5%"
+    },
+    {
+      "id": "6acce655d3ab4c01",
+      "name": "吃彈",
+      "detail": "",
+      "effect": "傷害骰等級 +2；每次射擊消耗2發彈藥"
+    },
+    {
+      "id": "b9934900147d4cdd",
+      "name": "壓制",
+      "detail": "",
+      "effect": "命中時使該敵人下次命中 -2/-3/-4/-5/-6\n每級命中減益 +1"
+    },
+    {
+      "id": "9de4fedb2b7b401c",
+      "name": "貫穿",
+      "detail": "",
+      "effect": "命中時20%/25%/30%/35%/40%/45%打中後面那隻，傷害一半\n每級貫穿機率 +5%"
+    },
+    {
+      "id": "3213775ce55145f7",
+      "name": "安靜",
+      "detail": "",
+      "effect": "開槍不算槍聲（已適用）"
     }
   ],
   "gameEvents": [
@@ -12140,16 +13247,136 @@
       "name": "散落的硬幣",
       "eventType": "普通事件",
       "detail": "",
-      "options": "撿起來   (獲得兩枚硬幣/一枚硬幣+幸運硬幣)\n只拿一枚當護身符",
-      "questIds": []
+      "options": [
+        {
+          "name": "撿起來",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "硬幣 X2",
+              "floors": "",
+              "quests": ""
+            },
+            {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "硬幣 X1\n幸運硬幣 X1",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "只拿一枚當護身符",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "恢復狀態"
+              ],
+              "text": "",
+              "stats": {
+                "理智": 1
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": [],
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": ""
     },
     {
       "id": "mxb7kapzx3v83",
       "name": "尋人啟事",
       "eventType": "普通事件",
       "detail": "",
-      "options": "把尋人啟事撕下來帶走     (無事發生)\n在旁邊寫下你自己的名字\n繼續走",
-      "questIds": []
+      "options": [
+        {
+          "name": "把尋人啟事撕下來帶走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "損失狀態"
+              ],
+              "text": "",
+              "stats": {
+                "理智": -2
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "在旁邊寫下你自己的名字",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "繼續走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": [],
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": ""
     },
     {
       "id": "mxb7okejd1dht",
@@ -12418,10 +13645,11 @@
       "triggerName": "",
       "triggerFloorIds": [
         "mxaehw9j5011i",
-        "mxbze80s7hxht"
+        "mxbze80s7hxht",
+        "mxaehjoikpqff"
       ],
       "questIds": [],
-      "detail": "「叮。」\n走廊的牆上有一部電梯，門開著，裡面的燈是暖白色的，還放著很輕的背景音樂。電梯裡沒有人。\n按鈕面板上有十幾個按鈕，大部分都沒有數字。\n你走進去：門在你身後慢慢關上。背景音樂換了一首。怕高的橘 盯著按鈕面板看了很久。\n按鈕上的字，有的是「1」，有的是「B」，大部分什麼都沒寫。有一個按鈕，只是一個小小的凹洞。",
+      "detail": "「叮。」\n走廊的牆上有一部電梯，門開著，裡面的燈是暖白色的，還放著很輕的背景音樂。電梯裡沒有人。\n按鈕面板上有十幾個按鈕，大部分都沒有數字。\n你走進去：門在你身後慢慢關上。背景音樂換了一首。怕高的橘 盯著按鈕面板看了很久。\n按鈕上的字，有的是「1」，有的是「B」，大部分什麼都沒寫。有一個按鈕，只是一個小小的凹洞。\n不進去：無事發生。",
       "options": [
         {
           "name": "按「1」",
@@ -12518,9 +13746,34 @@
           },
           "results": [
             {
-              "tags": [],
-              "stats": {},
+              "tags": [
+                "損失狀態"
+              ],
               "text": "",
+              "stats": {
+                "飢餓": -4,
+                "口渴": -4
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "不要進去",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
               "items": "",
               "floors": "",
               "quests": ""
@@ -12891,6 +14144,1665 @@
           ]
         }
       ]
+    },
+    {
+      "id": "81442bac93fd4b1c",
+      "name": "讀過的故事",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "照著文章寫的做",
+          "effect": "",
+          "checkAttr": "智力",
+          "requirement": {
+            "type": "角色專屬",
+            "value": "[[characters:mxb52qg2debaj|諾亞]]"
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "讓角色講點別的，放鬆一下",
+          "effect": "",
+          "checkAttr": "魅力",
+          "requirement": {
+            "type": "角色專屬",
+            "value": "[[characters:mxb52qg2debaj|諾亞]]"
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "「那只是故事。」繼續走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "cd83711a517744b2",
+      "name": "被丟棄的東西",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "翻找有用的東西",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "讀那疊舊報紙",
+          "effect": "",
+          "checkAttr": "智力",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "記憶碎片+1",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "什麼都別動",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "4a339280f2804161",
+      "name": "壞掉的茶水間",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "翻翻冰箱",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "罐頭 X2",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "直接喝水龍頭的水",
+          "effect": "",
+          "checkAttr": "體質",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "什麼都別碰",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "52b43d571bb14392",
+      "name": "熟悉的背影",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "追上去",
+          "effect": "",
+          "checkAttr": "敏捷",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "損失狀態",
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {
+                "理智": -2
+              },
+              "items": "毛線帽 X1",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "拉住那個想追上去的人",
+          "effect": "",
+          "checkAttr": "魅力",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "你閉上眼睛，互相報名字",
+          "effect": "",
+          "checkAttr": "魅力",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "e5db1ac61a9c4c0b",
+      "name": "偏頭痛",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "咬牙快步通過",
+          "effect": "",
+          "checkAttr": "體質",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "喝杏仁水再走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": "持有道具",
+            "value": "[[items:mxaek2dohk8k8|杏仁水]]"
+          },
+          "results": [
+            {
+              "tags": [
+                "損失資源",
+                "恢復狀態"
+              ],
+              "text": "消耗杏仁水 X1",
+              "stats": {
+                "理智": 1,
+                "口渴": 3
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "替你按壓穴道",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": "能力",
+            "value": "[[abilities:mxb4jzrjzr5eg|急救訓練]]"
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "繞遠路，避開燈管密集的地方",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "bca552e3f7fb44bc",
+      "name": "三面鏡子",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "看那面裂開的鏡子",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "擦掉那面蒙霧的鏡子",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "出口進度",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "照那面乾淨的鏡子",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "不看，低頭走過去",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "82ec061c76074963",
+      "name": "上鎖的維修室",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "用力撞開",
+          "effect": "",
+          "checkAttr": "力量",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "放棄，繼續走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "97c858953fc5433b",
+      "name": "裝修中的區域",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "走進去看看",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "搬走門口的裝修材料",
+          "effect": "",
+          "checkAttr": "力量",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [
+                "損失狀態"
+              ],
+              "text": "",
+              "stats": {
+                "體力": -3
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "不要進去",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "8b04cac4e42b47bb",
+      "name": "褪色的壁紙",
+      "detail": "",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "一直走，走進水泥的那一邊",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "1",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "找找看有沒有那間橘色燈光的小房間",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "1 或 Level 2",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "先不走，再多探索幾步",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "869dc4f4346445ff",
+      "name": "哭著的小孩",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "獲得任務",
+                "恢復狀態"
+              ],
+              "text": "接取任務",
+              "stats": {
+                "理智": 1
+              },
+              "items": "",
+              "floors": "",
+              "quests": "[[quests:90a095eb6b3a4ba0|跑進管子裡的貓]]"
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "不接取任務",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": [
+        "90a095eb6b3a4ba0"
+      ]
+    },
+    {
+      "id": "51cb2bb4be9242b9",
+      "name": "物資箱",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "罐頭\n皇家口糧",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "41f7b845370f4804",
+      "name": "牛皮紙袋",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "一份文件的副本",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "cc0871e369244ae1",
+      "name": "透出陽光的門",
+      "detail": "",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "312",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "可再次選擇選項二之外的選項",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "15b246c7a3d64559",
+      "name": "說不上來的感覺",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "往讓人雞皮疙瘩的地方走",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "失敗：理智-3",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "652d85a846e543a0",
+      "name": "維修走廊裡的避難處",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "恢復狀態"
+              ],
+              "text": "",
+              "stats": {
+                "體力": 4,
+                "理智": 3
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": "能力",
+            "value": "[[abilities:mxb4jzrjzr5eg|急救訓練]]"
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "3e345e8db49e4ce1",
+      "name": "停電",
+      "detail": "",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "損失狀態",
+                "遇到怪物"
+              ],
+              "text": "",
+              "stats": {
+                "理智": -1
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "[[floors:mxbze80s7hxht|停電的樓上]]",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "da6b5f81359e4673",
+      "name": "一張列印的文章",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "智力",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "獲得能力 後室百科",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [
+                "損失狀態"
+              ],
+              "text": "",
+              "stats": {
+                "理智": -5
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "47280aa138064e08",
+      "name": "前往打烊的量販店的事件",
+      "detail": "",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "走進那扇亮著燈的自動門",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "197",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "4845757d507145e0",
+      "name": "不該存在這裡的車",
+      "detail": "",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "恢復狀態"
+              ],
+              "text": "",
+              "stats": {
+                "理智": 1,
+                "飢餓": 3
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "13c73cc7467b4294",
+      "name": "不該在這裡的木門",
+      "detail": "",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "627",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "efdd3e2adff94e75",
+      "name": "沒上鎖的防火門",
+      "detail": "",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "2",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "安頓"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "0",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "questIds": []
     }
   ],
   "abilities": [
@@ -13972,21 +16884,24 @@
       "name": "抱一下",
       "skillType": "主動",
       "cooldown": "每層一次",
-      "effect": "理智 +3"
+      "effect": "理智 +3",
+      "owners": "廓特斯特"
     },
     {
       "id": "3d20831ffd15476a",
       "name": "擺攤",
       "skillType": "主動",
       "cooldown": "六層一次",
-      "effect": "戰鬥外使用神祕魔方擺攤，只賣不收；可丟一樣東西換一批貨。"
+      "effect": "戰鬥外使用神祕魔方擺攤，只賣不收；可丟一樣東西換一批貨。",
+      "owners": "索拉爾"
     },
     {
       "id": "b1a4bd0e31394a92",
       "name": "刻印",
       "skillType": "主動",
       "cooldown": "一層一次",
-      "effect": "犧牲背包一把有附魔的近戰武器，將其中一條詞綴賦予左手武器；右手必須持有雷霆雕刻刀。最多五條。"
+      "effect": "犧牲背包一把有附魔的近戰武器，將其中一條詞綴賦予左手武器；右手必須持有雷霆雕刻刀。最多五條。",
+      "owners": "LA"
     }
   ],
   "unknownInfo": [
