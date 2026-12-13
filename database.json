@@ -75,7 +75,7 @@
         },
         {
           "code": "109",
-          "name": "噪音汙染",
+          "name": "噪音污染",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -231,7 +231,7 @@
       "entrances": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -248,7 +248,7 @@
     {
       "id": "mxaehw9j5011i",
       "code": "1",
-      "name": "停車場",
+      "name": "停車區",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -565,7 +565,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -690,7 +690,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -773,7 +773,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -824,7 +824,7 @@
       "exits": [
         {
           "code": "109",
-          "name": "噪音汙染",
+          "name": "噪音污染",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -960,7 +960,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -1078,7 +1078,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -1151,7 +1151,7 @@
         },
         {
           "code": "499",
-          "name": "下一站",
+          "name": "無盡的保齡球館",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -1202,7 +1202,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -1256,7 +1256,7 @@
         },
         {
           "code": "109",
-          "name": "噪音汙染",
+          "name": "噪音污染",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -1549,7 +1549,7 @@
         },
         {
           "code": "10.4",
-          "name": "麥田的盡頭",
+          "name": "收成季",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -1997,7 +1997,7 @@
         },
         {
           "code": "109",
-          "name": "噪音汙染",
+          "name": "噪音污染",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -2614,7 +2614,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -2675,7 +2675,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -3223,7 +3223,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -3539,7 +3539,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -3654,7 +3654,7 @@
     {
       "id": "mxc0e5nee5cel",
       "code": "109",
-      "name": "噪音汙染",
+      "name": "噪音污染",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -3723,7 +3723,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -3787,7 +3787,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -4012,7 +4012,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -4367,7 +4367,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -4387,7 +4387,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -4414,7 +4414,7 @@
       "exits": [
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -4749,7 +4749,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -5457,7 +5457,7 @@
     {
       "id": "cbda8a60509243e6b9e74454b8955c8b",
       "code": "188.8",
-      "name": "流水的窗戶",
+      "name": "淹水的窗戶",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -5796,7 +5796,7 @@
     {
       "id": "c207b3f6edf64d9cb8d9b28e87784db6",
       "code": "330.1",
-      "name": "孤寂之雲",
+      "name": "孤寂之雪",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -6223,7 +6223,7 @@
         },
         {
           "code": "1",
-          "name": "停車場",
+          "name": "停電的樓上",
           "event": "",
           "eventId": "",
           "detail": ""
@@ -7090,7 +7090,7 @@
     },
     {
       "id": "422bbe736e964439",
-      "name": "我們比原子還小",
+      "name": "比原子還小",
       "code": "567",
       "intro": "",
       "dangers": "",
@@ -7152,6 +7152,18 @@
       "id": "mxjsk2a6hoa3r",
       "code": "822",
       "name": "荒涼山谷",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "fd3dc224b7834fb1",
+      "code": "100",
+      "name": "無聲的聲音",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -7474,7 +7486,9 @@
       "detail": "",
       "characterExclusive": false,
       "statusImmune": false,
-      "sellPrice": 0
+      "sellPrice": 0,
+      "price": 3,
+      "effect": "一份8發"
     },
     {
       "id": "mxau9hl8b9u56",
@@ -7487,8 +7501,9 @@
       "detail": "一般的箭，任何弓都能用。有些商人會賣；拿木棍和釘子也做得出來。\n\n效果：一份 6 發",
       "characterExclusive": false,
       "statusImmune": false,
-      "effect": "一份 6 發",
-      "sellPrice": 0
+      "effect": "一份6發",
+      "sellPrice": 0,
+      "price": 3
     },
     {
       "id": "mxaubjcg18vup",
@@ -7643,7 +7658,9 @@
       "craftMaterial": false,
       "dropMonsters": "",
       "cures": "失溫",
-      "extraTags": []
+      "extraTags": [],
+      "price": 3,
+      "effect": "理智+2、飢餓+3、口渴+5；治療失溫"
     },
     {
       "id": "mxawzo3m0k8t5",
@@ -7753,7 +7770,8 @@
       "dropMonsters": "",
       "cures": "作嘔感",
       "extraTags": [],
-      "price": 4
+      "price": 3,
+      "effect": "體力+1；治療作嘔感"
     },
     {
       "id": "mxax9ke6bn7nl",
@@ -9363,8 +9381,11 @@
       "upgradeEffect": "近戰武器：25%讓敵人流血",
       "kind": "道具",
       "tags": [
+        "彈藥",
         "強化材料"
-      ]
+      ],
+      "effect": "一份6發",
+      "sellPrice": 0
     },
     {
       "id": "6262024d2db0437f",
@@ -9372,8 +9393,10 @@
       "kind": "裝備",
       "slot": "手部",
       "price": 3,
-      "effect": "戴著不會感染",
-      "sellPrice": 0
+      "effect": "免疫感染",
+      "sellPrice": 0,
+      "statusImmune": true,
+      "immuneStatuses": "感染"
     },
     {
       "id": "e91fb36019e34aee",
@@ -9588,7 +9611,7 @@
       "kind": "武器",
       "durability": 26,
       "oneCount": "1",
-      "oneSides": "8",
+      "oneSides": "6",
       "twoCount": "1",
       "twoSides": "8"
     },
@@ -9608,7 +9631,7 @@
       "kind": "武器",
       "durability": 16,
       "oneCount": "1",
-      "oneSides": "8",
+      "oneSides": "6",
       "twoCount": "1",
       "twoSides": "8"
     },
@@ -10128,7 +10151,7 @@
         "消耗品",
         "消狀態"
       ],
-      "cures": "疑神疑鬼\n疲勞",
+      "cures": "疑神疑鬼\n疲憊",
       "effect": "口渴+（數值未知）"
     },
     {
@@ -10254,7 +10277,10 @@
       "id": "6ef5416dde624b89",
       "name": "墨鏡",
       "sellPrice": 0,
-      "kind": "道具"
+      "kind": "裝備",
+      "price": 4,
+      "effect": "擋得住強光",
+      "slot": "飾品"
     },
     {
       "id": "dbff5b13477d410e",
@@ -10756,6 +10782,1251 @@
       "tags": [
         "彈藥"
       ]
+    },
+    {
+      "id": "d0980dc637b640d9",
+      "name": "碘片",
+      "price": 6,
+      "kind": "道具",
+      "effect": "體力+1；治療輻射灼傷"
+    },
+    {
+      "id": "2b4fd35d76434e48",
+      "name": "蓋格計數器",
+      "price": 14,
+      "kind": "裝備",
+      "effect": "更容易察覺線索",
+      "slot": "飾品"
+    },
+    {
+      "id": "e9093b2825bd4285",
+      "name": "可疑的杏仁水",
+      "price": 2,
+      "kind": "道具",
+      "effect": "理智-3、口渴+8"
+    },
+    {
+      "id": "81a58db910714239",
+      "name": "塑膠拖鞋",
+      "price": 1,
+      "kind": "裝備",
+      "effect": "逃跑-2、魅力+1",
+      "slot": "腳部"
+    },
+    {
+      "id": "fdef60a6fff94bc0",
+      "name": "薑餅人",
+      "price": 2,
+      "kind": "道具",
+      "effect": "理智+1、飢餓+5"
+    },
+    {
+      "id": "16e4ef7909534a4e",
+      "name": "壓乾的藍花",
+      "price": 9,
+      "kind": "裝備",
+      "effect": "戰鬥理智傷害-1、魅力+1",
+      "slot": "飾品"
+    },
+    {
+      "id": "87b6cfed37e84b61",
+      "name": "保險絲",
+      "price": 4,
+      "kind": "道具",
+      "effect": ""
+    },
+    {
+      "id": "94c7f5f9ac81438f",
+      "name": "一盆茼蒿",
+      "price": 3,
+      "kind": "道具",
+      "effect": "理智+2"
+    },
+    {
+      "id": "3af8177bc0294b97",
+      "name": "沒有響的那一發",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb62175x8o5q"
+      ],
+      "character": "愛娜",
+      "source": "The Fragmentation",
+      "effect": "QTE+0.3秒；恐懼+2；先攻+2；專屬技能慢下來的那一秒",
+      "extraTags": [],
+      "six2": 1,
+      "initiative": 2
+    },
+    {
+      "id": "0fcfbd7407824055",
+      "name": "擦得發亮的銀茶匙",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb62175x8o5q"
+      ],
+      "character": "愛娜",
+      "source": "366",
+      "effect": "吃東西飢餓多回1；理智上限+2；茶點時間全隊理智額外+1",
+      "extraTags": [],
+      "six3": 1,
+      "six5": 1
+    },
+    {
+      "id": "0398e648c98146c3",
+      "name": "貨車的後照鏡",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [],
+      "character": "雷夫",
+      "source": "1/1.1/11",
+      "effect": "QTE+0.3秒；先攻+3；逃跑+2",
+      "extraTags": [],
+      "six3": 2,
+      "initiative": 3,
+      "escape": 2
+    },
+    {
+      "id": "b9f56a8735a14fa6",
+      "name": "夜班識別證",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb3y0sh7o6f5"
+      ],
+      "character": "馬可",
+      "source": "8",
+      "effect": "戰鬥理智傷害-1；恐懼+2；免疫疲憊",
+      "extraTags": [],
+      "six1": 1,
+      "six5": 1,
+      "combatSanityReduction": 1,
+      "statusImmune": true,
+      "immuneStatuses": "疲憊"
+    },
+    {
+      "id": "9b1d4626a59443b0",
+      "name": "一整面牆的便條紙",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "c9f6f307b09b4914"
+      ],
+      "character": "小羅",
+      "source": "任意",
+      "effect": "QTE+0.3秒；戰鬥理智傷害-1；恐懼+3",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1,
+      "combatSanityReduction": 1
+    },
+    {
+      "id": "413ebb21db1d46dd",
+      "name": "舊纏手帶",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "a9f2123650494e2d"
+      ],
+      "character": "恆星",
+      "source": "0",
+      "effect": "QTE+0.3秒；先攻+2；免疫扭傷",
+      "extraTags": [],
+      "six0": 1,
+      "six1": 1,
+      "initiative": 2,
+      "statusImmune": true,
+      "immuneStatuses": "扭傷"
+    },
+    {
+      "id": "c99e63e9565f4908",
+      "name": "不滅的靈火(焱專屬)",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "6809c0b4a97846b3"
+      ],
+      "character": "焱",
+      "source": "聖劍與因果之地",
+      "effect": "免疫失溫、凍傷；休息體力多回2",
+      "extraTags": [],
+      "six0": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫\n凍傷"
+    },
+    {
+      "id": "08e6e0f4b9c04f91",
+      "name": "兔窩的乾草結",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "649c1bedbd424cf6"
+      ],
+      "character": "菟耳絲",
+      "source": "任意",
+      "effect": "察覺線索；逃跑+2",
+      "extraTags": [],
+      "six3": 1,
+      "escape": 2
+    },
+    {
+      "id": "8c33033030fd4dba",
+      "name": "入園貼紙",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "948b6b2d945543f2"
+      ],
+      "character": "橘子",
+      "source": "995",
+      "effect": "理智上限+2；逃跑+2；種因傷害+2",
+      "extraTags": [],
+      "six3": 1,
+      "six5": 1,
+      "escape": 2
+    },
+    {
+      "id": "9a397407b3904aeb",
+      "name": "換個不停的號碼牌",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxcm18aj9tnwe"
+      ],
+      "character": "口口口",
+      "source": "21",
+      "effect": "察覺線索；逃跑+2；繞路難度-2",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "escape": 2
+    },
+    {
+      "id": "d808979d368543bb",
+      "name": "小櫻的聽診器",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "ac8c938edcdc49ae"
+      ],
+      "character": "小櫻與鳳凰",
+      "source": "4",
+      "effect": "察覺線索；理智上限+3；先攻+2",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1,
+      "initiative": 2
+    },
+    {
+      "id": "8f9a75a2a5dc47c5",
+      "name": "設好鬧鐘的電子錶",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb52qg2debaj"
+      ],
+      "character": "諾亞",
+      "source": "10",
+      "effect": "QTE+0.5秒；察覺線索；先攻+2；免疫疲憊、精疲力竭、睡不著",
+      "extraTags": [],
+      "initiative": 2,
+      "statusImmune": true,
+      "immuneStatuses": "疲憊\n精疲力竭\n睡不著"
+    },
+    {
+      "id": "d9e246f7c1bd4b0a",
+      "name": "輝焰族的火星",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "d1c349bfcf8b4c44"
+      ],
+      "character": "Iris",
+      "source": "595",
+      "effect": "察覺線索；理智上限+2；每場初始+1魂",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1
+    },
+    {
+      "id": "cd4a657e6eb54b1c",
+      "name": "業績第一的胸針",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb47yp4hrg0p"
+      ],
+      "character": "理查",
+      "source": "0.2",
+      "effect": "戰鬥理智傷害-1；理智上限+2；恐懼+2",
+      "extraTags": [],
+      "six5": 2,
+      "combatSanityReduction": 1
+    },
+    {
+      "id": "1f04e615f04944a6",
+      "name": "穩定器的核心零件",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "be580e69c43b4ac6"
+      ],
+      "character": "白桃",
+      "source": "909/0/1/37",
+      "effect": "危險地形敏捷、力量+2；QTE+0.5秒；察覺線索；免疫作嘔感",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1,
+      "statusImmune": true,
+      "immuneStatuses": "作嘔感"
+    },
+    {
+      "id": "ae542fabdd624225",
+      "name": "窗上的冰花",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "dfd0a94e2692462f"
+      ],
+      "character": "千雪",
+      "source": "330.1",
+      "effect": "危險地形敏捷、力量+2；理智上限+2；冰面多撐一輪",
+      "extraTags": [],
+      "six2": 1,
+      "six1": 1
+    },
+    {
+      "id": "b9e9ed4f66784b8c",
+      "name": "旅人託付的信",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "be2904284b814c78"
+      ],
+      "character": "霧狐",
+      "source": "4",
+      "effect": "危險地形敏捷、力量+2；戰鬥理智傷害-1；逃跑+2",
+      "extraTags": [],
+      "six3": 1,
+      "six5": 1,
+      "escape": 2,
+      "combatSanityReduction": 1
+    },
+    {
+      "id": "393b941addf440d5",
+      "name": "別人的備份記憶卡",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxalk94hucjtc"
+      ],
+      "character": "莉莉",
+      "source": "2",
+      "effect": "QTE+0.3秒；察覺線索；先攻+2；逃跑+2",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "initiative": 2,
+      "escape": 2
+    },
+    {
+      "id": "48479dc401cc41b4",
+      "name": "一小瓶深海",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "864a04130ed141b4"
+      ],
+      "character": "普羅維登斯",
+      "source": "7.77",
+      "effect": "理智上限+2；逃跑+2；有水樓層理智額外+1；很熱不額外扣理智",
+      "extraTags": [],
+      "six1": 1,
+      "six5": 1,
+      "escape": 2
+    },
+    {
+      "id": "f07936a90caf46da",
+      "name": "寶物的碎片",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "c9f6f307b09b4914",
+        "1581a91494bf4f21"
+      ],
+      "character": "小羅/天雀",
+      "source": "995",
+      "effect": "全域理智傷害-1；理智上限+3；免疫失溫",
+      "extraTags": [],
+      "six5": 1,
+      "globalSanityReduction": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "6b315dfb43c24564",
+      "name": "一片時間",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "4f46fbe246ac4e3a"
+      ],
+      "character": "狐霖",
+      "source": "樞紐",
+      "effect": "先攻+4；第一回合必定先攻",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "initiative": 4
+    },
+    {
+      "id": "24954e9156f248f0",
+      "name": "還清的借據",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxcn33fi431kp"
+      ],
+      "character": "索拉爾",
+      "source": "5",
+      "effect": "理智上限+2；逃跑+2；擺攤商品+2",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "escape": 2
+    },
+    {
+      "id": "f3a326b3416f4bbb",
+      "name": "灰藍木的獵哨",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxclzymqlka41"
+      ],
+      "character": "廓特斯特",
+      "source": "45",
+      "effect": "恐懼+2；先攻+2",
+      "extraTags": [],
+      "six1": 1,
+      "six3": 1,
+      "initiative": 2
+    },
+    {
+      "id": "c215976685944519",
+      "name": "照得到自己的照片",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "79fc88b77a3d47a4"
+      ],
+      "character": "遊魂",
+      "source": "19",
+      "effect": "戰鬥理智傷害-1；察覺線索；理智上限+5",
+      "extraTags": [],
+      "six3": 1,
+      "combatSanityReduction": 1
+    },
+    {
+      "id": "8593d74fa6874fdf",
+      "name": "失散部隊的臂章",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "45855556af7e40a5"
+      ],
+      "character": "十龍",
+      "source": "???",
+      "effect": "理智上限+2；全隊恐懼+2",
+      "extraTags": [],
+      "six0": 1,
+      "six1": 1
+    },
+    {
+      "id": "1255b4db61b14cea",
+      "name": "一小塊安靜",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "8e907b55b8cc4980"
+      ],
+      "character": "墨虛",
+      "source": "100",
+      "effect": "理智上限+2；恐懼+2；雜音上限+1；壞劫體力理智額外+1",
+      "extraTags": []
+    },
+    {
+      "id": "1a876cbf50c847ee",
+      "name": "不滅的靈火(蒼空專屬)",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "562d45f64184470c"
+      ],
+      "character": "蒼空",
+      "source": "聖劍與因果之地",
+      "effect": "免疫失溫、凍傷；休息理智多回2",
+      "extraTags": [],
+      "six4": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫\n凍傷"
+    },
+    {
+      "id": "43536dd1b8a646bd",
+      "name": "沒沖洗的底片",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "aa05f51d61e04e14"
+      ],
+      "character": "石頭",
+      "source": "11",
+      "effect": "理智上限+2；恐懼+2；先攻+2；隊友倒下的下次行動命中+3、傷害+1d4",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "initiative": 2
+    },
+    {
+      "id": "80a537659f534ab8",
+      "name": "自己的展品說明牌",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxcn42kgdel1h"
+      ],
+      "character": "LA",
+      "source": "143",
+      "effect": "理智上限+2；恐懼+2；每場第一次雷霆烙印不耗耐久",
+      "extraTags": [],
+      "six1": 1,
+      "six3": 1
+    },
+    {
+      "id": "0c8bd5ddb85c404b",
+      "name": "只寫了幾頁的筆記本",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "be28128f23184298"
+      ],
+      "character": "夜",
+      "source": "4",
+      "effect": "理智上限+2；恐懼+2",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1
+    },
+    {
+      "id": "f9df1f191d9c4fd0",
+      "name": "霧裡的櫻枝",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "73f05592cb7a406d"
+      ],
+      "character": "悠梨奈",
+      "source": "118",
+      "effect": "察覺線索；恐懼+2；白花之祈多2輪",
+      "extraTags": [],
+      "six2": 1,
+      "six5": 1
+    },
+    {
+      "id": "63f15964f4a040cb",
+      "name": "寫著Lime的病患手環",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "6c1ea7f524d44e91"
+      ],
+      "character": "MT-40",
+      "source": "14",
+      "effect": "理智上限+2；恐懼+2；復活體力多+3",
+      "extraTags": [],
+      "six1": 1,
+      "six4": 1
+    },
+    {
+      "id": "01e04d2b0e004dcf",
+      "name": "教堂的彩色玻璃",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxcn0wo8r32d5"
+      ],
+      "character": "洛伊林",
+      "source": "306",
+      "effect": "理智上限+2；恐懼+2；休息禱告侵蝕-1",
+      "extraTags": [],
+      "six1": 1,
+      "six5": 1
+    },
+    {
+      "id": "f07fc986922d4046",
+      "name": "機房的散熱片",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb62tgnu2a73"
+      ],
+      "character": "玄",
+      "source": "15",
+      "effect": "危險地形敏捷、力量+2；理智上限+2；初始戰鬥技能少扣1理智",
+      "extraTags": [],
+      "six1": 1,
+      "six4": 1
+    },
+    {
+      "id": "71f1c1ceb4fe4652",
+      "name": "三色晶石",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "7aba38268956413f"
+      ],
+      "character": "軒克",
+      "source": "117",
+      "effect": "光源；理智上限+2；元素附靈次數+1",
+      "extraTags": [
+        "光源"
+      ],
+      "six2": 1,
+      "six4": 1
+    },
+    {
+      "id": "cd5611fc70984c7d",
+      "name": "旅者之憩的分會木牌",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "e25eaaed4edb450f"
+      ],
+      "character": "威斯特",
+      "source": "108",
+      "effect": "危險地形敏捷、力量+2；休息全隊理智+1",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1
+    },
+    {
+      "id": "0cc4d30fa4f345f0",
+      "name": "像素墨鏡",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "2a9ed8dd950b489e"
+      ],
+      "character": "天玄",
+      "source": "6.5",
+      "effect": "理智上限+2；擋強光；熟知習性的撤退次數+1",
+      "extraTags": [],
+      "six3": 1,
+      "six5": 1
+    },
+    {
+      "id": "6cc1ec51d90f41a2",
+      "name": "舊公寓的鑰匙",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "61d654de789a49f8"
+      ],
+      "character": "喵汰",
+      "source": "11",
+      "effect": "危險地形敏捷、力量+1；休息理智+1；理智上限+2；先攻+1；免疫睡不著",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "initiative": 1,
+      "statusImmune": true,
+      "immuneStatuses": "睡不著"
+    },
+    {
+      "id": "3ca1c06688804f79",
+      "name": "守墓小幽靈的提燈",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "a6300dbb562640af"
+      ],
+      "character": "麵狐",
+      "source": "207",
+      "effect": "光源；理智上限+2；恐懼+2；召喚物新增小幽靈可替隊友擋一次理智傷害",
+      "extraTags": [
+        "光源"
+      ],
+      "six5": 1
+    },
+    {
+      "id": "47c18fa5a58d4259",
+      "name": "算命攤的古銅錢",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb60k43j9ktj"
+      ],
+      "character": "七夜兩儀",
+      "source": "437",
+      "effect": "察覺線索；理智上限+2；看見別的路次數+1",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1
+    },
+    {
+      "id": "97dd1cb4f86447ee",
+      "name": "公路的貓眼",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "784cf947d124463f"
+      ],
+      "character": "托維",
+      "source": "400",
+      "effect": "理智上限+2；恐懼+2；追加星貓+1",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1
+    },
+    {
+      "id": "d7d2d4f15915437b",
+      "name": "擺渡的小燈",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "1024cf3a2c2440a5"
+      ],
+      "character": "以茳",
+      "source": "173",
+      "effect": "光源；理智上限+2；魂上限+1",
+      "extraTags": [
+        "光源"
+      ],
+      "six3": 1,
+      "six4": 1
+    },
+    {
+      "id": "df90f9b764a64c12",
+      "name": "第零號檔案",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "f0c35547d3e840b0"
+      ],
+      "character": "奈茲米",
+      "source": "任意",
+      "effect": "戰鬥理智傷害-1；察覺線索；恐懼+3；先攻+2；存檔點只需付3理智",
+      "extraTags": [],
+      "six4": 1,
+      "initiative": 2,
+      "combatSanityReduction": 1
+    },
+    {
+      "id": "99a1899be1f048b8",
+      "name": "還亮著的燈罩碎片",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "9f297245918945bd"
+      ],
+      "character": "系青",
+      "source": "393",
+      "effect": "光源；理智上限+2；白矮星每層撐2次",
+      "extraTags": [
+        "光源"
+      ],
+      "six2": 1,
+      "six4": 1
+    },
+    {
+      "id": "f67bf1125ff24814",
+      "name": "空白的木牌",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "07576cb36b5e4fd2"
+      ],
+      "character": "陰",
+      "source": "51",
+      "effect": "大失敗武器不脫手；恐懼+2；先攻+3",
+      "extraTags": [],
+      "six0": 1,
+      "six2": 1,
+      "initiative": 3
+    },
+    {
+      "id": "fa32813802ca46df",
+      "name": "一本學生回數票",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxclz9bywcgg7"
+      ],
+      "character": "綴流",
+      "source": "913",
+      "effect": "察覺線索；理智上限+2；記在票上記著的傷只需付三分之一",
+      "extraTags": [],
+      "six4": 1,
+      "six5": 1
+    },
+    {
+      "id": "0aa6a826102d48b6",
+      "name": "一隻藍白拖",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "ead6e14c601c4352"
+      ],
+      "character": "米香",
+      "source": "0",
+      "effect": "大失敗武器不脫手；戰鬥理智傷害-1；恐懼+3",
+      "extraTags": [],
+      "six3": 2,
+      "combatSanityReduction": 1
+    },
+    {
+      "id": "5df08cd71bd14d29",
+      "name": "留在起點的棋子",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "0752a356b0a640b3"
+      ],
+      "character": "大豆",
+      "source": "0.5",
+      "effect": "理智上限+2；先攻+2；每層拉回2次快迷失隊友",
+      "extraTags": [],
+      "six4": 1,
+      "six5": 1,
+      "initiative": 2
+    },
+    {
+      "id": "d6f19ea313d543de",
+      "name": "熱結晶",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "a916af75e4584c84"
+      ],
+      "character": "蘭龍龍",
+      "source": "221",
+      "effect": "先攻+2；免疫失溫；修武器多修2；鐵拳套傷害+1",
+      "extraTags": [],
+      "six0": 1,
+      "six4": 1,
+      "initiative": 2,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "7cb8097be0334318",
+      "name": "高山村落的風鈴",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "7b61da94c9f346d7"
+      ],
+      "character": "澤菲爾",
+      "source": "797",
+      "effect": "先攻+2；逃跑+2；槍管燙著那輪敵人下次攻擊命中-2，每場一次",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "initiative": 2,
+      "escape": 2
+    },
+    {
+      "id": "36aa24ff894849c4",
+      "name": "掛著雨珠的蜘蛛絲",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "cb1fc643717a48ea"
+      ],
+      "character": "比安卡",
+      "source": "410",
+      "effect": "理智上限+2；恐懼+2；原初的胎動敵人體力一半以下就算",
+      "extraTags": [],
+      "six0": 1,
+      "six3": 1
+    },
+    {
+      "id": "87165a9a5a9f4a7b",
+      "name": "首演的票根",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "mxb61esatelo8"
+      ],
+      "character": "奇美拉",
+      "source": "444",
+      "effect": "理智上限+2；恐懼+2；每場第一次演唱從導歌開始",
+      "extraTags": [],
+      "six3": 1,
+      "six5": 1
+    },
+    {
+      "id": "ae198edf9cb841c2",
+      "name": "雙月墜子",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "6a7fd3a7f65a4836"
+      ],
+      "character": "銀夕",
+      "source": "任意",
+      "effect": "戰鬥理智傷害-1；理智上限+3；恐懼+2；免疫失溫、失落",
+      "extraTags": [],
+      "six5": 1,
+      "combatSanityReduction": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫\n失落"
+    },
+    {
+      "id": "3a813763fd054892",
+      "name": "翻不過去的日曆紙",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "f016718cab7847c7"
+      ],
+      "character": "瞬",
+      "source": "85",
+      "effect": "理智上限+2；先攻+2；借你一刻撥快隊友命中+1、撥慢敵人命中-1",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1,
+      "initiative": 2
+    },
+    {
+      "id": "854248d6eff64832",
+      "name": "會轉的小星球",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "16ff1a21907145ce"
+      ],
+      "character": "星雲",
+      "source": "700",
+      "effect": "危險地形敏捷、力量+2；理智上限+2；智力檢定+2",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1
+    },
+    {
+      "id": "2a9f54f1314d4360",
+      "name": "寫了評語的樂譜",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "6b1ebf8055444780"
+      ],
+      "character": "離歌",
+      "source": "963",
+      "effect": "理智上限+2；恐懼+2；歌沒過每場重擲一次",
+      "extraTags": [],
+      "six1": 1,
+      "six4": 1
+    },
+    {
+      "id": "77c8d5abe0dc4285",
+      "name": "封好的小瓶",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "a5812872b913486a"
+      ],
+      "character": "陽",
+      "source": "666",
+      "effect": "理智上限+2；恐懼+3",
+      "extraTags": [],
+      "six3": 1,
+      "six4": 1
+    },
+    {
+      "id": "848860c3b87e4114",
+      "name": "霓虹色的備用電池",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "d3606f6600ac463d"
+      ],
+      "character": "艾拉",
+      "source": "396",
+      "effect": "危險地形敏捷、力量+2；先攻+2；攻擊無人機標記敵人第一下+3命中",
+      "extraTags": [],
+      "six2": 1,
+      "six4": 1,
+      "initiative": 2
+    },
+    {
+      "id": "4a9913812ef541ac",
+      "name": "不熄的火星",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "72cfc1577ac9491c"
+      ],
+      "character": "默染",
+      "source": "355",
+      "effect": "光源；休息理智+1；免疫失溫；傳火每場多一次",
+      "extraTags": [
+        "光源"
+      ],
+      "six4": 1,
+      "six5": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "64c0ea91334e4c5f",
+      "name": "至高耳語 「奇蹟&希望」",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "e74003f9d8404396"
+      ],
+      "character": "阿帕",
+      "source": "The Worst Fate",
+      "effect": "先攻+3；眷屬章冊封數+1",
+      "extraTags": [],
+      "six3": 1,
+      "initiative": 3
+    },
+    {
+      "id": "1b01649fc75149dc",
+      "name": "沙子往上流的沙漏髮夾",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "430b387549f34bd6"
+      ],
+      "character": "神話",
+      "source": "11",
+      "effect": "理智上限+2；先攻+2；每層全員檢定通過同組理智+1",
+      "extraTags": [],
+      "six2": 1,
+      "six5": 1,
+      "initiative": 2
+    },
+    {
+      "id": "1ed34de3326f4df2",
+      "name": "裝著琴聲的氣泡",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [],
+      "character": "霹靂",
+      "source": "7.2",
+      "effect": "理智上限+2；恐懼+2",
+      "extraTags": [],
+      "six3": 1,
+      "six5": 1
+    },
+    {
+      "id": "26cf52503a044f7b",
+      "name": "慢了幾分鐘的表",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "874181422bd845cd"
+      ],
+      "character": "究",
+      "source": "349",
+      "effect": "理智上限+2；恐懼+2；先攻+1；每場開場1層蓄能",
+      "extraTags": [],
+      "six2": 1,
+      "six3": 1,
+      "initiative": 1
+    },
+    {
+      "id": "3596a56c1e504d61",
+      "name": "另一張團名貼紙",
+      "kind": "裝備",
+      "slot": "飾品",
+      "characterExclusive": true,
+      "characterIds": [
+        "e6b2756b8aff435f"
+      ],
+      "character": "克伊",
+      "source": "0",
+      "effect": "理智上限+2；恐懼+2",
+      "extraTags": [],
+      "six1": 1,
+      "six3": 1
+    },
+    {
+      "id": "f1f034cb4da4461a",
+      "name": "寫著米香的舊項圈"
+    },
+    {
+      "id": "2d81729268144f96",
+      "name": "繪界調色盤"
+    },
+    {
+      "id": "4cf9ac71dcb4433f",
+      "name": "封印卷軸"
+    },
+    {
+      "id": "213be648a4524833",
+      "name": "妹妹織的紅圍巾"
+    },
+    {
+      "id": "7fb35c8dfcd94efa",
+      "name": "初羽"
+    },
+    {
+      "id": "72974c03ffcb4b96",
+      "name": "刻著名字的項鍊"
+    },
+    {
+      "id": "237275b31dfe4904",
+      "name": "霧燈籠"
+    },
+    {
+      "id": "17694056651a43b9",
+      "name": "寫滿名字的紙條"
+    },
+    {
+      "id": "2df3b5b8d31845ea",
+      "name": "狐尾領帶"
+    },
+    {
+      "id": "796ef3279f6442fa",
+      "name": "禁術手札"
+    },
+    {
+      "id": "d6a409ca715b4b3c",
+      "name": "勘探隊探索裝置"
+    },
+    {
+      "id": "c81043c468194dd6",
+      "name": "洪洪的紅圍巾"
+    },
+    {
+      "id": "d3de7c95983045cb",
+      "name": "祀衣"
+    },
+    {
+      "id": "feabbeb5f58646c9",
+      "name": "星歌貝斯"
+    },
+    {
+      "id": "572a806c0b684dec",
+      "name": "月牙木符"
+    },
+    {
+      "id": "c10b2adcbdbb4b67",
+      "name": "公會的見習徽章"
+    },
+    {
+      "id": "659b78a0cb194151",
+      "name": "破舊的經書"
+    },
+    {
+      "id": "d835d38c4c8c4897",
+      "name": "舊型智慧手錶"
+    },
+    {
+      "id": "e24ff0ea9b4c4e0f",
+      "name": "舊鈴鐺項圈"
+    },
+    {
+      "id": "b83e210987c7415c",
+      "name": "星星領巾"
+    },
+    {
+      "id": "8c613baecb78443d",
+      "name": "靈力護符"
+    },
+    {
+      "id": "84d1ff9588524e97",
+      "name": "風險骰子"
+    },
+    {
+      "id": "2e6c8b65397d4bc7",
+      "name": "不會融化的雪球"
+    },
+    {
+      "id": "1887738a88384026",
+      "name": "保溫杯"
+    },
+    {
+      "id": "d1449dc149994b0d",
+      "name": "御幣"
+    },
+    {
+      "id": "fbfbfe60f4d248de",
+      "name": "母親的項鍊"
+    },
+    {
+      "id": "d491d9316f954681",
+      "name": "異化相機"
+    },
+    {
+      "id": "5931412ca9334992",
+      "name": "永恆次元腰包"
     }
   ],
   "monsters": [
@@ -10972,7 +12243,9 @@
       "conditions": "前往 level11 爬上最高的樓頂插上旗子",
       "source": "10",
       "rewards": [],
-      "detail": ""
+      "detail": "",
+      "acceptFloor": "10",
+      "targetFloor": "11"
     },
     {
       "id": "193bd7812ab74b36",
@@ -10982,7 +12255,8 @@
       "conditions": "把流浪商人的信，送到 Level 1 後室殖民者那裡",
       "reportRequired": false,
       "detail": "接取位置：流浪商人（商店）",
-      "rewards": []
+      "rewards": [],
+      "acceptFloor": "1"
     },
     {
       "id": "90a095eb6b3a4ba0",
@@ -10992,7 +12266,8 @@
       "conditions": "到 Level 2 的管線走廊找到一隻橘色的貓，帶回 Level 1 給殖民者的小孩",
       "reportRequired": true,
       "detail": "接取事件：哭著的小孩\n回報位置：Level 1 殖民者的小孩",
-      "rewards": []
+      "rewards": [],
+      "acceptFloor": "1"
     },
     {
       "id": "33d018d6a1fa4f38",
@@ -11002,10 +12277,595 @@
       "conditions": "把一箱杏仁水，送到 Level 2 四處遊走的管線商人那裡",
       "reportRequired": false,
       "detail": "接取位置：霧裡的補給站（商店）",
-      "rewards": []
+      "rewards": [],
+      "acceptFloor": "1"
     }
   ],
-  "unique": [],
+  "unique": [
+    {
+      "id": "20d4225227f54dbd",
+      "name": "沒有響的那一發",
+      "character": "愛娜",
+      "source": "The Fragmentation",
+      "effect": "[[items:3af8177bc0294b97|沒有響的那一發]]\nQTE+0.3秒；恐懼+2；先攻+2；專屬技能慢下來的那一秒",
+      "itemId": "3af8177bc0294b97",
+      "characterId": "mxb62175x8o5q"
+    },
+    {
+      "id": "d66b33d8346941b9",
+      "name": "擦得發亮的銀茶匙",
+      "character": "愛娜",
+      "source": "366",
+      "effect": "[[items:0fcfbd7407824055|擦得發亮的銀茶匙]]\n吃東西飢餓多回1；理智上限+2；茶點時間全隊理智額外+1",
+      "itemId": "0fcfbd7407824055",
+      "characterId": "mxb62175x8o5q"
+    },
+    {
+      "id": "7002069e99df47a1",
+      "name": "貨車的後照鏡",
+      "character": "雷夫",
+      "source": "1/1.1/11",
+      "effect": "[[items:0398e648c98146c3|貨車的後照鏡]]\nQTE+0.3秒；先攻+3；逃跑+2",
+      "itemId": "0398e648c98146c3"
+    },
+    {
+      "id": "a60dc1c55d144125",
+      "name": "夜班識別證",
+      "character": "馬可",
+      "source": "8",
+      "effect": "[[items:b9f56a8735a14fa6|夜班識別證]]\n戰鬥理智傷害-1；恐懼+2；免疫疲憊",
+      "itemId": "b9f56a8735a14fa6",
+      "characterId": "mxb3y0sh7o6f5"
+    },
+    {
+      "id": "0b987385235946bb",
+      "name": "一整面牆的便條紙",
+      "character": "小羅",
+      "source": "任意",
+      "effect": "[[items:9b1d4626a59443b0|一整面牆的便條紙]]\nQTE+0.3秒；戰鬥理智傷害-1；恐懼+3",
+      "itemId": "9b1d4626a59443b0",
+      "characterId": "c9f6f307b09b4914"
+    },
+    {
+      "id": "2f65ab61e4d74a36",
+      "name": "舊纏手帶",
+      "character": "恆星",
+      "source": "0",
+      "effect": "[[items:413ebb21db1d46dd|舊纏手帶]]\nQTE+0.3秒；先攻+2；免疫扭傷",
+      "itemId": "413ebb21db1d46dd",
+      "characterId": "a9f2123650494e2d"
+    },
+    {
+      "id": "468771c99a344b36",
+      "name": "不滅的靈火(焱專屬)",
+      "character": "焱",
+      "source": "聖劍與因果之地",
+      "effect": "[[items:c99e63e9565f4908|不滅的靈火(焱專屬)]]\n免疫失溫、凍傷；休息體力多回2",
+      "itemId": "c99e63e9565f4908",
+      "characterId": "6809c0b4a97846b3"
+    },
+    {
+      "id": "6c7a7da1986b4bbd",
+      "name": "兔窩的乾草結",
+      "character": "菟耳絲",
+      "source": "任意",
+      "effect": "[[items:08e6e0f4b9c04f91|兔窩的乾草結]]\n察覺線索；逃跑+2",
+      "itemId": "08e6e0f4b9c04f91",
+      "characterId": "649c1bedbd424cf6"
+    },
+    {
+      "id": "5d22ea2a99024d59",
+      "name": "入園貼紙",
+      "character": "橘子",
+      "source": "995",
+      "effect": "[[items:8c33033030fd4dba|入園貼紙]]\n理智上限+2；逃跑+2；種因傷害+2",
+      "itemId": "8c33033030fd4dba",
+      "characterId": "948b6b2d945543f2"
+    },
+    {
+      "id": "c500f7906eae44b6",
+      "name": "換個不停的號碼牌",
+      "character": "口口口",
+      "source": "21",
+      "effect": "[[items:9a397407b3904aeb|換個不停的號碼牌]]\n察覺線索；逃跑+2；繞路難度-2",
+      "itemId": "9a397407b3904aeb",
+      "characterId": "mxcm18aj9tnwe"
+    },
+    {
+      "id": "d97d14a43ae84ad7",
+      "name": "小櫻的聽診器",
+      "character": "小櫻與鳳凰",
+      "source": "4",
+      "effect": "[[items:d808979d368543bb|小櫻的聽診器]]\n察覺線索；理智上限+3；先攻+2",
+      "itemId": "d808979d368543bb",
+      "characterId": "ac8c938edcdc49ae"
+    },
+    {
+      "id": "965fde5bf34c4ae8",
+      "name": "設好鬧鐘的電子錶",
+      "character": "諾亞",
+      "source": "10",
+      "effect": "[[items:8f9a75a2a5dc47c5|設好鬧鐘的電子錶]]\nQTE+0.5秒；察覺線索；先攻+2；免疫疲憊、精疲力竭、睡不著",
+      "itemId": "8f9a75a2a5dc47c5",
+      "characterId": "mxb52qg2debaj"
+    },
+    {
+      "id": "b044122cbfa5419a",
+      "name": "輝焰族的火星",
+      "character": "Iris",
+      "source": "595",
+      "effect": "[[items:d9e246f7c1bd4b0a|輝焰族的火星]]\n察覺線索；理智上限+2；每場初始+1魂",
+      "itemId": "d9e246f7c1bd4b0a",
+      "characterId": "d1c349bfcf8b4c44"
+    },
+    {
+      "id": "deae59ebdde64259",
+      "name": "業績第一的胸針",
+      "character": "理查",
+      "source": "0.2",
+      "effect": "[[items:cd4a657e6eb54b1c|業績第一的胸針]]\n戰鬥理智傷害-1；理智上限+2；恐懼+2",
+      "itemId": "cd4a657e6eb54b1c",
+      "characterId": "mxb47yp4hrg0p"
+    },
+    {
+      "id": "4763b780279b46c1",
+      "name": "穩定器的核心零件",
+      "character": "白桃",
+      "source": "909/0/1/37",
+      "effect": "[[items:1f04e615f04944a6|穩定器的核心零件]]\n危險地形敏捷、力量+2；QTE+0.5秒；察覺線索；免疫作嘔感",
+      "itemId": "1f04e615f04944a6",
+      "characterId": "be580e69c43b4ac6"
+    },
+    {
+      "id": "c35f19f7e95e4c9f",
+      "name": "窗上的冰花",
+      "character": "千雪",
+      "source": "330.1",
+      "effect": "[[items:ae542fabdd624225|窗上的冰花]]\n危險地形敏捷、力量+2；理智上限+2；冰面多撐一輪",
+      "itemId": "ae542fabdd624225",
+      "characterId": "dfd0a94e2692462f"
+    },
+    {
+      "id": "da4f5fb509e44b5c",
+      "name": "旅人託付的信",
+      "character": "霧狐",
+      "source": "4",
+      "effect": "[[items:b9e9ed4f66784b8c|旅人託付的信]]\n危險地形敏捷、力量+2；戰鬥理智傷害-1；逃跑+2",
+      "itemId": "b9e9ed4f66784b8c",
+      "characterId": "be2904284b814c78"
+    },
+    {
+      "id": "73c06a45cd21415d",
+      "name": "別人的備份記憶卡",
+      "character": "莉莉",
+      "source": "2",
+      "effect": "[[items:393b941addf440d5|別人的備份記憶卡]]\nQTE+0.3秒；察覺線索；先攻+2；逃跑+2",
+      "itemId": "393b941addf440d5",
+      "characterId": "mxalk94hucjtc"
+    },
+    {
+      "id": "8208182d6336434b",
+      "name": "一小瓶深海",
+      "character": "普羅維登斯",
+      "source": "7.77",
+      "effect": "[[items:48479dc401cc41b4|一小瓶深海]]\n理智上限+2；逃跑+2；有水樓層理智額外+1；很熱不額外扣理智",
+      "itemId": "48479dc401cc41b4",
+      "characterId": "864a04130ed141b4"
+    },
+    {
+      "id": "d63c5283a9ca47cb",
+      "name": "寶物的碎片",
+      "character": "小羅",
+      "source": "995",
+      "effect": "[[items:f07936a90caf46da|寶物的碎片]]\n全域理智傷害-1；理智上限+3；免疫失溫",
+      "itemId": "f07936a90caf46da",
+      "characterId": "c9f6f307b09b4914"
+    },
+    {
+      "id": "7fa593dcb58b49ab",
+      "name": "寶物的碎片",
+      "character": "天雀",
+      "source": "995",
+      "effect": "[[items:f07936a90caf46da|寶物的碎片]]\n全域理智傷害-1；理智上限+3；免疫失溫",
+      "itemId": "f07936a90caf46da",
+      "characterId": "1581a91494bf4f21"
+    },
+    {
+      "id": "853dea0afd714133",
+      "name": "一片時間",
+      "character": "狐霖",
+      "source": "樞紐",
+      "effect": "[[items:6b315dfb43c24564|一片時間]]\n先攻+4；第一回合必定先攻",
+      "itemId": "6b315dfb43c24564",
+      "characterId": "4f46fbe246ac4e3a"
+    },
+    {
+      "id": "2f256ed11bc44ccc",
+      "name": "還清的借據",
+      "character": "索拉爾",
+      "source": "5",
+      "effect": "[[items:24954e9156f248f0|還清的借據]]\n理智上限+2；逃跑+2；擺攤商品+2",
+      "itemId": "24954e9156f248f0",
+      "characterId": "mxcn33fi431kp"
+    },
+    {
+      "id": "4ddcbdfea5a44be9",
+      "name": "灰藍木的獵哨",
+      "character": "廓特斯特",
+      "source": "45",
+      "effect": "[[items:f3a326b3416f4bbb|灰藍木的獵哨]]\n恐懼+2；先攻+2",
+      "itemId": "f3a326b3416f4bbb",
+      "characterId": "mxclzymqlka41"
+    },
+    {
+      "id": "376faa2f7e0c4dae",
+      "name": "照得到自己的照片",
+      "character": "遊魂",
+      "source": "19",
+      "effect": "[[items:c215976685944519|照得到自己的照片]]\n戰鬥理智傷害-1；察覺線索；理智上限+5",
+      "itemId": "c215976685944519",
+      "characterId": "79fc88b77a3d47a4"
+    },
+    {
+      "id": "3fa7d56de7384a25",
+      "name": "失散部隊的臂章",
+      "character": "十龍",
+      "source": "???",
+      "effect": "[[items:8593d74fa6874fdf|失散部隊的臂章]]\n理智上限+2；全隊恐懼+2",
+      "itemId": "8593d74fa6874fdf",
+      "characterId": "45855556af7e40a5"
+    },
+    {
+      "id": "ec74754a42934061",
+      "name": "一小塊安靜",
+      "character": "墨虛",
+      "source": "100",
+      "effect": "[[items:1255b4db61b14cea|一小塊安靜]]\n理智上限+2；恐懼+2；雜音上限+1；壞劫體力理智額外+1",
+      "itemId": "1255b4db61b14cea",
+      "characterId": "8e907b55b8cc4980"
+    },
+    {
+      "id": "daea58ad45f34a7c",
+      "name": "不滅的靈火(蒼空專屬)",
+      "character": "蒼空",
+      "source": "聖劍與因果之地",
+      "effect": "[[items:1a876cbf50c847ee|不滅的靈火(蒼空專屬)]]\n免疫失溫、凍傷；休息理智多回2",
+      "itemId": "1a876cbf50c847ee",
+      "characterId": "562d45f64184470c"
+    },
+    {
+      "id": "686b9f7add854b41",
+      "name": "沒沖洗的底片",
+      "character": "石頭",
+      "source": "11",
+      "effect": "[[items:43536dd1b8a646bd|沒沖洗的底片]]\n理智上限+2；恐懼+2；先攻+2；隊友倒下的下次行動命中+3、傷害+1d4",
+      "itemId": "43536dd1b8a646bd",
+      "characterId": "aa05f51d61e04e14"
+    },
+    {
+      "id": "52d16c8de0dc48d3",
+      "name": "自己的展品說明牌",
+      "character": "LA",
+      "source": "143",
+      "effect": "[[items:80a537659f534ab8|自己的展品說明牌]]\n理智上限+2；恐懼+2；每場第一次雷霆烙印不耗耐久",
+      "itemId": "80a537659f534ab8",
+      "characterId": "mxcn42kgdel1h"
+    },
+    {
+      "id": "faf2712b7f79470e",
+      "name": "只寫了幾頁的筆記本",
+      "character": "夜",
+      "source": "4",
+      "effect": "[[items:0c8bd5ddb85c404b|只寫了幾頁的筆記本]]\n理智上限+2；恐懼+2",
+      "itemId": "0c8bd5ddb85c404b",
+      "characterId": "be28128f23184298"
+    },
+    {
+      "id": "46859893f93447bb",
+      "name": "霧裡的櫻枝",
+      "character": "悠梨奈",
+      "source": "118",
+      "effect": "[[items:f9df1f191d9c4fd0|霧裡的櫻枝]]\n察覺線索；恐懼+2；白花之祈多2輪",
+      "itemId": "f9df1f191d9c4fd0",
+      "characterId": "73f05592cb7a406d"
+    },
+    {
+      "id": "16666b3ac2ca42c4",
+      "name": "寫著Lime的病患手環",
+      "character": "MT-40",
+      "source": "14",
+      "effect": "[[items:63f15964f4a040cb|寫著Lime的病患手環]]\n理智上限+2；恐懼+2；復活體力多+3",
+      "itemId": "63f15964f4a040cb",
+      "characterId": "6c1ea7f524d44e91"
+    },
+    {
+      "id": "0c8e4593e427444d",
+      "name": "教堂的彩色玻璃",
+      "character": "洛伊林",
+      "source": "306",
+      "effect": "[[items:01e04d2b0e004dcf|教堂的彩色玻璃]]\n理智上限+2；恐懼+2；休息禱告侵蝕-1",
+      "itemId": "01e04d2b0e004dcf",
+      "characterId": "mxcn0wo8r32d5"
+    },
+    {
+      "id": "40fd4fc75e084250",
+      "name": "機房的散熱片",
+      "character": "玄",
+      "source": "15",
+      "effect": "[[items:f07fc986922d4046|機房的散熱片]]\n危險地形敏捷、力量+2；理智上限+2；初始戰鬥技能少扣1理智",
+      "itemId": "f07fc986922d4046",
+      "characterId": "mxb62tgnu2a73"
+    },
+    {
+      "id": "e0aff06cb3774089",
+      "name": "三色晶石",
+      "character": "軒克",
+      "source": "117",
+      "effect": "[[items:71f1c1ceb4fe4652|三色晶石]]\n光源；理智上限+2；元素附靈次數+1",
+      "itemId": "71f1c1ceb4fe4652",
+      "characterId": "7aba38268956413f"
+    },
+    {
+      "id": "9b4b0bdcdb6d4115",
+      "name": "旅者之憩的分會木牌",
+      "character": "威斯特",
+      "source": "108",
+      "effect": "[[items:cd5611fc70984c7d|旅者之憩的分會木牌]]\n危險地形敏捷、力量+2；休息全隊理智+1",
+      "itemId": "cd5611fc70984c7d",
+      "characterId": "e25eaaed4edb450f"
+    },
+    {
+      "id": "baa4b87de9a94353",
+      "name": "像素墨鏡",
+      "character": "天玄",
+      "source": "6.5",
+      "effect": "[[items:0cc4d30fa4f345f0|像素墨鏡]]\n理智上限+2；擋強光；熟知習性的撤退次數+1",
+      "itemId": "0cc4d30fa4f345f0",
+      "characterId": "2a9ed8dd950b489e"
+    },
+    {
+      "id": "fb5f975ac7384689",
+      "name": "舊公寓的鑰匙",
+      "character": "喵汰",
+      "source": "11",
+      "effect": "[[items:6cc1ec51d90f41a2|舊公寓的鑰匙]]\n危險地形敏捷、力量+1；休息理智+1；理智上限+2；先攻+1；免疫睡不著",
+      "itemId": "6cc1ec51d90f41a2",
+      "characterId": "61d654de789a49f8"
+    },
+    {
+      "id": "89263c29933343aa",
+      "name": "守墓小幽靈的提燈",
+      "character": "麵狐",
+      "source": "207",
+      "effect": "[[items:3ca1c06688804f79|守墓小幽靈的提燈]]\n光源；理智上限+2；恐懼+2；召喚物新增小幽靈可替隊友擋一次理智傷害",
+      "itemId": "3ca1c06688804f79",
+      "characterId": "a6300dbb562640af"
+    },
+    {
+      "id": "2029855eb5a649ae",
+      "name": "算命攤的古銅錢",
+      "character": "七夜兩儀",
+      "source": "437",
+      "effect": "[[items:47c18fa5a58d4259|算命攤的古銅錢]]\n察覺線索；理智上限+2；看見別的路次數+1",
+      "itemId": "47c18fa5a58d4259",
+      "characterId": "mxb60k43j9ktj"
+    },
+    {
+      "id": "929328243f7049b5",
+      "name": "公路的貓眼",
+      "character": "托維",
+      "source": "400",
+      "effect": "[[items:97dd1cb4f86447ee|公路的貓眼]]\n理智上限+2；恐懼+2；追加星貓+1",
+      "itemId": "97dd1cb4f86447ee",
+      "characterId": "784cf947d124463f"
+    },
+    {
+      "id": "208bf508af374c30",
+      "name": "擺渡的小燈",
+      "character": "以茳",
+      "source": "173",
+      "effect": "[[items:d7d2d4f15915437b|擺渡的小燈]]\n光源；理智上限+2；魂上限+1",
+      "itemId": "d7d2d4f15915437b",
+      "characterId": "1024cf3a2c2440a5"
+    },
+    {
+      "id": "eb670b9f7ac840a9",
+      "name": "第零號檔案",
+      "character": "奈茲米",
+      "source": "任意",
+      "effect": "[[items:df90f9b764a64c12|第零號檔案]]\n戰鬥理智傷害-1；察覺線索；恐懼+3；先攻+2；存檔點只需付3理智",
+      "itemId": "df90f9b764a64c12",
+      "characterId": "f0c35547d3e840b0"
+    },
+    {
+      "id": "af59e8891fb04ee5",
+      "name": "還亮著的燈罩碎片",
+      "character": "系青",
+      "source": "393",
+      "effect": "[[items:99a1899be1f048b8|還亮著的燈罩碎片]]\n光源；理智上限+2；白矮星每層撐2次",
+      "itemId": "99a1899be1f048b8",
+      "characterId": "9f297245918945bd"
+    },
+    {
+      "id": "e68334fe8b1f443e",
+      "name": "空白的木牌",
+      "character": "陰",
+      "source": "51",
+      "effect": "[[items:f67bf1125ff24814|空白的木牌]]\n大失敗武器不脫手；恐懼+2；先攻+3",
+      "itemId": "f67bf1125ff24814",
+      "characterId": "07576cb36b5e4fd2"
+    },
+    {
+      "id": "56adf90084244698",
+      "name": "一本學生回數票",
+      "character": "綴流",
+      "source": "913",
+      "effect": "[[items:fa32813802ca46df|一本學生回數票]]\n察覺線索；理智上限+2；記在票上記著的傷只需付三分之一",
+      "itemId": "fa32813802ca46df",
+      "characterId": "mxclz9bywcgg7"
+    },
+    {
+      "id": "4a5aa0d8af064930",
+      "name": "一隻藍白拖",
+      "character": "米香",
+      "source": "0",
+      "effect": "[[items:0aa6a826102d48b6|一隻藍白拖]]\n大失敗武器不脫手；戰鬥理智傷害-1；恐懼+3",
+      "itemId": "0aa6a826102d48b6",
+      "characterId": "ead6e14c601c4352"
+    },
+    {
+      "id": "4f942b555d7e48ad",
+      "name": "留在起點的棋子",
+      "character": "大豆",
+      "source": "0.5",
+      "effect": "[[items:5df08cd71bd14d29|留在起點的棋子]]\n理智上限+2；先攻+2；每層拉回2次快迷失隊友",
+      "itemId": "5df08cd71bd14d29",
+      "characterId": "0752a356b0a640b3"
+    },
+    {
+      "id": "3a700e1b4b354ec5",
+      "name": "熱結晶",
+      "character": "蘭龍龍",
+      "source": "221",
+      "effect": "[[items:d6f19ea313d543de|熱結晶]]\n先攻+2；免疫失溫；修武器多修2；鐵拳套傷害+1",
+      "itemId": "d6f19ea313d543de",
+      "characterId": "a916af75e4584c84"
+    },
+    {
+      "id": "9b9bd5d07a124cb9",
+      "name": "高山村落的風鈴",
+      "character": "澤菲爾",
+      "source": "797",
+      "effect": "[[items:7cb8097be0334318|高山村落的風鈴]]\n先攻+2；逃跑+2；槍管燙著那輪敵人下次攻擊命中-2，每場一次",
+      "itemId": "7cb8097be0334318",
+      "characterId": "7b61da94c9f346d7"
+    },
+    {
+      "id": "768a88d7f9bb4585",
+      "name": "掛著雨珠的蜘蛛絲",
+      "character": "比安卡",
+      "source": "410",
+      "effect": "[[items:36aa24ff894849c4|掛著雨珠的蜘蛛絲]]\n理智上限+2；恐懼+2；原初的胎動敵人體力一半以下就算",
+      "itemId": "36aa24ff894849c4",
+      "characterId": "cb1fc643717a48ea"
+    },
+    {
+      "id": "6b684b5f69bb45f7",
+      "name": "首演的票根",
+      "character": "奇美拉",
+      "source": "444",
+      "effect": "[[items:87165a9a5a9f4a7b|首演的票根]]\n理智上限+2；恐懼+2；每場第一次演唱從導歌開始",
+      "itemId": "87165a9a5a9f4a7b",
+      "characterId": "mxb61esatelo8"
+    },
+    {
+      "id": "53b5e44136eb463f",
+      "name": "雙月墜子",
+      "character": "銀夕",
+      "source": "任意",
+      "effect": "[[items:ae198edf9cb841c2|雙月墜子]]\n戰鬥理智傷害-1；理智上限+3；恐懼+2；免疫失溫、失落",
+      "itemId": "ae198edf9cb841c2",
+      "characterId": "6a7fd3a7f65a4836"
+    },
+    {
+      "id": "e9cb11ba2b234923",
+      "name": "翻不過去的日曆紙",
+      "character": "瞬",
+      "source": "85",
+      "effect": "[[items:3a813763fd054892|翻不過去的日曆紙]]\n理智上限+2；先攻+2；借你一刻撥快隊友命中+1、撥慢敵人命中-1",
+      "itemId": "3a813763fd054892",
+      "characterId": "f016718cab7847c7"
+    },
+    {
+      "id": "d1a9b3d36d14430e",
+      "name": "會轉的小星球",
+      "character": "星雲",
+      "source": "700",
+      "effect": "[[items:854248d6eff64832|會轉的小星球]]\n危險地形敏捷、力量+2；理智上限+2；智力檢定+2",
+      "itemId": "854248d6eff64832",
+      "characterId": "16ff1a21907145ce"
+    },
+    {
+      "id": "ecd61bdc7fa14120",
+      "name": "寫了評語的樂譜",
+      "character": "離歌",
+      "source": "963",
+      "effect": "[[items:2a9f54f1314d4360|寫了評語的樂譜]]\n理智上限+2；恐懼+2；歌沒過每場重擲一次",
+      "itemId": "2a9f54f1314d4360",
+      "characterId": "6b1ebf8055444780"
+    },
+    {
+      "id": "aaa51c0cb0494e4e",
+      "name": "封好的小瓶",
+      "character": "陽",
+      "source": "666",
+      "effect": "[[items:77c8d5abe0dc4285|封好的小瓶]]\n理智上限+2；恐懼+3",
+      "itemId": "77c8d5abe0dc4285",
+      "characterId": "a5812872b913486a"
+    },
+    {
+      "id": "acd85610ef654209",
+      "name": "霓虹色的備用電池",
+      "character": "艾拉",
+      "source": "396",
+      "effect": "[[items:848860c3b87e4114|霓虹色的備用電池]]\n危險地形敏捷、力量+2；先攻+2；攻擊無人機標記敵人第一下+3命中",
+      "itemId": "848860c3b87e4114",
+      "characterId": "d3606f6600ac463d"
+    },
+    {
+      "id": "a1dfd4b3e3b7423b",
+      "name": "不熄的火星",
+      "character": "默染",
+      "source": "355",
+      "effect": "[[items:4a9913812ef541ac|不熄的火星]]\n光源；休息理智+1；免疫失溫；傳火每場多一次",
+      "itemId": "4a9913812ef541ac",
+      "characterId": "72cfc1577ac9491c"
+    },
+    {
+      "id": "1222f24638c74f5e",
+      "name": "至高耳語 「奇蹟&希望」",
+      "character": "阿帕",
+      "source": "The Worst Fate",
+      "effect": "[[items:64c0ea91334e4c5f|至高耳語 「奇蹟&希望」]]\n先攻+3；眷屬章冊封數+1",
+      "itemId": "64c0ea91334e4c5f",
+      "characterId": "e74003f9d8404396"
+    },
+    {
+      "id": "9b7d5cbe4a5940ee",
+      "name": "沙子往上流的沙漏髮夾",
+      "character": "神話",
+      "source": "11",
+      "effect": "[[items:1b01649fc75149dc|沙子往上流的沙漏髮夾]]\n理智上限+2；先攻+2；每層全員檢定通過同組理智+1",
+      "itemId": "1b01649fc75149dc",
+      "characterId": "430b387549f34bd6"
+    },
+    {
+      "id": "90d8a30033b74c34",
+      "name": "裝著琴聲的氣泡",
+      "character": "霹靂",
+      "source": "7.2",
+      "effect": "[[items:1ed34de3326f4df2|裝著琴聲的氣泡]]\n理智上限+2；恐懼+2",
+      "itemId": "1ed34de3326f4df2"
+    },
+    {
+      "id": "8e92de2c584f4f87",
+      "name": "慢了幾分鐘的表",
+      "character": "究",
+      "source": "349",
+      "effect": "[[items:26cf52503a044f7b|慢了幾分鐘的表]]\n理智上限+2；恐懼+2；先攻+1；每場開場1層蓄能",
+      "itemId": "26cf52503a044f7b",
+      "characterId": "874181422bd845cd"
+    },
+    {
+      "id": "b060c2bff04144e6",
+      "name": "另一張團名貼紙",
+      "character": "克伊",
+      "source": "0",
+      "effect": "[[items:3596a56c1e504d61|另一張團名貼紙]]\n理智上限+2；恐懼+2",
+      "itemId": "3596a56c1e504d61",
+      "characterId": "e6b2756b8aff435f"
+    }
+  ],
   "craft": [
     {
       "id": "fc02d29536474ce9",
@@ -11059,7 +12919,7 @@
       "id": "764ea06edde74fb8",
       "name": "自製電擊器",
       "craftType": "合成表",
-      "recipe": "長木棍\n保險絲\n多用途工具箱",
+      "recipe": "長木棍\n保險絲\n多用途工具組",
       "result": "自製電擊器",
       "detail": ""
     },
@@ -11067,7 +12927,7 @@
       "id": "f91e6562a77442a5",
       "name": "管子獵槍",
       "craftType": "合成表",
-      "recipe": "水管\n膠帶\n多用途工具箱",
+      "recipe": "水管\n膠帶\n多用途工具組",
       "result": "管子獵槍",
       "detail": ""
     },
@@ -11107,7 +12967,7 @@
       "id": "d57b573870e74ee2",
       "name": "朱紅石刃",
       "craftType": "合成表",
-      "recipe": "鳥居碎片\n膠帶/破布\n磨刀石/工具組",
+      "recipe": "鳥居碎片\n膠帶/破布\n磨刀石/多用途工具組",
       "result": "朱紅石刃",
       "detail": ""
     },
@@ -11147,7 +13007,7 @@
       "id": "607dbe4abca84059",
       "name": "箭",
       "craftType": "合成表",
-      "recipe": "釘子\n木棍\n工具組/美工刀",
+      "recipe": "釘子\n木棍\n多用途工具組/美工刀",
       "result": "箭 X4",
       "detail": ""
     },
@@ -11155,7 +13015,7 @@
       "id": "fd9e4cacd8844437",
       "name": "弩箭",
       "craftType": "合成表",
-      "recipe": "釘子\n木棍\n工具組/美工刀",
+      "recipe": "釘子\n木棍\n多用途工具組/美工刀",
       "result": "弩箭 X4",
       "detail": ""
     },
@@ -11235,7 +13095,7 @@
       "id": "48660569a2854f4e",
       "name": "合金內襯外套",
       "craftType": "合成表",
-      "recipe": "皮夾克(外套類)\n特里普斯合金 X2",
+      "recipe": "外套\n特里普斯合金 X2",
       "result": "合金內襯外套",
       "detail": ""
     },
@@ -11291,7 +13151,7 @@
       "id": "8b149e57b3064ba4",
       "name": "濕布口罩",
       "craftType": "合成表",
-      "recipe": "破布\n杏仁水/水",
+      "recipe": "破布\n杏仁水/瓶裝水",
       "result": "濕布口罩",
       "detail": ""
     },
@@ -11339,7 +13199,7 @@
       "id": "51deb282f66b4f86",
       "name": "釘刺外套",
       "craftType": "合成表",
-      "recipe": "厚外套\n工具組/鐵鎚\n釘子",
+      "recipe": "厚外套\n多用途工具組/鐵鎚\n釘子",
       "result": "釘刺外套",
       "detail": ""
     },
@@ -11347,7 +13207,7 @@
       "id": "93b4223c91304e9b",
       "name": "改造擬態手套",
       "craftType": "合成表",
-      "recipe": "擬態手套\n膠帶\n工具組",
+      "recipe": "擬態手套\n膠帶\n多用途工具組",
       "result": "改造擬態手套",
       "detail": ""
     },
@@ -11411,7 +13271,7 @@
       "id": "c088c923e32244df",
       "name": "熱湯",
       "craftType": "合成表",
-      "recipe": "罐頭\n水\n熱源",
+      "recipe": "罐頭\n瓶裝水\n熱源",
       "result": "熱湯",
       "detail": ""
     },
@@ -11419,7 +13279,7 @@
       "id": "26e3210661234bef",
       "name": "濕敷布",
       "craftType": "合成表",
-      "recipe": "破布\n杏仁水/水",
+      "recipe": "破布\n杏仁水/瓶裝水",
       "result": "濕敷布",
       "detail": ""
     },
@@ -11443,7 +13303,7 @@
       "id": "312ad1567c6f45ad",
       "name": "鹹魚乾",
       "craftType": "合成表",
-      "recipe": "粗鹽巴\n生的白色魚肉",
+      "recipe": "粗海鹽\n生的白色魚肉",
       "result": "鹹魚乾",
       "detail": ""
     },
@@ -12449,7 +14309,8 @@
       "體質": "4",
       "感知": "4",
       "智力": "0",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:f1f034cb4da4461a|寫著米香的舊項圈]]"
     },
     {
       "id": "07576cb36b5e4fd2",
@@ -12473,7 +14334,7 @@
     },
     {
       "id": "7ed4c1217d434c19",
-      "name": "小獨",
+      "name": "小猦",
       "alias": "畫布中的執筆者",
       "race": "犬與狼",
       "stats": {
@@ -12489,7 +14350,8 @@
       "體質": "1",
       "感知": "1",
       "智力": "4",
-      "魅力": "5"
+      "魅力": "5",
+      "initialItems": "[[items:2d81729268144f96|繪界調色盤]]"
     },
     {
       "id": "4ae6dc889a804377",
@@ -12529,7 +14391,8 @@
       "體質": "1",
       "感知": "2",
       "智力": "2",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:4cf9ac71dcb4433f|封印卷軸]]"
     },
     {
       "id": "1560fa83fde544e9",
@@ -12549,7 +14412,8 @@
       "體質": "1",
       "感知": "3",
       "智力": "1",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:213be648a4524833|妹妹織的紅圍巾]]"
     },
     {
       "id": "1f34214ad31f455b",
@@ -12613,7 +14477,7 @@
     },
     {
       "id": "1024cf3a2c2440a5",
-      "name": "以芷",
+      "name": "以茳",
       "alias": "睡不飽的住院醫師",
       "race": "犬與狼",
       "stats": {
@@ -12669,7 +14533,8 @@
       "體質": "1",
       "感知": "5",
       "智力": "1",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:7fb35c8dfcd94efa|初羽]]"
     },
     {
       "id": "6c1ea7f524d44e91",
@@ -12709,7 +14574,8 @@
       "體質": "3",
       "感知": "2",
       "智力": "2",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:72974c03ffcb4b96|刻著名字的項鍊]]"
     },
     {
       "id": "0f50a977f73b48f4",
@@ -12793,7 +14659,8 @@
       "體質": "2",
       "感知": "2",
       "智力": "2",
-      "魅力": "2"
+      "魅力": "2",
+      "initialItems": "[[items:237275b31dfe4904|霧燈籠]]"
     },
     {
       "id": "79fc88b77a3d47a4",
@@ -12813,7 +14680,8 @@
       "體質": "3",
       "感知": "4",
       "智力": "1",
-      "魅力": "2"
+      "魅力": "2",
+      "initialItems": "[[items:17694056651a43b9|寫滿名字的紙條]]"
     },
     {
       "id": "a6300dbb562640af",
@@ -12853,7 +14721,8 @@
       "體質": "0",
       "感知": "0",
       "智力": "5",
-      "魅力": "5"
+      "魅力": "5",
+      "initialItems": "[[items:2df3b5b8d31845ea|狐尾領帶]]"
     },
     {
       "id": "e29edcf115bb4e99",
@@ -12893,7 +14762,8 @@
       "體質": "1",
       "感知": "3",
       "智力": "5",
-      "魅力": "3"
+      "魅力": "3",
+      "initialItems": "[[items:796ef3279f6442fa|禁術手札]]"
     },
     {
       "id": "8e9fb89010254581",
@@ -12933,7 +14803,8 @@
       "體質": "1",
       "感知": "4",
       "智力": "4",
-      "魅力": "2"
+      "魅力": "2",
+      "initialItems": "[[items:d6a409ca715b4b3c|勘探隊探索裝置]]"
     },
     {
       "id": "419823849b47436d",
@@ -12973,7 +14844,8 @@
       "體質": "1",
       "感知": "0",
       "智力": "4",
-      "魅力": "4"
+      "魅力": "4",
+      "initialItems": "[[items:c81043c468194dd6|洪洪的紅圍巾]]"
     },
     {
       "id": "e930c64a99cf4ae4",
@@ -13053,7 +14925,8 @@
       "體質": "2",
       "感知": "4",
       "智力": "1",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:d3de7c95983045cb|祀衣]]"
     },
     {
       "id": "e6b2756b8aff435f",
@@ -13096,7 +14969,8 @@
       "體質": "1",
       "感知": "4",
       "智力": "4",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:572a806c0b684dec|月牙木符]]"
     },
     {
       "id": "c9f6f307b09b4914",
@@ -13116,11 +14990,12 @@
       "體質": "2",
       "感知": "3",
       "智力": "1",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:c10b2adcbdbb4b67|公會的見習徽章]]"
     },
     {
       "id": "ac8c938edcdc49ae",
-      "name": "小櫻與鳳鳳",
+      "name": "小櫻與鳳凰",
       "alias": "相依為命的貓娘與小雞",
       "race": "貓",
       "stats": {
@@ -13156,7 +15031,8 @@
       "體質": "4",
       "感知": "2",
       "智力": "1",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:5931412ca9334992|永恆次元腰包]]"
     },
     {
       "id": "c8878a6bf33c44fc",
@@ -13176,7 +15052,8 @@
       "體質": "3",
       "感知": "0",
       "智力": "4",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:659b78a0cb194151|破舊的經書]]"
     },
     {
       "id": "61d654de789a49f8",
@@ -13196,7 +15073,8 @@
       "體質": "2",
       "感知": "4",
       "智力": "3",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:d835d38c4c8c4897|舊型智慧手錶]]"
     },
     {
       "id": "161b8dd3a3014924",
@@ -13216,11 +15094,12 @@
       "體質": "2",
       "感知": "4",
       "智力": "3",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:e24ff0ea9b4c4e0f|舊鈴鐺項圈]]"
     },
     {
       "id": "16ff1a21907145ce",
-      "name": "星霧",
+      "name": "星雲",
       "alias": "被星空祝福的貓狐",
       "race": "貓",
       "stats": {
@@ -13236,7 +15115,8 @@
       "體質": "2",
       "感知": "3",
       "智力": "5",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:b83e210987c7415c|星星領巾]]"
     },
     {
       "id": "2a9ed8dd950b489e",
@@ -13276,7 +15156,8 @@
       "體質": "4",
       "感知": "0",
       "智力": "0",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:8c613baecb78443d|靈力護符]]"
     },
     {
       "id": "0752a356b0a640b3",
@@ -13296,7 +15177,8 @@
       "體質": "1",
       "感知": "2",
       "智力": "5",
-      "魅力": "5"
+      "魅力": "5",
+      "initialItems": "[[items:84d1ff9588524e97|風險骰子]]"
     },
     {
       "id": "313a3207ffda409c",
@@ -13336,7 +15218,8 @@
       "體質": "3",
       "感知": "0",
       "智力": "2",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:2e6c8b65397d4bc7|不會融化的雪球]]\n[[items:1887738a88384026|保溫杯]]"
     },
     {
       "id": "73f05592cb7a406d",
@@ -13356,7 +15239,8 @@
       "體質": "2",
       "感知": "3",
       "智力": "0",
-      "魅力": "4"
+      "魅力": "4",
+      "initialItems": "[[items:d1449dc149994b0d|御幣]]"
     },
     {
       "id": "d1c349bfcf8b4c44",
@@ -13376,7 +15260,8 @@
       "體質": "2",
       "感知": "2",
       "智力": "4",
-      "魅力": "1"
+      "魅力": "1",
+      "initialItems": "[[items:fbfbfe60f4d248de|母親的項鍊]]"
     },
     {
       "id": "aa05f51d61e04e14",
@@ -13396,7 +15281,8 @@
       "體質": "2",
       "感知": "4",
       "智力": "2",
-      "魅力": "0"
+      "魅力": "0",
+      "initialItems": "[[items:d491d9316f954681|異化相機]]"
     },
     {
       "id": "874181422bd845cd",
@@ -13920,7 +15806,7 @@
     },
     {
       "id": "9f297245918945bd",
-      "name": "糸青",
+      "name": "系青",
       "alias": "追逐星光的觀星者",
       "race": "兔",
       "stats": {
@@ -14674,7 +16560,10 @@
       "six2": 0,
       "six3": -1,
       "six4": -1,
-      "six5": 0
+      "six5": 0,
+      "aliases": [
+        "疲勞"
+      ]
     },
     {
       "id": "fd7d9552ee914",
@@ -15012,6 +16901,36 @@
       "six3": 0,
       "six4": 0,
       "six5": 0
+    },
+    {
+      "id": "512073a0a4ef4c31",
+      "name": "流血",
+      "effect": ""
+    },
+    {
+      "id": "7cf43d20b46e4fb9",
+      "name": "睡不著",
+      "effect": ""
+    },
+    {
+      "id": "8af9536bc4b849d2",
+      "name": "問句",
+      "effect": "感知+1、魅力-1"
+    },
+    {
+      "id": "6d0a796d08ea4248",
+      "name": "被當成家人",
+      "effect": "戰鬥理智傷害-1、免疫失溫"
+    },
+    {
+      "id": "dd7df9a900014ad6",
+      "name": "不屬於自己的記憶",
+      "effect": "智力-1、魅力-1、理智傷害+1；每走一步可能失去理智"
+    },
+    {
+      "id": "2d2c9644618a411f",
+      "name": "作嘔感",
+      "effect": "敏捷-1、體質-1、先攻-2"
     }
   ],
   "monsterAffixes": [
@@ -16369,9 +18288,11 @@
               "quests": ""
             },
             "成功": {
-              "tags": [],
-              "text": "",
+              "tags": [
+                "無事發生"
+              ],
               "stats": {},
+              "text": "",
               "items": "",
               "floors": "",
               "quests": ""
@@ -16392,7 +18313,8 @@
               "floors": "",
               "quests": ""
             }
-          }
+          },
+          "results": []
         },
         {
           "name": "讓角色講點別的，放鬆一下",
@@ -16437,7 +18359,19 @@
               "floors": "",
               "quests": ""
             }
-          }
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
         },
         {
           "name": "「那只是故事。」繼續走",
@@ -16669,7 +18603,17 @@
               "floors": "",
               "quests": ""
             }
-          }
+          },
+          "results": [
+            {
+              "tags": [],
+              "stats": {},
+              "text": "失敗：體力-1、口渴+2、作嘔感",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
         },
         {
           "name": "什麼都別碰",
@@ -17021,7 +18965,17 @@
               "floors": "",
               "quests": ""
             }
-          }
+          },
+          "results": [
+            {
+              "tags": [],
+              "stats": {},
+              "text": "出口進度+1",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
         },
         {
           "name": "照那面乾淨的鏡子",
@@ -17209,7 +19163,17 @@
               "floors": "",
               "quests": ""
             }
-          }
+          },
+          "results": [
+            {
+              "tags": [],
+              "stats": {},
+              "text": "失敗：體力-3",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
         },
         {
           "name": "不要進去",
@@ -17999,6 +19963,542 @@
         }
       ],
       "questIds": []
+    },
+    {
+      "id": "83d8bd3958544128",
+      "name": "旅途的盡頭？",
+      "eventType": "安頓事件",
+      "triggerFloorIds": [
+        "mxb72ykapr4ky"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "options": [
+        {
+          "name": "照著指示牌去「機會」基地登記，住下來",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "安頓"
+              ],
+              "stats": {},
+              "text": "安頓",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "留在紅十字協會幫忙",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "安頓"
+              ],
+              "stats": {},
+              "text": "安頓",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "推開那扇傳出古典音樂的門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "5",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "還不想停下來——走那道樓梯",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "先不走，再多探索幾步",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ],
+      "eventTypes": [
+        "安頓事件",
+        "切層事件"
+      ]
+    },
+    {
+      "id": "de9f521ae4f34134",
+      "name": "天花板上的夾層",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "往天花板板子掉了好幾片的地方走",
+      "questIds": [],
+      "options": [
+        {
+          "name": "憋著氣爬上去拿",
+          "effect": "",
+          "checkAttr": "體質",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "outcomes": {
+            "成功": {
+              "tags": [
+                "獲得道具"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "膠帶 X1\n保險絲 X1\n破布 X1",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "不要上去",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "288fe4d47c2b4814",
+      "name": "馬尼拉房間",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "options": [
+        {
+          "name": "坐下來好好休息",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "恢復狀態"
+              ],
+              "stats": {
+                "體力": 3,
+                "理智": 2
+              },
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "待到房間把你送走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "1 / 2",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "把耳朵貼在牆上聽",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "f2a8272d02794c37",
+      "name": "數門",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "options": [
+        {
+          "name": "隨便推開一扇門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "憑方向感，不看門只看走廊的斜度",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": "方向感"
+          },
+          "results": [
+            {
+              "tags": [],
+              "stats": {},
+              "text": "出口進度+2",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "閉上眼睛數自己的呼吸就好",
+          "effect": "",
+          "checkAttr": "體質",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "0c11c74267294fcc",
+      "name": "家具留下的痕跡",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "options": [
+        {
+          "name": "照凹痕把房間原本的樣子拼回來",
+          "effect": "",
+          "checkAttr": "智力",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "outcomes": {
+            "成功": {
+              "tags": [],
+              "stats": {},
+              "text": "出口進度+2",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "掀開那個平平的角落",
+          "effect": "",
+          "checkAttr": "力量",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "不要動任何東西",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "946e859aee1f4b0d",
+      "name": "很長的通風管",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "options": [
+        {
+          "name": "爬進去，一直爬",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "把蓋子蓋回去",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "eb571ea3ac2048ba",
+      "name": "走上那道不該出現在這的樓梯",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "options": [
+        {
+          "name": "走上樓梯",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "1.5",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "b110cda8a1d74fff",
+      "name": "濕透的地毯",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "推開一扇貼著告示的門",
+      "questIds": [],
+      "options": [
+        {
+          "name": "伸手去撈",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "outcomes": {
+            "成功": {
+              "tags": [
+                "獲得道具"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "硬幣 X2\n巧克力 X1",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "貼著牆，小心繞過去",
+          "effect": "",
+          "checkAttr": "敏捷",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "不管了，直接踩過去",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ]
+    },
+    {
+      "id": "b17172e24fb64a23",
+      "name": "同一個房間",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "走進那個好像看過的房間",
+      "questIds": [],
+      "options": [
+        {
+          "name": "憑記憶畫出走過的路線",
+          "effect": "",
+          "checkAttr": "智力",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "不管了，繼續走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "損失狀態"
+              ],
+              "stats": {
+                "理智": -2
+              },
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "67833de605e84c78",
+      "name": "山的海報",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehjoikpqff"
+      ],
+      "triggerName": "走向那扇貼著便條的門",
+      "questIds": [],
+      "options": [
+        {
+          "name": "伸手把海報撕下來",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "161",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "看看海報底下寫什麼",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "161",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "不要碰",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ]
     }
   ],
   "abilities": [
@@ -19447,6 +21947,36 @@
       "type": "statuses",
       "name": "瞻妄",
       "source": "鎮靜劑"
+    },
+    {
+      "type": "待確認",
+      "name": "流血／出血是否相同",
+      "source": "本次更新"
+    },
+    {
+      "type": "待確認",
+      "name": "精神錯亂原文及效果",
+      "source": "本次更新"
+    },
+    {
+      "type": "待確認",
+      "name": "暖暖包分類",
+      "source": "本次更新"
+    },
+    {
+      "type": "待確認",
+      "name": "月光燈分類",
+      "source": "本次更新"
+    },
+    {
+      "type": "characters",
+      "name": "雷夫",
+      "source": "探索專屬飾品角色尚無同名資料"
+    },
+    {
+      "type": "characters",
+      "name": "霹靂",
+      "source": "探索專屬飾品角色尚無同名資料"
     }
   ]
 }
