@@ -5457,7 +5457,7 @@
     {
       "id": "cbda8a60509243e6b9e74454b8955c8b",
       "code": "188.8",
-      "name": "淹水的窗戶",
+      "name": "流水的窗戶",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -7090,7 +7090,7 @@
     },
     {
       "id": "422bbe736e964439",
-      "name": "比原子還小",
+      "name": "我們比原子還小",
       "code": "567",
       "intro": "",
       "dangers": "",
@@ -7140,6 +7140,18 @@
       "id": "e19529124c2a4229",
       "name": "淹水的圖書館",
       "code": "687",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "mxjsk2a6hoa3r",
+      "code": "822",
+      "name": "荒涼山谷",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -7204,7 +7216,8 @@
       "skillText": "橫掃\n劈砍",
       "dropMonsters": "",
       "extraTags": [],
-      "craftMaterial": false
+      "craftMaterial": false,
+      "sellPrice": 2
     },
     {
       "id": "mxallua2s1vtf",
@@ -7257,7 +7270,8 @@
       "craftMaterial": false,
       "immuneStatuses": "",
       "skillText": "強光照射",
-      "tags": []
+      "tags": [],
+      "sellPrice": 1
     },
     {
       "id": "mxalo2p8rho4c",
@@ -7361,7 +7375,9 @@
       "source": "",
       "detail": "",
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "upgradeEffect": "武器：大失敗時不會脫手",
+      "sellPrice": 0
     },
     {
       "id": "mxau62ubohiyo",
@@ -7380,7 +7396,8 @@
       ],
       "dropMonsters": "",
       "cures": "",
-      "craftMaterial": false
+      "craftMaterial": false,
+      "sellPrice": 0
     },
     {
       "id": "mxau6podjekf7",
@@ -7427,7 +7444,8 @@
       "source": "",
       "detail": "銀色的布膠帶。什麼都黏得起來——真的什麼都可以。快壞掉的武器纏一纏，又能撐一陣子。",
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "upgradeEffect": "武器：回復6點耐久"
     },
     {
       "id": "mxau8s5zojwsl",
@@ -7455,7 +7473,8 @@
       "source": "",
       "detail": "",
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "sellPrice": 0
     },
     {
       "id": "mxau9hl8b9u56",
@@ -7468,7 +7487,8 @@
       "detail": "一般的箭，任何弓都能用。有些商人會賣；拿木棍和釘子也做得出來。\n\n效果：一份 6 發",
       "characterExclusive": false,
       "statusImmune": false,
-      "effect": "一份 6 發"
+      "effect": "一份 6 發",
+      "sellPrice": 0
     },
     {
       "id": "mxaubjcg18vup",
@@ -7502,7 +7522,8 @@
       "skillText": "[[combatSkills:mxaudijvr5p28|砸凹]]",
       "dropMonsters": "",
       "extraTags": [],
-      "craftMaterial": false
+      "craftMaterial": false,
+      "sellPrice": 0
     },
     {
       "id": "mxauixoj86suz",
@@ -7533,7 +7554,8 @@
       "detail": "拖把柄、掃把柄、桌腳……比生鏽的水管耐打，但更適合拿來做東西：長矛、火把、弓、箭。",
       "characterExclusive": false,
       "statusImmune": false,
-      "skillText": "橫掃"
+      "skillText": "橫掃",
+      "sellPrice": 0
     },
     {
       "id": "mxauxmguffhpy",
@@ -7557,7 +7579,8 @@
       "characterExclusive": false,
       "statusImmune": false,
       "tags": [],
-      "skillText": "[[combatSkills:mxauw9qj5oqzu|放首歌]]"
+      "skillText": "[[combatSkills:mxauw9qj5oqzu|放首歌]]",
+      "sellPrice": 2
     },
     {
       "id": "mxav1wmb63qvh",
@@ -7643,7 +7666,8 @@
       "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "sellPrice": 3
     },
     {
       "id": "mxax0ldxj6ao2",
@@ -7668,7 +7692,8 @@
       "characterExclusive": false,
       "statusImmune": false,
       "immuneStatuses": "",
-      "skillText": ""
+      "skillText": "",
+      "sellPrice": 1
     },
     {
       "id": "mxax3yuapgmmd",
@@ -7682,7 +7707,9 @@
       "detail": "",
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "upgradeEffect": "近戰武器：傷害+1、命中+1",
+      "sellPrice": 4
     },
     {
       "id": "mxax5ubvf0hs4",
@@ -7743,7 +7770,7 @@
         "火焰"
       ],
       "weaponRange": "近戰",
-      "durability": 0,
+      "durability": 8,
       "six0": 0,
       "six1": 0,
       "six2": 0,
@@ -7757,7 +7784,9 @@
       "statusImmune": false,
       "skillText": "火焰揮擊",
       "dropMonsters": "",
-      "extraTags": []
+      "extraTags": [
+        "熱源"
+      ]
     },
     {
       "id": "mxb5lnezwcs71",
@@ -7842,7 +7871,7 @@
       "characterExclusive": false,
       "statusImmune": false,
       "dropMonsters": "",
-      "cures": "[[statuses:mxaludjnxxncl|貧血]]\n[[statuses:mxavro28fv19t|失溫]]\n[[statuses:mxavu0erib2rr|凍傷]]\n[[statuses:mxau008ziid00|虛弱]]",
+      "cures": "[[statuses:mxaludjnxxncl|貧血]]\n[[statuses:mxavro28fv19t|失溫]]\n[[statuses:mxavu0erib2rr|凍傷]]\n[[statuses:mxau008ziid00|虛弱]]\n失溫\n虛弱\n凍傷\n貧血",
       "extraTags": []
     },
     {
@@ -7891,7 +7920,8 @@
       "extraTags": [],
       "craftMaterial": false,
       "characterExclusive": false,
-      "statusImmune": false
+      "statusImmune": false,
+      "sellPrice": 1
     },
     {
       "id": "mxfpthn9co4v8",
@@ -8007,7 +8037,8 @@
       "detail": "一支刮花了的瞄準鏡，底座是通用的，架得上大部分的弓和槍。",
       "tags": [
         "強化材料"
-      ]
+      ],
+      "upgradeEffect": "遠程武器：命中+2"
     },
     {
       "id": "9147a9e22bb84",
@@ -8020,7 +8051,8 @@
       "skillText": "",
       "combatSanityReduction": 1,
       "price": 3,
-      "effect": "戰鬥中理智傷害-1"
+      "effect": "戰鬥中理智傷害-1",
+      "sellPrice": 0
     },
     {
       "id": "4e20f2973f404",
@@ -8031,7 +8063,8 @@
       "statusImmune": false,
       "immuneStatuses": "",
       "skillText": "",
-      "six1": 1
+      "six1": 1,
+      "sellPrice": 0
     },
     {
       "id": "3f69659622de4",
@@ -8042,7 +8075,8 @@
       "statusImmune": false,
       "immuneStatuses": "",
       "skillText": "",
-      "six0": 1
+      "six0": 1,
+      "sellPrice": 0
     },
     {
       "id": "dc12b6dd19d04",
@@ -8052,7 +8086,9 @@
       "detail": "手織的毛線手套，指尖的地方已經磨薄了。戴著它，手就不會凍僵。",
       "statusImmune": true,
       "immuneStatuses": "失溫",
-      "skillText": ""
+      "skillText": "",
+      "effect": "保暖防具",
+      "sellPrice": 0
     },
     {
       "id": "9588dc6f0cf14",
@@ -8063,7 +8099,8 @@
       "statusImmune": true,
       "immuneStatuses": "耳鳴",
       "skillText": "",
-      "combatSanityReduction": 1
+      "combatSanityReduction": 1,
+      "sellPrice": 1
     },
     {
       "id": "4b0a8404b41a4",
@@ -8074,7 +8111,8 @@
       "statusImmune": false,
       "immuneStatuses": "",
       "skillText": "",
-      "defense": 1
+      "defense": 1,
+      "sellPrice": 1
     },
     {
       "id": "a7eee957e57e4",
@@ -8086,7 +8124,8 @@
       "immuneStatuses": "疲憊",
       "skillText": "",
       "six1": 1,
-      "tags": []
+      "tags": [],
+      "sellPrice": 1
     },
     {
       "id": "b12e5687a21a4",
@@ -8098,7 +8137,8 @@
       "immuneStatuses": "失溫",
       "skillText": "",
       "defense": 1,
-      "tags": []
+      "tags": [],
+      "sellPrice": 1
     },
     {
       "id": "5d6485a8fa1e4",
@@ -8110,7 +8150,8 @@
       "immuneStatuses": "",
       "skillText": "",
       "defense": 1,
-      "six5": 1
+      "six5": 1,
+      "sellPrice": 2
     },
     {
       "id": "c64498ad64144",
@@ -8121,7 +8162,8 @@
       "statusImmune": false,
       "immuneStatuses": "",
       "skillText": "",
-      "six1": 1
+      "six1": 1,
+      "sellPrice": 0
     },
     {
       "id": "d361ec7bfa9c4",
@@ -8136,7 +8178,8 @@
       "extraTags": [
         "光源"
       ],
-      "effect": "更容易察覺線索"
+      "effect": "更容易察覺線索、感知+1",
+      "sellPrice": 1
     },
     {
       "id": "a393b6876cd64",
@@ -8183,7 +8226,8 @@
       "extraTags": [
         "怪物掉落物"
       ],
-      "dropMonsters": "流浪者的幻影\n肢團"
+      "dropMonsters": "流浪者的幻影\n肢團",
+      "sellPrice": 0
     },
     {
       "id": "35a05302bc734",
@@ -8219,7 +8263,8 @@
       "detail": "工地用的羊角鎚，敲釘子也敲別的東西。單手就拿得動、很耐用，另一隻手還能拿別的武器；做東西的時候也用得上。",
       "oneCount": "1",
       "oneSides": "6",
-      "durability": 28
+      "durability": 28,
+      "sellPrice": 1
     },
     {
       "id": "c3257e3f34444",
@@ -8255,7 +8300,8 @@
       "detail": "很小、很利。靠的不是力氣，是知道哪裡該切（用智力攻擊）。",
       "oneCount": "1",
       "oneSides": "4",
-      "durability": 10
+      "durability": 10,
+      "sellPrice": 1
     },
     {
       "id": "837569a475f44",
@@ -8331,7 +8377,8 @@
       "oneSides": "6",
       "twoCount": "1",
       "twoSides": "8",
-      "durability": 30
+      "durability": 30,
+      "sellPrice": 2
     },
     {
       "id": "ad28cabef4064",
@@ -8369,7 +8416,8 @@
       "oneCount": "1",
       "oneSides": "10",
       "ammoType": "箭",
-      "effect": "拉弓的時候另一隻手要空著：拿著的東西會掉在腳邊，這場戰鬥撿不回來，打完才收回背包"
+      "effect": "拉弓的時候另一隻手要空著：拿著的東西會掉在腳邊，這場戰鬥撿不回來，打完才收回背包",
+      "sellPrice": 4
     },
     {
       "id": "e193305476fb4",
@@ -8383,7 +8431,7 @@
         "穿刺"
       ],
       "weaponRange": "近戰",
-      "skillText": "速刺\n貫穿\n投擲",
+      "skillText": "",
       "detail": "拖把柄綁上一把刀。能在牠碰到你之前先刺到牠。",
       "twoCount": "1",
       "twoSides": "8",
@@ -8445,7 +8493,12 @@
         "怪物掉落物"
       ],
       "dropMonsters": "獵犬",
-      "kind": "道具"
+      "kind": "道具",
+      "upgradeEffect": "近戰武器：30%讓敵人流血",
+      "tags": [
+        "強化材料"
+      ],
+      "sellPrice": 3
     },
     {
       "id": "23aca673d8044",
@@ -8454,7 +8507,11 @@
         "怪物掉落物"
       ],
       "dropMonsters": "清潔工",
-      "kind": "道具"
+      "kind": "道具",
+      "upgradeEffect": "近戰武器：35%腐蝕敵人的防禦",
+      "tags": [
+        "強化材料"
+      ]
     },
     {
       "id": "c845f877fcd54",
@@ -8463,7 +8520,8 @@
         "怪物掉落物"
       ],
       "dropMonsters": "清潔工",
-      "kind": "道具"
+      "kind": "道具",
+      "sellPrice": 1
     },
     {
       "id": "59f04f882c0d4",
@@ -8506,7 +8564,8 @@
       "oneCount": "1",
       "oneSides": "6",
       "durability": 14,
-      "skillText": "[[combatSkills:9fbeca6f95374|亂刺]]\n[[combatSkills:6a822a3dfff54|投擲]]"
+      "skillText": "[[combatSkills:9fbeca6f95374|亂刺]]\n[[combatSkills:6a822a3dfff54|投擲]]",
+      "sellPrice": 1
     },
     {
       "id": "bed4634076364",
@@ -8515,7 +8574,8 @@
         "怪物掉落物"
       ],
       "dropMonsters": "肢團",
-      "kind": "道具"
+      "kind": "道具",
+      "sellPrice": 4
     },
     {
       "id": "e0f95608e29c4",
@@ -8524,7 +8584,8 @@
       "detail": "",
       "tags": [
         "彈藥"
-      ]
+      ],
+      "sellPrice": 0
     },
     {
       "id": "343c636a10604",
@@ -8533,7 +8594,8 @@
       "detail": "",
       "tags": [
         "彈藥"
-      ]
+      ],
+      "sellPrice": 0
     },
     {
       "id": "517d1c7857884",
@@ -8956,7 +9018,8 @@
       "tags": [
         "彈藥"
       ],
-      "detail": "一份4發"
+      "detail": "一份4發",
+      "sellPrice": 0
     },
     {
       "id": "e678e34b2e7f48ce",
@@ -9296,7 +9359,12 @@
     {
       "id": "128beac9c7a34ffd",
       "name": "釘子",
-      "price": 4
+      "price": 4,
+      "upgradeEffect": "近戰武器：25%讓敵人流血",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ]
     },
     {
       "id": "6262024d2db0437f",
@@ -9304,7 +9372,8 @@
       "kind": "裝備",
       "slot": "手部",
       "price": 3,
-      "effect": "戴著不會感染"
+      "effect": "戴著不會感染",
+      "sellPrice": 0
     },
     {
       "id": "e91fb36019e34aee",
@@ -9312,7 +9381,8 @@
       "kind": "裝備",
       "slot": "身體",
       "price": 12,
-      "effect": "防禦+2\n先攻-1\n逃跑-2"
+      "effect": "防禦+2\n先攻-1\n逃跑-2",
+      "sellPrice": 2
     },
     {
       "id": "f8014c97e27e4e45",
@@ -9394,6 +9464,1298 @@
       "characterExclusive": true,
       "six4": 1,
       "slot": ""
+    },
+    {
+      "id": "70ee91bda3f14287",
+      "name": "甲殼盾",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "體質",
+      "skillText": "壓制打擊\n舉盾掩護",
+      "kind": "武器",
+      "durability": 22,
+      "oneCount": "1",
+      "oneSides": "4",
+      "defense": 1
+    },
+    {
+      "id": "939ed47df2634813",
+      "name": "合金小盾",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "體質",
+      "skillText": "壓制打擊\n舉盾掩護",
+      "kind": "武器",
+      "durability": 25,
+      "oneCount": "1",
+      "oneSides": "4",
+      "defense": 1
+    },
+    {
+      "id": "bf8db090d51a4a9c",
+      "name": "銀色指虎",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "",
+      "kind": "武器",
+      "durability": 24,
+      "oneCount": "1",
+      "oneSides": "6",
+      "initiative": 1
+    },
+    {
+      "id": "d3b81d4c352c4208",
+      "name": "骨刃短刀",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "敏捷",
+      "skillText": "精準切割\n放血",
+      "kind": "武器",
+      "durability": 20,
+      "oneCount": "1",
+      "oneSides": "6",
+      "initiative": 2
+    },
+    {
+      "id": "6fc2151f0d1d4bbb",
+      "name": "自製電擊器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "雷電"
+      ],
+      "weaponAttr": "智力",
+      "skillText": "電擊\n放電",
+      "kind": "武器",
+      "durability": 8,
+      "oneCount": "1",
+      "oneSides": "6"
+    },
+    {
+      "id": "bcc8de10aeec47ce",
+      "name": "管子獵槍",
+      "weaponTypes": [
+        "雙手"
+      ],
+      "weaponRange": "遠程",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "weaponAttr": "感知",
+      "skillText": "射擊\n散射\n換彈",
+      "kind": "武器",
+      "durability": 16,
+      "twoCount": "2",
+      "twoSides": "6",
+      "ammoType": "霰彈"
+    },
+    {
+      "id": "0a21c0a7a2b84e53",
+      "name": "鋼筋長矛",
+      "weaponTypes": [
+        "單手",
+        "雙手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "連刺\n貫穿",
+      "kind": "武器",
+      "durability": 26,
+      "oneCount": "1",
+      "oneSides": "8",
+      "twoCount": "1",
+      "twoSides": "8"
+    },
+    {
+      "id": "c2d6648f1abf4e9e",
+      "name": "釘棒",
+      "weaponTypes": [
+        "單手",
+        "雙手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "全力揮棒\n放血",
+      "kind": "武器",
+      "durability": 16,
+      "oneCount": "1",
+      "oneSides": "8",
+      "twoCount": "1",
+      "twoSides": "8"
+    },
+    {
+      "id": "f59b476b8746479f",
+      "name": "速霓電擊棒",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "雷電"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "電擊\n放電",
+      "kind": "武器",
+      "durability": 14,
+      "oneCount": "1",
+      "oneSides": "8"
+    },
+    {
+      "id": "b83204bf9aed4606",
+      "name": "朱紅石刃",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "感知",
+      "skillText": "指出弱點\n架開",
+      "kind": "武器",
+      "durability": 40,
+      "oneCount": "1",
+      "oneSides": "6",
+      "statusImmune": true,
+      "immuneStatuses": "疑神疑鬼"
+    },
+    {
+      "id": "7a0fa3c714fb46be",
+      "name": "火鹽手電筒",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "火焰"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "強光照射\n火焰揮擊",
+      "kind": "武器",
+      "durability": 20,
+      "oneCount": "1",
+      "oneSides": "4",
+      "extraTags": [
+        "光源"
+      ],
+      "effect": "永不熄滅"
+    },
+    {
+      "id": "8ea11117fd864c93",
+      "name": "鑲玻璃的球棒",
+      "weaponTypes": [
+        "雙手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "全力揮棒\n橫掃",
+      "kind": "武器",
+      "durability": 16,
+      "twoCount": "1",
+      "twoSides": "8"
+    },
+    {
+      "id": "8e62a1214fe840dc",
+      "name": "玻璃匕首",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "敏捷",
+      "skillText": "亂刺",
+      "kind": "武器",
+      "durability": 5,
+      "oneCount": "1",
+      "oneSides": "4"
+    },
+    {
+      "id": "f6a996a45e3e4fba",
+      "name": "火箭",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "打中時30%著火（兩回合）",
+      "sellPrice": 0
+    },
+    {
+      "id": "994ad945205b499c",
+      "name": "火弩箭",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "打中時30%著火（兩回合）",
+      "sellPrice": 0
+    },
+    {
+      "id": "af609af701ee4c0d",
+      "name": "玻璃珠",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "打中時30%讓敵人流血（三回合）",
+      "sellPrice": 0
+    },
+    {
+      "id": "a611cc30e22d46ef",
+      "name": "生鏽的釘子",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "標準遠程彈藥",
+      "sellPrice": 0
+    },
+    {
+      "id": "17b0f29c7f8f4324",
+      "name": "燃燒手槍彈",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "打中時30%著火（兩回合）",
+      "sellPrice": 0
+    },
+    {
+      "id": "0a581fd7701d4b67",
+      "name": "燃燒步槍子彈",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "打中時30%著火（兩回合）",
+      "sellPrice": 0
+    },
+    {
+      "id": "5b048005adbe4b4d",
+      "name": "鹽彈",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ],
+      "detail": "打會扣理智的敵人，傷害加1級",
+      "sellPrice": 0
+    },
+    {
+      "id": "ae1198557c16411c",
+      "name": "纏手布條",
+      "slot": "手部",
+      "kind": "裝備",
+      "effect": "先攻+1",
+      "initiative": 1
+    },
+    {
+      "id": "8ceb87fb7e0f4827",
+      "name": "合金內襯外套",
+      "slot": "身體",
+      "kind": "裝備",
+      "effect": "防禦+2",
+      "defense": 2
+    },
+    {
+      "id": "8f5887ab3ed04242",
+      "name": "獸皮靴",
+      "slot": "腳部",
+      "kind": "裝備",
+      "effect": "防禦+1、免疫失溫",
+      "defense": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "916cec547f0b4eb8",
+      "name": "獸皮手套",
+      "slot": "手部",
+      "kind": "裝備",
+      "effect": "防禦+1、免疫失溫",
+      "defense": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "13a627ee2347452f",
+      "name": "獸皮背心",
+      "slot": "身體",
+      "kind": "裝備",
+      "effect": "防禦+1、免疫失溫",
+      "defense": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "352b8452f1c04c41",
+      "name": "偽裝斗篷",
+      "slot": "斗篷",
+      "kind": "裝備",
+      "effect": "逃跑+3",
+      "escape": 3
+    },
+    {
+      "id": "f9b308d60ef0467a",
+      "name": "獸牙項鍊",
+      "slot": "飾品",
+      "kind": "裝備",
+      "effect": "戰鬥中理智傷害-1、魅力+1",
+      "six5": 1
+    },
+    {
+      "id": "8420dde460af4e1b",
+      "name": "碑石護符",
+      "slot": "飾品",
+      "kind": "裝備",
+      "effect": "理智傷害-1、免疫疑神疑鬼、智力+1",
+      "six4": 1,
+      "statusImmune": true,
+      "immuneStatuses": "疑神疑鬼"
+    },
+    {
+      "id": "706149157da1466f",
+      "name": "濕布口罩",
+      "slot": "頭部",
+      "kind": "裝備",
+      "effect": "隊友傳染少50%、免疫咳嗽",
+      "statusImmune": true,
+      "immuneStatuses": "咳嗽",
+      "sellPrice": 0
+    },
+    {
+      "id": "fc733586fd3c4b9b",
+      "name": "苔蘚燈",
+      "slot": "飾品",
+      "kind": "裝備",
+      "effect": "更容易察覺線索",
+      "extraTags": [
+        "光源"
+      ]
+    },
+    {
+      "id": "14140768e9f740ad",
+      "name": "保暖登山靴",
+      "slot": "腳部",
+      "kind": "裝備",
+      "effect": "防禦+1、免疫失溫",
+      "defense": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫"
+    },
+    {
+      "id": "e10d292e7da34695",
+      "name": "合金頭盔",
+      "slot": "頭部",
+      "kind": "裝備",
+      "effect": "防禦+3",
+      "defense": 3,
+      "sellPrice": 8
+    },
+    {
+      "id": "e8a10388757e4014",
+      "name": "甲殼頭盔",
+      "slot": "頭部",
+      "kind": "裝備",
+      "effect": "防禦+1、戰鬥中理智傷害-1",
+      "defense": 1
+    },
+    {
+      "id": "44ea3ae842364265",
+      "name": "釘刺外套",
+      "slot": "身體",
+      "kind": "裝備",
+      "effect": "防禦+2",
+      "defense": 2
+    },
+    {
+      "id": "00aadc403fab43ab",
+      "name": "改造擬態手套",
+      "slot": "手部",
+      "kind": "裝備",
+      "effect": "力量+2、免疫中毒、免疫凍傷",
+      "six0": 2,
+      "statusImmune": true,
+      "immuneStatuses": "中毒\n凍傷"
+    },
+    {
+      "id": "a20cf686aeca4a80",
+      "name": "加厚安全帽",
+      "slot": "頭部",
+      "kind": "裝備",
+      "effect": "防禦+2",
+      "defense": 2
+    },
+    {
+      "id": "da161458b11240c9",
+      "name": "永燃頭燈",
+      "slot": "頭部",
+      "kind": "裝備",
+      "effect": "照明裝備",
+      "extraTags": [
+        "光源"
+      ]
+    },
+    {
+      "id": "c46e33f6e2624df8",
+      "name": "護膝",
+      "slot": "腳部",
+      "kind": "裝備",
+      "effect": "免疫骨折",
+      "statusImmune": true,
+      "immuneStatuses": "骨折",
+      "sellPrice": 1
+    },
+    {
+      "id": "4ab96f80a5cd4cf2",
+      "name": "物體16的內襯外套",
+      "slot": "身體",
+      "kind": "裝備",
+      "effect": "防禦+2",
+      "defense": 2
+    },
+    {
+      "id": "434211219ec64a7c",
+      "name": "熱罐頭",
+      "hp": "0",
+      "sanity": "1",
+      "hunger": "15",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "虛弱\n貧血"
+    },
+    {
+      "id": "68235189fce4414f",
+      "name": "濕敷布",
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "effect": "口渴+（數值未知）"
+    },
+    {
+      "id": "59b0bc3b5acb4314",
+      "name": "綜合能量包",
+      "hp": "1",
+      "sanity": "2",
+      "hunger": "15",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ]
+    },
+    {
+      "id": "d0a42ed83cde4fe2",
+      "name": "虛空滴劑",
+      "hp": "0",
+      "sanity": "5",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "失落\n絕望"
+    },
+    {
+      "id": "748f8ab6b2424900",
+      "name": "鹹魚乾",
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "effect": "飢餓+、口渴-（數值未知）"
+    },
+    {
+      "id": "9ea9299a93cd462c",
+      "name": "烤過壁紙棉花糖",
+      "hp": "0",
+      "sanity": "2",
+      "hunger": "13",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ]
+    },
+    {
+      "id": "99f598393bad49f5",
+      "name": "臨時夾板",
+      "hp": "2",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "骨折\n扭傷"
+    },
+    {
+      "id": "2cbf90a06e414547",
+      "name": "蛾凍藥膏",
+      "hp": "5",
+      "sanity": "1",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "出血\n扭傷"
+    },
+    {
+      "id": "374589fcde3d490c",
+      "name": "隔熱凝膠",
+      "hp": "2",
+      "sanity": "1",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "曬傷"
+    },
+    {
+      "id": "b5f8a67459264572",
+      "name": "暖暖包",
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "effect": "防寒保暖用品，不會失溫"
+    },
+    {
+      "id": "19a094d23f3043fa",
+      "name": "草藥膏",
+      "hp": "4",
+      "sanity": "1",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "出血\n中毒\n燙傷\n毒素擴散"
+    },
+    {
+      "id": "41b16771031e42f9",
+      "name": "烤魚",
+      "hp": "0",
+      "sanity": "1",
+      "hunger": "15",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ]
+    },
+    {
+      "id": "40327812cc614ea6",
+      "name": "熱茶",
+      "hp": "0",
+      "sanity": "2",
+      "hunger": "0",
+      "thirst": "8",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "失溫"
+    },
+    {
+      "id": "553bec124a8442df",
+      "name": "低咖啡因工作汁",
+      "hp": "0",
+      "sanity": "3",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "cures": "疑神疑鬼\n疲勞",
+      "effect": "口渴+（數值未知）"
+    },
+    {
+      "id": "9368803a0d5d46fa",
+      "name": "月光燈",
+      "hp": "0",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "kind": "道具",
+      "effect": "出口進度+1（黑暗處額外+2）"
+    },
+    {
+      "id": "68a76328ddd64ddf",
+      "name": "煎魚",
+      "hp": "0",
+      "sanity": "1",
+      "hunger": "18",
+      "thirst": "0",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ]
+    },
+    {
+      "id": "03c674d704b142c5",
+      "name": "抓勾",
+      "kind": "道具"
+    },
+    {
+      "id": "2777b910d7ed4ab0",
+      "name": "木筏",
+      "kind": "道具"
+    },
+    {
+      "id": "04dea8297cad42ec",
+      "name": "燃燒瓶",
+      "kind": "道具",
+      "effect": "投擲／火焰傷害5點，對敵人附上燃燒",
+      "tags": [
+        "消耗品"
+      ]
+    },
+    {
+      "id": "af709d1fda4748f2",
+      "name": "磨刀石",
+      "upgradeEffect": "近戰武器：傷害+1",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ],
+      "sellPrice": 1
+    },
+    {
+      "id": "96b2e539f2424471",
+      "name": "蛾翅鱗粉",
+      "upgradeEffect": "近戰武器：命中+1",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ],
+      "sellPrice": 3
+    },
+    {
+      "id": "bde530ba691b44a0",
+      "name": "充能結晶",
+      "upgradeEffect": "近戰武器：傷害+1、25%電暈敵人",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ],
+      "source": "Level 3\nLevel 595",
+      "sellPrice": 2
+    },
+    {
+      "id": "f7f2df28317f4c7f",
+      "name": "燈油",
+      "upgradeEffect": "近戰武器：30%讓敵人燃燒",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ],
+      "sellPrice": 0
+    },
+    {
+      "id": "b9e747d620db4fc9",
+      "name": "帶電的銅線",
+      "upgradeEffect": "近戰武器：20%電暈敵人",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ],
+      "sellPrice": 3
+    },
+    {
+      "id": "6814c36aad3d4f60",
+      "name": "防鏽噴霧",
+      "upgradeEffect": "武器：回復12點耐久",
+      "kind": "道具",
+      "tags": [
+        "強化材料"
+      ]
+    },
+    {
+      "id": "aa3cc62947864b23",
+      "name": "醫療口罩",
+      "sellPrice": 0,
+      "kind": "道具"
+    },
+    {
+      "id": "4767cb4499224fda",
+      "name": "守望者徽章",
+      "sellPrice": 0,
+      "kind": "道具"
+    },
+    {
+      "id": "d709409e56ed4e22",
+      "name": "流浪者食譜",
+      "sellPrice": 0,
+      "kind": "道具"
+    },
+    {
+      "id": "6ef5416dde624b89",
+      "name": "墨鏡",
+      "sellPrice": 0,
+      "kind": "道具"
+    },
+    {
+      "id": "dbff5b13477d410e",
+      "name": "停心氣球的皮",
+      "sellPrice": 0,
+      "kind": "道具"
+    },
+    {
+      "id": "bf3a03ac013a4184",
+      "name": "寫著你名字的名牌",
+      "sellPrice": 0,
+      "kind": "道具"
+    },
+    {
+      "id": "f4b7f240b0a24174",
+      "name": "手繪地圖",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "c48a843e20e94ed4",
+      "name": "皮手套",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "69cbc93706f54353",
+      "name": "自行車安全帽",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "6291e4cb79c642a7",
+      "name": "羽絨外套",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "98e239f23d2d4ded",
+      "name": "鋼筋",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "e33f73c0fcaa4bcf",
+      "name": "防毒面具",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "9b786219d2414bd9",
+      "name": "安全鞋",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "78af3cdc83f84876",
+      "name": "幸運硬幣",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "03da398dbe444e2b",
+      "name": "亂轉的指南針",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "47540644b11e4f7b",
+      "name": "發光的太空人鑰匙圈",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "8f7f0a99d22c4dc8",
+      "name": "斜背包",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "5fb3d125e3e9483e",
+      "name": "學生書包",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "75421cded0f74242",
+      "name": "眼紋紅葉",
+      "sellPrice": 1,
+      "kind": "道具"
+    },
+    {
+      "id": "e727aebe114f46ac",
+      "name": "火鹽",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "53408d1355eb4608",
+      "name": "電擊棒",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "d1e97e26a1074ebb",
+      "name": "礦工頭盔",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "1b843527cacf4145",
+      "name": "求生筆記",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "157531dd4d394acf",
+      "name": "潛水衣",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "4159f63099ed4748",
+      "name": "外送保溫箱",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "dd682e7d131e4c0a",
+      "name": "方形保溫箱",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "729b5bc1b8d6426f",
+      "name": "運動旅行袋",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "9ab79b90d647454b",
+      "name": "流浪者的大背包",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "c2386b777fc0449f",
+      "name": "檢查車的天線",
+      "sellPrice": 2,
+      "kind": "道具"
+    },
+    {
+      "id": "8e393b22b8b64424",
+      "name": "信號槍",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "bbccdb755ecf447d",
+      "name": "十字鎬",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "7f348e7c91694c4f",
+      "name": "儀式短刀",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "39435b5fc7354dc6",
+      "name": "電工工具腰帶",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "ec9985abb8d74cdc",
+      "name": "獵弓",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "d28d03c116a64faa",
+      "name": "洞穴蛛絲",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "89b25dac1bb44599",
+      "name": "拍立得相機",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "a54df9aeadd94c5f",
+      "name": "發光的布偶",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "dc78608322454ce1",
+      "name": "千手裡的戒指",
+      "sellPrice": 3,
+      "kind": "道具"
+    },
+    {
+      "id": "43f2c7019ca7449e",
+      "name": "錨鍊",
+      "sellPrice": 4,
+      "kind": "道具"
+    },
+    {
+      "id": "89df73e1218f4937",
+      "name": "還在走的懷錶",
+      "sellPrice": 4,
+      "kind": "道具"
+    },
+    {
+      "id": "1ec4c45b5cf54203",
+      "name": "軍用背包",
+      "sellPrice": 4,
+      "kind": "道具"
+    },
+    {
+      "id": "4d94567cba404ea9",
+      "name": "外架登山背包",
+      "sellPrice": 4,
+      "kind": "道具"
+    },
+    {
+      "id": "ebc05b6d55d745af",
+      "name": "吐出來的燈泡",
+      "sellPrice": 4,
+      "kind": "道具"
+    },
+    {
+      "id": "228cdbb5bd3e4156",
+      "name": "甲殼片",
+      "sellPrice": 4,
+      "kind": "道具"
+    },
+    {
+      "id": "e82e049e92754d0f",
+      "name": "防爆盾",
+      "sellPrice": 5,
+      "kind": "道具"
+    },
+    {
+      "id": "31d2dbf5870642e5",
+      "name": "不會枯萎的麥穗",
+      "sellPrice": 5,
+      "kind": "道具"
+    },
+    {
+      "id": "086a2d4a371a45e8",
+      "name": "駝背怪的骨刃",
+      "sellPrice": 5,
+      "kind": "道具"
+    },
+    {
+      "id": "4143735b89b74275",
+      "name": "軍用頭盔",
+      "sellPrice": 6,
+      "kind": "道具"
+    },
+    {
+      "id": "f43a1de38bef4704",
+      "name": "蛾翼斗篷",
+      "sellPrice": 6,
+      "kind": "道具"
+    },
+    {
+      "id": "126167fc43f04572",
+      "name": "別人的全家福",
+      "sellPrice": 6,
+      "kind": "道具"
+    },
+    {
+      "id": "8e73c884abd44f90",
+      "name": "方尖碑碎片",
+      "sellPrice": 6,
+      "kind": "道具"
+    },
+    {
+      "id": "135b968dea4e4079",
+      "name": "染黑的 M.E.G. 記錄器",
+      "sellPrice": 8,
+      "kind": "道具"
+    },
+    {
+      "id": "2d7012591be84585",
+      "name": "皮克頓晶石",
+      "sellPrice": 12,
+      "kind": "道具"
+    },
+    {
+      "id": "9daa0217d72f4113",
+      "name": "一枚停用的舊錢幣",
+      "price": 1,
+      "source": "Level 86 撞球間",
+      "detail": "一枚南斯拉夫的第納爾硬幣，邊緣磨得很亮。這種錢早就沒有地方收了。",
+      "kind": "道具"
+    },
+    {
+      "id": "8a5c59f82a144ad9",
+      "name": "撞球會的球桿",
+      "weaponTypes": [
+        "單手",
+        "雙手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "weaponAttr": "感知",
+      "skillText": "[[combatSkills:f5f0ac4c02e945ba|指出弱點]]",
+      "price": 8,
+      "source": "Level 86 撞球間",
+      "detail": "撞球會的人用的球桿，木頭磨得發亮，皮頭上沾著藍色的巧克粉。拿來戳人跟打球一樣，靠的是眼睛：用感知攻擊。單手拿得動，兩手握著更穩。",
+      "kind": "武器",
+      "durability": 12,
+      "oneCount": "1",
+      "oneSides": "6",
+      "twoCount": "1",
+      "twoSides": "8"
+    },
+    {
+      "id": "60b5de1602594ea1",
+      "name": "蟑螂脫下來的翅膀",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "體質",
+      "skillText": "[[combatSkills:3298725d4a234f50|搓翅膀]]",
+      "price": 7,
+      "defense": 1,
+      "source": "Level 610 零食後室",
+      "detail": "半透明、琥珀色，摸起來像很硬的油紙。舉起來擋得住一兩下。",
+      "kind": "武器",
+      "durability": 8,
+      "oneCount": "1",
+      "oneSides": "2"
+    },
+    {
+      "id": "fbe462aaf8104be2",
+      "name": "M.E.G. 防寒衣",
+      "slot": "身體",
+      "defense": 2,
+      "statusImmune": true,
+      "immuneStatuses": "失溫\n凍傷",
+      "price": 16,
+      "source": "Level 188.8 流水的窗戶",
+      "detail": "很厚、很重的連身防寒衣，胸口繡著 M.E.G. 的標誌。穿著它就不會失溫。內側用奇異筆寫著：「不防熱。重複：不防熱。」在很熱的地方穿著，會悶得受不了。",
+      "kind": "裝備"
+    },
+    {
+      "id": "251b7d0f52c545f6",
+      "name": "小流星",
+      "slot": "飾品",
+      "six1": 1,
+      "initiative": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫",
+      "extraTags": [
+        "光源"
+      ],
+      "price": 16,
+      "source": "Level 696",
+      "detail": "月蝕的時候從天上掉下來的小石頭，表面一閃一閃的，一直溫溫的。握著它，再冷的地方也不會失溫。",
+      "effect": "體力上限+2；算是一盞燈（不會熄）",
+      "kind": "裝備"
+    },
+    {
+      "id": "c5a11463dafb448e",
+      "name": "霓虹燈管",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "雷電"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "[[combatSkills:ad281156122c4e05|強光照射]]\n[[combatSkills:e78f4da4486e4b98|電擊]]",
+      "source": "樞紐",
+      "detail": "從車站招牌上拆下來的一截霓虹燈管，拿在手上還會亮。打中東西的時候會劈啪放電——不過它撐不了幾下。",
+      "kind": "武器",
+      "durability": 8,
+      "oneCount": "1",
+      "oneSides": "6"
+    },
+    {
+      "id": "6b1b0cebf63343dd",
+      "name": "綁在欄杆上的圍巾",
+      "slot": "飾品",
+      "six2": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫\n凍傷",
+      "price": 12,
+      "source": "Level 54",
+      "effect": "危險地形敏捷、力量+2；大失敗時近戰武器不會脫手",
+      "detail": "羊毛的，很暖。原本被打了一個很緊的結，綁在螺旋樓梯第一圈的欄杆上。圍著它，再冷的地方也不會失溫。",
+      "kind": "裝備"
+    },
+    {
+      "id": "80a0b5fe82d64178",
+      "name": "馴獸鞭",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "魅力",
+      "skillText": "[[combatSkills:8ca9a7262af14aed|壓制打擊]]\n[[combatSkills:dd501651ca1f489b|纏住]]",
+      "initiative": 2,
+      "source": "Level 619",
+      "detail": "馬戲團用的長鞭。抽得響不響不重要，重要的是握鞭的人站得夠不夠穩（用魅力攻擊；夠長，先攻+2）。\n購買價格：7彩票；參考價格：20硬幣。",
+      "kind": "武器",
+      "durability": 20,
+      "oneCount": "1",
+      "oneSides": "6"
+    },
+    {
+      "id": "76d06988f9204a87",
+      "name": "巨大的鱗片",
+      "slot": "身體",
+      "defense": 3,
+      "initiative": -2,
+      "escape": -2,
+      "skillText": "[[combatSkills:13d6083e821f4ed1|舉盾掩護]]",
+      "detail": "一片比門板還大的白色鱗片，綁在身上就是一面盔甲。很重，但幾乎什麼都擋得住。",
+      "kind": "裝備"
+    },
+    {
+      "id": "e7119ee6c3a044c7",
+      "name": "藥劑噴霧發射器(水格專屬)",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "力量",
+      "skillText": "[[combatSkills:9ac9c12600b44d55|散射]]\n[[combatSkills:b55d923b57e841f0|集中噴灑・隊友]]\n[[combatSkills:e66f19cf36754838|集中噴灑・敵人]]",
+      "characterExclusive": true,
+      "detail": "他自己改裝的噴霧發射器，裝得下各種藥劑罐。拿來敲人也行，只是一敲就有點歪。",
+      "kind": "武器",
+      "durability": 30,
+      "oneCount": "1",
+      "oneSides": "4"
+    },
+    {
+      "id": "e263a65389654df1",
+      "name": "鎮定劑罐",
+      "price": 4,
+      "sellPrice": 0,
+      "detail": "一份2發。淡藍色的噴霧。水格的發射器用的。",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ]
+    },
+    {
+      "id": "b9cd87ed624c4454",
+      "name": "提神劑罐",
+      "price": 4,
+      "sellPrice": 0,
+      "detail": "一份2發。聞起來像薄荷和咖啡因。水格的發射器用的。",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ]
+    },
+    {
+      "id": "5581079380444177",
+      "name": "催淚劑罐",
+      "price": 4,
+      "sellPrice": 0,
+      "detail": "一份2發。隔著罐子都覺得嗆。水格的發射器用的。",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ]
+    },
+    {
+      "id": "414668311a3f4734",
+      "name": "腐蝕劑罐",
+      "price": 5,
+      "sellPrice": 0,
+      "detail": "一份2發。罐子外面貼著好幾張警告標籤。水格的發射器用的。",
+      "kind": "道具",
+      "tags": [
+        "彈藥"
+      ]
     }
   ],
   "monsters": [
@@ -9644,7 +11006,744 @@
     }
   ],
   "unique": [],
-  "craft": [],
+  "craft": [
+    {
+      "id": "fc02d29536474ce9",
+      "name": "自製長矛",
+      "craftType": "合成表",
+      "recipe": "生鏽的水管/木棍\n普通刀類",
+      "result": "自製長矛",
+      "detail": ""
+    },
+    {
+      "id": "c4fbee75b4a84e50",
+      "name": "火把",
+      "craftType": "合成表",
+      "recipe": "木棍\n破布\n打火機",
+      "result": "火把",
+      "detail": ""
+    },
+    {
+      "id": "781debab65934de6",
+      "name": "甲殼盾",
+      "craftType": "合成表",
+      "recipe": "膠帶\n甲殼片 X2",
+      "result": "甲殼盾",
+      "detail": ""
+    },
+    {
+      "id": "6a4f1d2012a1469d",
+      "name": "合金小盾",
+      "craftType": "合成表",
+      "recipe": "膠帶\n特里普斯合金",
+      "result": "合金小盾",
+      "detail": ""
+    },
+    {
+      "id": "98022bf291af4927",
+      "name": "銀色指虎",
+      "craftType": "合成表",
+      "recipe": "膠帶/破布\n銀色的冰雹 X2",
+      "result": "銀色指虎",
+      "detail": ""
+    },
+    {
+      "id": "86970414b1534d6f",
+      "name": "骨刃短刀",
+      "craftType": "合成表",
+      "recipe": "駝背怪的骨刃\n破布/膠帶",
+      "result": "骨刃短刀",
+      "detail": ""
+    },
+    {
+      "id": "764ea06edde74fb8",
+      "name": "自製電擊器",
+      "craftType": "合成表",
+      "recipe": "長木棍\n保險絲\n多用途工具箱",
+      "result": "自製電擊器",
+      "detail": ""
+    },
+    {
+      "id": "f91e6562a77442a5",
+      "name": "管子獵槍",
+      "craftType": "合成表",
+      "recipe": "水管\n膠帶\n多用途工具箱",
+      "result": "管子獵槍",
+      "detail": ""
+    },
+    {
+      "id": "44f4d4474deb4619",
+      "name": "鋼筋長矛",
+      "craftType": "合成表",
+      "recipe": "鐵鎚\n鋼筋\n破布",
+      "result": "鋼筋長矛",
+      "detail": ""
+    },
+    {
+      "id": "4e4e74b17cb94155",
+      "name": "釘棒",
+      "craftType": "合成表",
+      "recipe": "鐵鎚\n球棒\n釘子",
+      "result": "釘棒",
+      "detail": ""
+    },
+    {
+      "id": "441e0300f4da4334",
+      "name": "簡易長弓",
+      "craftType": "合成表",
+      "recipe": "木棍\n繩子",
+      "result": "簡易長弓",
+      "detail": ""
+    },
+    {
+      "id": "898efbc374ad4d91",
+      "name": "速霓電擊棒",
+      "craftType": "合成表",
+      "recipe": "速霓\n電擊棒\n膠帶",
+      "result": "速霓電擊棒",
+      "detail": ""
+    },
+    {
+      "id": "d57b573870e74ee2",
+      "name": "朱紅石刃",
+      "craftType": "合成表",
+      "recipe": "鳥居碎片\n膠帶/破布\n磨刀石/工具組",
+      "result": "朱紅石刃",
+      "detail": ""
+    },
+    {
+      "id": "bb4c06664cab4c70",
+      "name": "火鹽手電筒",
+      "craftType": "合成表",
+      "recipe": "手電筒\n火鹽\n膠帶",
+      "result": "火鹽手電筒",
+      "detail": ""
+    },
+    {
+      "id": "bd72d14e4fe944b9",
+      "name": "鑲玻璃的球棒",
+      "craftType": "合成表",
+      "recipe": "球棒\n膠帶\n碎玻璃",
+      "result": "鑲玻璃的球棒",
+      "detail": ""
+    },
+    {
+      "id": "7c74c359940946e6",
+      "name": "玻璃匕首",
+      "craftType": "合成表",
+      "recipe": "碎玻璃\n破布",
+      "result": "玻璃匕首",
+      "detail": ""
+    },
+    {
+      "id": "e857f9ea73734804",
+      "name": "自製長矛",
+      "craftType": "合成表",
+      "recipe": "生鏽的水管/木棍\n繩子/膠帶\n獵犬的牙",
+      "result": "自製長矛",
+      "detail": ""
+    },
+    {
+      "id": "607dbe4abca84059",
+      "name": "箭",
+      "craftType": "合成表",
+      "recipe": "釘子\n木棍\n工具組/美工刀",
+      "result": "箭 X4",
+      "detail": ""
+    },
+    {
+      "id": "fd9e4cacd8844437",
+      "name": "弩箭",
+      "craftType": "合成表",
+      "recipe": "釘子\n木棍\n工具組/美工刀",
+      "result": "弩箭 X4",
+      "detail": ""
+    },
+    {
+      "id": "4318aaa0bd9649d0",
+      "name": "箭",
+      "craftType": "合成表",
+      "recipe": "甲殼片\n長木棍\n多用途工具組",
+      "result": "箭 X6",
+      "detail": ""
+    },
+    {
+      "id": "f4a2e079223a47e5",
+      "name": "火箭",
+      "craftType": "合成表",
+      "recipe": "箭 X6\n破布\n油燈",
+      "result": "火箭 X6",
+      "detail": ""
+    },
+    {
+      "id": "d35af9644002429a",
+      "name": "火弩箭",
+      "craftType": "合成表",
+      "recipe": "弩箭 X4\n破布\n油燈",
+      "result": "火弩箭 X4",
+      "detail": ""
+    },
+    {
+      "id": "94322f2c8b354158",
+      "name": "玻璃珠",
+      "craftType": "合成表",
+      "recipe": "碎玻璃 X2\n鐵鎚",
+      "result": "玻璃珠 X8",
+      "detail": ""
+    },
+    {
+      "id": "96fd1782674849b1",
+      "name": "生鏽的釘子",
+      "craftType": "合成表",
+      "recipe": "生鏽的水管\n瓶裝水\n釘子 X6",
+      "result": "生鏽的釘子 X6",
+      "detail": ""
+    },
+    {
+      "id": "5fe6f6197a304c36",
+      "name": "燃燒手槍彈",
+      "craftType": "合成表",
+      "recipe": "手槍子彈 X7\n燈油",
+      "result": "燃燒手槍彈 X7",
+      "detail": ""
+    },
+    {
+      "id": "15f5a113c52d42d0",
+      "name": "燃燒步槍子彈",
+      "craftType": "合成表",
+      "recipe": "步槍子彈 X5\n燈油",
+      "result": "燃燒步槍子彈 X5",
+      "detail": ""
+    },
+    {
+      "id": "1036e7b4285b45ea",
+      "name": "鹽彈",
+      "craftType": "合成表",
+      "recipe": "霰彈 X4\n粗海鹽",
+      "result": "鹽彈 X4",
+      "detail": ""
+    },
+    {
+      "id": "b5ed717a2eed4056",
+      "name": "纏手布條",
+      "craftType": "合成表",
+      "recipe": "膠帶\n破布",
+      "result": "纏手布條",
+      "detail": ""
+    },
+    {
+      "id": "48660569a2854f4e",
+      "name": "合金內襯外套",
+      "craftType": "合成表",
+      "recipe": "皮夾克(外套類)\n特里普斯合金 X2",
+      "result": "合金內襯外套",
+      "detail": ""
+    },
+    {
+      "id": "911c77a9e92c4889",
+      "name": "獸皮靴",
+      "craftType": "合成表",
+      "recipe": "繩子\n堅韌的獸皮",
+      "result": "獸皮靴",
+      "detail": ""
+    },
+    {
+      "id": "cbc0b9dcaa004a81",
+      "name": "獸皮手套",
+      "craftType": "合成表",
+      "recipe": "繩子\n堅韌的獸皮",
+      "result": "獸皮手套",
+      "detail": ""
+    },
+    {
+      "id": "66065138daa84e3b",
+      "name": "獸皮背心",
+      "craftType": "合成表",
+      "recipe": "繩子\n堅韌的獸皮 X2",
+      "result": "獸皮背心",
+      "detail": ""
+    },
+    {
+      "id": "dbb7d022ebbe4176",
+      "name": "偽裝斗篷",
+      "craftType": "合成表",
+      "recipe": "雨衣\n破布 X2",
+      "result": "偽裝斗篷",
+      "detail": ""
+    },
+    {
+      "id": "56d7eb58986a4510",
+      "name": "獸牙項鍊",
+      "craftType": "合成表",
+      "recipe": "繩子\n獵犬的牙 X2",
+      "result": "獸牙項鍊",
+      "detail": ""
+    },
+    {
+      "id": "2506d6acd52c44d3",
+      "name": "碑石護符",
+      "craftType": "合成表",
+      "recipe": "繩子\n方尖碑碎片",
+      "result": "碑石護符",
+      "detail": ""
+    },
+    {
+      "id": "8b149e57b3064ba4",
+      "name": "濕布口罩",
+      "craftType": "合成表",
+      "recipe": "破布\n杏仁水/水",
+      "result": "濕布口罩",
+      "detail": ""
+    },
+    {
+      "id": "954b7426bec84526",
+      "name": "頭燈",
+      "craftType": "合成表",
+      "recipe": "手電筒\n膠帶\n工地安全帽",
+      "result": "頭燈",
+      "detail": ""
+    },
+    {
+      "id": "56874da454a049b1",
+      "name": "苔蘚燈",
+      "craftType": "合成表",
+      "recipe": "發光苔蘚 X2\n瓶裝水",
+      "result": "苔蘚燈",
+      "detail": ""
+    },
+    {
+      "id": "10fb9045d17b490a",
+      "name": "保暖登山靴",
+      "craftType": "合成表",
+      "recipe": "羊毛襪\n工作靴",
+      "result": "保暖登山靴",
+      "detail": ""
+    },
+    {
+      "id": "22591842f29649a4",
+      "name": "合金頭盔",
+      "craftType": "合成表",
+      "recipe": "多用途工具組\n特里普斯合金\n破布",
+      "result": "合金頭盔",
+      "detail": ""
+    },
+    {
+      "id": "35fa703927c94075",
+      "name": "甲殼頭盔",
+      "craftType": "合成表",
+      "recipe": "甲殼片 X2\n破布",
+      "result": "甲殼頭盔",
+      "detail": ""
+    },
+    {
+      "id": "51deb282f66b4f86",
+      "name": "釘刺外套",
+      "craftType": "合成表",
+      "recipe": "厚外套\n工具組/鐵鎚\n釘子",
+      "result": "釘刺外套",
+      "detail": ""
+    },
+    {
+      "id": "93b4223c91304e9b",
+      "name": "改造擬態手套",
+      "craftType": "合成表",
+      "recipe": "擬態手套\n膠帶\n工具組",
+      "result": "改造擬態手套",
+      "detail": ""
+    },
+    {
+      "id": "0075a4ef6b2c4886",
+      "name": "加厚安全帽",
+      "craftType": "合成表",
+      "recipe": "膠帶\n破布\n自行車安全帽",
+      "result": "加厚安全帽",
+      "detail": ""
+    },
+    {
+      "id": "50be52c66d194f46",
+      "name": "永燃頭燈",
+      "craftType": "合成表",
+      "recipe": "頭燈\n永燃燈泡",
+      "result": "永燃頭燈",
+      "detail": ""
+    },
+    {
+      "id": "73ac6f3a3eae402d",
+      "name": "毛線手套",
+      "craftType": "合成表",
+      "recipe": "毛線襪\n多用途工具組",
+      "result": "毛線手套",
+      "detail": ""
+    },
+    {
+      "id": "1d9a15821e4d478f",
+      "name": "護膝",
+      "craftType": "合成表",
+      "recipe": "冥蟲的鱗片\n膠帶",
+      "result": "護膝",
+      "detail": ""
+    },
+    {
+      "id": "a9a6a0195b0a42b6",
+      "name": "物體16的內襯外套",
+      "craftType": "合成表",
+      "recipe": "物體16 X2\n膠帶",
+      "result": "物體16的內襯外套",
+      "detail": ""
+    },
+    {
+      "id": "58f6cfb94ddd4862",
+      "name": "熱杏仁水",
+      "craftType": "合成表",
+      "recipe": "熱源\n杏仁水",
+      "result": "熱杏仁水",
+      "detail": ""
+    },
+    {
+      "id": "20a238bea7224f4b",
+      "name": "熱罐頭",
+      "craftType": "合成表",
+      "recipe": "罐頭\n熱源\n平底鍋",
+      "result": "熱罐頭",
+      "detail": ""
+    },
+    {
+      "id": "c088c923e32244df",
+      "name": "熱湯",
+      "craftType": "合成表",
+      "recipe": "罐頭\n水\n熱源",
+      "result": "熱湯",
+      "detail": ""
+    },
+    {
+      "id": "26e3210661234bef",
+      "name": "濕敷布",
+      "craftType": "合成表",
+      "recipe": "破布\n杏仁水/水",
+      "result": "濕敷布",
+      "detail": ""
+    },
+    {
+      "id": "d1c4dccb7d9440a3",
+      "name": "綜合能量包",
+      "craftType": "合成表",
+      "recipe": "巧克力\n能量棒",
+      "result": "綜合能量包",
+      "detail": ""
+    },
+    {
+      "id": "66d5f366259e4809",
+      "name": "虛空滴劑",
+      "craftType": "合成表",
+      "recipe": "虛空瓶\n杏仁水",
+      "result": "虛空滴劑",
+      "detail": ""
+    },
+    {
+      "id": "312ad1567c6f45ad",
+      "name": "鹹魚乾",
+      "craftType": "合成表",
+      "recipe": "粗鹽巴\n生的白色魚肉",
+      "result": "鹹魚乾",
+      "detail": ""
+    },
+    {
+      "id": "5d3f294a2e8b475d",
+      "name": "烤過壁紙棉花糖",
+      "craftType": "合成表",
+      "recipe": "熱源\n杏仁水\n壁紙棉花糖",
+      "result": "烤過壁紙棉花糖",
+      "detail": ""
+    },
+    {
+      "id": "63644db00a66446c",
+      "name": "繃帶",
+      "craftType": "合成表",
+      "recipe": "破布 X2",
+      "result": "繃帶",
+      "detail": ""
+    },
+    {
+      "id": "4e52b421bc054215",
+      "name": "臨時夾板",
+      "craftType": "合成表",
+      "recipe": "破布/繃帶\n長木棍",
+      "result": "臨時夾板",
+      "detail": ""
+    },
+    {
+      "id": "0c7d00cba26d40ed",
+      "name": "蛾凍藥膏",
+      "craftType": "合成表",
+      "recipe": "繃帶\n蛾凍",
+      "result": "蛾凍藥膏",
+      "detail": ""
+    },
+    {
+      "id": "7da53e6dfdca4206",
+      "name": "急救包",
+      "craftType": "合成表",
+      "recipe": "抗生素\n繃帶 X2",
+      "result": "急救包",
+      "detail": ""
+    },
+    {
+      "id": "e987f25ac51b4908",
+      "name": "隔熱凝膠",
+      "craftType": "合成表",
+      "recipe": "水母膠 X2",
+      "result": "隔熱凝膠",
+      "detail": ""
+    },
+    {
+      "id": "e2385f83615e40a8",
+      "name": "暖暖包",
+      "craftType": "合成表",
+      "recipe": "隔熱花粉\n破布",
+      "result": "暖暖包",
+      "detail": ""
+    },
+    {
+      "id": "cc0ca019a324434c",
+      "name": "草藥膏",
+      "craftType": "合成表",
+      "recipe": "繃帶\n壓乾的藍花/發光苔蘚",
+      "result": "草藥膏",
+      "detail": ""
+    },
+    {
+      "id": "712223ac4fbb4c81",
+      "name": "烤魚",
+      "craftType": "合成表",
+      "recipe": "新鮮的魚\n熱源",
+      "result": "烤魚",
+      "detail": ""
+    },
+    {
+      "id": "3ed73aaae76e43b6",
+      "name": "熱茶",
+      "craftType": "合成表",
+      "recipe": "壓乾的藍花\n瓶裝水\n熱源",
+      "result": "熱茶",
+      "detail": ""
+    },
+    {
+      "id": "c3f5b0a585fc4006",
+      "name": "低咖啡因工作汁",
+      "craftType": "合成表",
+      "recipe": "杏仁水\n工作汁",
+      "result": "低咖啡因工作汁",
+      "detail": ""
+    },
+    {
+      "id": "0885d771528d437b",
+      "name": "月光燈",
+      "craftType": "合成表",
+      "recipe": "發光的月石\n膠帶/繩子",
+      "result": "月光燈",
+      "detail": ""
+    },
+    {
+      "id": "9401769f11d9488b",
+      "name": "煎魚",
+      "craftType": "合成表",
+      "recipe": "熱源\n平底鍋\n新鮮的魚",
+      "result": "煎魚",
+      "detail": ""
+    },
+    {
+      "id": "6b5a187110f246e0",
+      "name": "繃帶",
+      "craftType": "合成表",
+      "recipe": "洞穴蛛絲\n杏仁水",
+      "result": "繃帶",
+      "detail": ""
+    },
+    {
+      "id": "5efd3928db284d78",
+      "name": "隔熱凝膠",
+      "craftType": "合成表",
+      "recipe": "杏仁水\n隔熱花粉",
+      "result": "隔熱凝膠",
+      "detail": ""
+    },
+    {
+      "id": "27f9fdc79a2a422b",
+      "name": "抓勾",
+      "craftType": "合成表",
+      "recipe": "多用途工具組\n鋼筋\n繩子",
+      "result": "抓勾",
+      "detail": ""
+    },
+    {
+      "id": "36e0ce24c06e4498",
+      "name": "繩子",
+      "craftType": "合成表",
+      "recipe": "破布 X3",
+      "result": "繩子",
+      "detail": ""
+    },
+    {
+      "id": "935fbe9a59a44662",
+      "name": "繩子",
+      "craftType": "合成表",
+      "recipe": "洞穴蛛絲 X2",
+      "result": "繩子",
+      "detail": ""
+    },
+    {
+      "id": "6151893b4167483c",
+      "name": "木筏",
+      "craftType": "合成表",
+      "recipe": "繩子\n木棍 X2",
+      "result": "木筏",
+      "detail": ""
+    },
+    {
+      "id": "7f39bd134bc74eee",
+      "name": "燃燒瓶",
+      "craftType": "合成表",
+      "recipe": "破布\n燈油",
+      "result": "燃燒瓶",
+      "detail": ""
+    },
+    {
+      "id": "3419faff55ea4e8e",
+      "name": "磨刀石",
+      "craftType": "裝備強化表",
+      "recipe": "磨刀石",
+      "result": "近戰武器",
+      "detail": "傷害+1"
+    },
+    {
+      "id": "227e55c952924a41",
+      "name": "蛾翅鱗粉",
+      "craftType": "裝備強化表",
+      "recipe": "蛾翅鱗粉",
+      "result": "近戰武器",
+      "detail": "命中+1"
+    },
+    {
+      "id": "19363ab3cbf24248",
+      "name": "充能結晶",
+      "craftType": "裝備強化表",
+      "recipe": "充能結晶",
+      "result": "近戰武器",
+      "detail": "傷害+1、25%電暈敵人"
+    },
+    {
+      "id": "86ce2716e8124513",
+      "name": "特里普斯合金",
+      "craftType": "裝備強化表",
+      "recipe": "特里普斯合金",
+      "result": "近戰武器",
+      "detail": "傷害+1、命中+1"
+    },
+    {
+      "id": "c6b9cae110ac497f",
+      "name": "釘子",
+      "craftType": "裝備強化表",
+      "recipe": "釘子",
+      "result": "近戰武器",
+      "detail": "25%讓敵人流血"
+    },
+    {
+      "id": "ae43ee3fb018433f",
+      "name": "燈油",
+      "craftType": "裝備強化表",
+      "recipe": "燈油",
+      "result": "近戰武器",
+      "detail": "30%讓敵人燃燒"
+    },
+    {
+      "id": "10a511ba85384417",
+      "name": "獵犬的牙",
+      "craftType": "裝備強化表",
+      "recipe": "獵犬的牙",
+      "result": "近戰武器",
+      "detail": "30%讓敵人流血"
+    },
+    {
+      "id": "698deaaca6894bcd",
+      "name": "清潔藥劑",
+      "craftType": "裝備強化表",
+      "recipe": "清潔藥劑",
+      "result": "近戰武器",
+      "detail": "35%腐蝕敵人的防禦"
+    },
+    {
+      "id": "7a0c0252b06c403f",
+      "name": "帶電的銅線",
+      "craftType": "裝備強化表",
+      "recipe": "帶電的銅線",
+      "result": "近戰武器",
+      "detail": "20%電暈敵人"
+    },
+    {
+      "id": "618f23e6d0994548",
+      "name": "繩子",
+      "craftType": "裝備強化表",
+      "recipe": "繩子",
+      "result": "武器",
+      "detail": "大失敗時不會脫手"
+    },
+    {
+      "id": "08e6764431f04534",
+      "name": "膠帶",
+      "craftType": "裝備強化表",
+      "recipe": "膠帶",
+      "result": "武器",
+      "detail": "回復6點耐久"
+    },
+    {
+      "id": "3b70280e7cce4d34",
+      "name": "防鏽噴霧",
+      "craftType": "裝備強化表",
+      "recipe": "防鏽噴霧",
+      "result": "武器",
+      "detail": "回復12點耐久"
+    },
+    {
+      "id": "580309d19d834434",
+      "name": "瞄準鏡",
+      "craftType": "裝備強化表",
+      "recipe": "瞄準鏡",
+      "result": "遠程武器",
+      "detail": "命中+2"
+    },
+    {
+      "id": "d266a513bb834414",
+      "name": "鎮定劑罐",
+      "craftType": "合成表",
+      "recipe": "杏仁水\n藥劑噴霧發射器(水格專屬)",
+      "result": "鎮定劑罐",
+      "detail": ""
+    },
+    {
+      "id": "d83b945d6f68430a",
+      "name": "提神劑罐",
+      "craftType": "合成表",
+      "recipe": "咖啡\n藥劑噴霧發射器(水格專屬)",
+      "result": "提神劑罐",
+      "detail": ""
+    },
+    {
+      "id": "885758bd38bc4c1a",
+      "name": "催淚劑罐",
+      "craftType": "合成表",
+      "recipe": "瓶裝水\n藥劑噴霧發射器(水格專屬)",
+      "result": "催淚劑罐",
+      "detail": ""
+    },
+    {
+      "id": "42b23054ddc549b0",
+      "name": "腐蝕劑罐",
+      "craftType": "合成表",
+      "recipe": "清潔藥劑\n藥劑噴霧發射器(水格專屬)",
+      "result": "腐蝕劑罐",
+      "detail": ""
+    }
+  ],
   "characters": [
     {
       "id": "mxajb9cedr98g",
@@ -11996,7 +14095,10 @@
       "體質": "3",
       "感知": "2",
       "智力": "4",
-      "魅力": "1"
+      "魅力": "1",
+      "detail": "有趣第一、安全第二的實習生，身上總是帶著各種提神的藥片和飲料。平常下班看起來又懶又累，一碰到截止期限就整個人緊繃起來，像要去殺誰。做事果斷，不太管後果，儀器在他手上沒壞是個奇蹟。他管著藥庫，偶爾偷拿一點，再找別的理由報銷。最痛苦的工作是寫化學品的安全資料表。",
+      "characterSkills": "[[abilities:d62a11f5f6e843d0|失敗筆記]]\n[[abilities:8578bd1dcc084d95|藥庫管理員]]",
+      "initialItems": "藥劑噴霧發射器(水格專屬)\n鎮定劑罐\n提神劑罐\n催淚劑罐\n腐蝕劑罐"
     },
     {
       "id": "cb1fc643717a48ea",
@@ -16654,6 +18756,20 @@
       "six3": 0,
       "six4": 0,
       "six5": 0
+    },
+    {
+      "id": "d62a11f5f6e843d0",
+      "name": "失敗筆記",
+      "abilityType": "其他能力",
+      "effect": "這一層裡，隊友被同一種敵人打傷或打牠沒打中，你都記一筆；每三筆，大家被牠打中的傷害-1。隊友在事件裡大失敗，你會把他罵醒：他下一次檢定+2。",
+      "six4": 1
+    },
+    {
+      "id": "8578bd1dcc084d95",
+      "name": "藥庫管理員",
+      "abilityType": "其他能力",
+      "effect": "每一層一次，把私藏的提神藥分給最撐不住的人：理智+2。只有你調得出藥劑罐，有時候還會多一罐。戰鬥拖到第四回合起，噴灑效果+1，可是你每回合理智-1。",
+      "six1": 1
     }
   ],
   "combatSkills": [
@@ -17136,6 +19252,56 @@
       "id": "3a3d96747c7d4a90",
       "name": "免洗眷屬章",
       "effect": "把一個隊友冊封成眷屬三回合，最多兩個。眷屬打中有一半機會多記一筆，他和眷屬命中+1。（每場2次）"
+    },
+    {
+      "id": "f5f0ac4c02e945ba",
+      "name": "指出弱點",
+      "effect": "說出這個實體的弱點：這場戰鬥所有人打牠命中+3（每場一次）。"
+    },
+    {
+      "id": "3298725d4a234f50",
+      "name": "搓翅膀",
+      "effect": "把翅膀搓出很響的唧唧聲，下一回合敵人全部慢一步。"
+    },
+    {
+      "id": "ad281156122c4e05",
+      "name": "強光照射",
+      "effect": "所有敵人下一次行動命中-3（會被光吸引的除外）；怕光的東西會被燒掉目前體力的三成（每場一次）"
+    },
+    {
+      "id": "e78f4da4486e4b98",
+      "name": "電擊",
+      "effect": "命中+1、傷害-1，命中時六成機會讓敵人錯過下一次行動（會消耗2耐久）"
+    },
+    {
+      "id": "8ca9a7262af14aed",
+      "name": "壓制打擊",
+      "effect": "命中+3的近戰攻擊，命中時讓敵人錯過下一次行動（每場一次）"
+    },
+    {
+      "id": "dd501651ca1f489b",
+      "name": "纏住",
+      "effect": "命中+1、傷害-2：纏住的話，牠的下一次行動命中-5"
+    },
+    {
+      "id": "13d6083e821f4ed1",
+      "name": "舉盾掩護",
+      "effect": "把盾舉到大家前面：自己防禦，其他隊友防禦+2，直到你的下一次行動開始；本來會打中、靠舉盾才沒打中的每一下，手上那面盾的耐久-2（可能當場壞掉）"
+    },
+    {
+      "id": "9ac9c12600b44d55",
+      "name": "散射",
+      "effect": "全隊或全部敵人：鎮定劑理智+1D4；提神劑命中+2；催淚劑敵人命中-2；腐蝕劑敵人防禦-1、各1D4腐蝕。用掉一罐。"
+    },
+    {
+      "id": "b55d923b57e841f0",
+      "name": "集中噴灑・隊友",
+      "effect": "一個隊友：鎮定劑理智+3D4；提神劑命中+4、傷害+2。用掉一罐。"
+    },
+    {
+      "id": "e66f19cf36754838",
+      "name": "集中噴灑・敵人",
+      "effect": "一隻敵人：催淚劑錯過下一次行動；腐蝕劑防禦-2、2D4腐蝕。用掉一罐。"
     }
   ],
   "characterSkills": [
