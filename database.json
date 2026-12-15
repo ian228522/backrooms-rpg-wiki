@@ -445,6 +445,13 @@
           "event": "",
           "eventId": "",
           "detail": "走進花叢旁邊那間沒有門牌的房子"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
         }
       ]
     },
@@ -493,9 +500,9 @@
         {
           "code": "143",
           "name": "藝術家的奢華",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "牆上的畫",
+          "eventId": "a9952aabbbd4426d",
+          "detail": "碰一下那扇畫出來的門"
         },
         {
           "code": "188",
@@ -622,6 +629,13 @@
           "event": "很遠的歌聲",
           "eventId": "2f86796745274",
           "detail": "循著歌聲找過去"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "窗簾自己開了",
+          "eventId": "",
+          "detail": "把門關上！（敏捷檢定）"
         }
       ],
       "entrances": [
@@ -804,7 +818,7 @@
           "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "在地毯上發現人形乾涸污漬後，穿過那扇玻璃滑門"
         },
         {
           "code": "35",
@@ -819,6 +833,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "橘色的走廊",
+          "eventId": "",
+          "detail": "繼續走"
         }
       ],
       "entrances": [
@@ -1094,6 +1115,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
         }
       ]
     },
@@ -1124,9 +1152,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "下一站",
           "eventId": "",
-          "detail": ""
+          "detail": "等那台電梯"
         },
         {
           "code": "2",
@@ -1461,6 +1489,20 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "城市的邊緣",
+          "eventId": "",
+          "detail": "爬下人孔（力量判定）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "人孔蓋",
+          "eventId": "",
+          "detail": "爬下去"
         }
       ]
     },
@@ -1480,6 +1522,13 @@
           "event": "鑽進那個心形的洞口",
           "eventId": "ef3d6ac1efd94e39",
           "detail": "鑽進那個心形的洞口"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "停電的區域",
+          "eventId": "",
+          "detail": "爬上那道一直往上延伸的鐵梯"
         }
       ],
       "entrances": [
@@ -1571,9 +1620,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "經理辦公室",
           "eventId": "",
-          "detail": ""
+          "detail": "一拳按在門上（力量判定成功）"
         },
         {
           "code": "4",
@@ -1595,6 +1644,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "亮著指令列的電腦",
+          "eventId": "",
+          "detail": "現在就輸入代碼，輸入0011"
         }
       ],
       "entrances": [
@@ -1824,9 +1880,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "蓋到一半的大樓",
           "eventId": "",
-          "detail": ""
+          "detail": "從圍籬的縫鑽進去"
         }
       ]
     },
@@ -1914,9 +1970,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "牆：靜止",
           "eventId": "",
-          "detail": ""
+          "detail": "穿過那面轉了半圈才停住的牆"
         },
         {
           "code": "4",
@@ -1924,6 +1980,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "所有的牆都停了",
+          "eventId": "",
+          "detail": "穿過那面有機器聲的牆"
         }
       ],
       "entrances": []
@@ -2078,6 +2141,27 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "系統重新開機",
+          "eventId": "",
+          "detail": "趁黑的時候穿牆（敏捷判定）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "回到控制台",
+          "eventId": "",
+          "detail": "輸入11"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "",
+          "eventId": "",
+          "detail": "在螢幕上按 Ctrl+Alt+Del"
         }
       ],
       "entrances": [
@@ -2329,9 +2413,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "還有燈的大廳",
           "eventId": "",
-          "detail": ""
+          "detail": "按下那顆按鈕"
         },
         {
           "code": "Level !",
@@ -2465,6 +2549,27 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "193",
+          "name": "詭異的家",
+          "event": "前門",
+          "eventId": "d31b311952a145fa",
+          "detail": "鑽進洗衣機"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "畫出來的門",
+          "eventId": "ec0464d229de4570",
+          "detail": "握住那個門把"
         }
       ]
     },
@@ -2481,9 +2586,9 @@
         {
           "code": "154",
           "name": "霓虹車站",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "旋轉門",
+          "eventId": "06f54f3556b74a3b",
+          "detail": "搭上大廳裡的列車"
         },
         {
           "code": "396",
@@ -2574,9 +2679,9 @@
         {
           "code": "590",
           "name": "難忘的天空之旅",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "大交流道",
+          "eventId": "71b06a4281694f9a",
+          "detail": "下 Paradise Road（EXIT 22）"
         },
         {
           "code": "833",
@@ -2591,21 +2696,71 @@
       "id": "mxb74ugw04l9n",
       "code": "143",
       "name": "藝術家的奢華",
-      "intro": "",
-      "dangers": "",
-      "special": "",
+      "intro": "一座似乎無限延伸的奢華宮殿，金色裝潢、豪華廳堂與房間構成迷宮。身處其中的人和設備所見的一切會變成柔和色調的畫作，視野中還會出現不斷變動的編號；深處房間可能陷入極度不穩定的空間異常，並聚集未知實體。",
+      "dangers": "【白廳】數字達到 99999999 時會抵達「白廳」，於事件中選擇「走向那個白色的影子」後觸發結局【白廳】。",
+      "special": "進入此層時身上會顯示數字；進行背包操作、對話、事件選擇等皆會增加數字。",
       "monsters": [
         "獵犬"
       ],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
+        },
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
+        },
+        {
+          "code": "37",
+          "name": "崇高",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "美術館",
+          "eventId": "4c0f6d5308ba444d",
+          "detail": "走進那片麥田"
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "走進美術館的麥田"
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "畫出來的門",
+          "eventId": "ec0464d229de4570",
+          "detail": "握住那個門把"
+        }
+      ],
       "entrances": [
         {
           "code": "1",
           "name": "停車區",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "牆上的畫",
+          "eventId": "a9952aabbbd4426d",
+          "detail": "碰一下那扇畫出來的門"
         },
         {
           "code": "10",
@@ -2620,6 +2775,20 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "595",
+          "name": "OS-95 綠洲",
+          "event": "",
+          "eventId": "",
+          "detail": "在螢幕上按 Ctrl+Alt+Del"
+        },
+        {
+          "code": "995",
+          "name": "因果之地遊樂園",
+          "event": "雲霄飛車",
+          "eventId": "5b429c076bd44ba9",
+          "detail": "一般搭乘選項"
         }
       ]
     },
@@ -2674,6 +2843,20 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "出口",
+          "eventId": "",
+          "detail": "等下一次扭曲，穿過去（需曾讀過相關紙條）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "出口",
+          "eventId": "",
+          "detail": "推開出口的門"
         }
       ],
       "entrances": [
@@ -2751,9 +2934,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "要走，還是要留",
+          "eventId": "5af9f3a91be14",
+          "detail": "沿著路繼續走"
         },
         {
           "code": "21",
@@ -2852,6 +3035,20 @@
           "event": "麥田裡的摩天輪",
           "eventId": "4f1cf9eeebc04",
           "detail": "一直往摩天輪走"
+        },
+        {
+          "code": "7",
+          "name": "深海恐懼",
+          "event": "跳進那座很深的湖",
+          "eventId": "5a2833f805a34f9f",
+          "detail": "跳進那座很深的湖"
+        },
+        {
+          "code": "860",
+          "name": "深淵的腐朽",
+          "event": "走近麥田中間那道黑色的裂縫",
+          "eventId": "f567161ee5fe4bb0",
+          "detail": "走近麥田中間那道黑色的裂縫"
         }
       ],
       "entrances": [
@@ -2872,9 +3069,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "城市的邊緣",
           "eventId": "",
-          "detail": ""
+          "detail": "走進那條小巷"
         },
         {
           "code": "995",
@@ -2945,6 +3142,41 @@
           "event": "",
           "eventId": "",
           "detail": "走進那片沒有雪的麥田"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "繞回原點的走廊",
+          "eventId": "",
+          "detail": "走出去"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "完成最高的樓頂委託後，走到該層盡頭時選擇返回"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "接到遠方的走廊",
+          "eventId": "",
+          "detail": "走出去"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "美術館",
+          "eventId": "4c0f6d5308ba444d",
+          "detail": "走進那片麥田"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "走進美術館的麥田"
         }
       ]
     },
@@ -3106,6 +3338,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "193",
+          "name": "詭異的家",
+          "event": "前門",
+          "eventId": "d31b311952a145fa",
+          "detail": "推開前門"
         }
       ]
     },
@@ -3358,6 +3597,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "跳進那座很深的湖",
+          "eventId": "5a2833f805a34f9f",
+          "detail": "跳進那座很深的湖"
         }
       ]
     },
@@ -3385,9 +3631,9 @@
       "id": "mxbzh5p2b9me3",
       "code": "11",
       "name": "水泥叢林",
-      "intro": "",
-      "dangers": "",
-      "special": "",
+      "intro": "一座似乎無限延伸的荒涼城市，具有高大建築、彎曲柏油路與密集街區，建築外觀多近似現代城市。\n隨著遠離初始區域，建築形式越來越多樣且布局混亂，容易失去方向。\n街區可見塗鴉、輪胎痕與被風吹散的垃圾等人類活動痕跡，但沒有見到人或鳥，也沒有活著的草；聲音會在大樓之間迴盪很久。",
+      "dangers": "【結局：在這裡住下來】在「空著的公寓」事件中選擇「在這裡住下來」，會進入結局「在這裡住下來」。",
+      "special": "【委託：向陽花的種子】在「滿是花盆的陽台」選擇「收下種子，答應他」，取得向陽花種子；前往 Level 10 麥田於能曬到陽光的地方種下，再返回 Level 11 告知老人。\n【委託完成】在「陽台上的老園丁」選擇「收下向陽花」，獲得記憶碎片+2、經驗+3、18硬幣與向陽花護身符（戰鬥中理智傷害-2、理智上限+2、魅力+1、不會陷入失落）。\n【委託進展】在「最後一盞路燈」選擇「爬上去拆」，力量判定失敗會扣除理智；可返回 Level 154 的攤位交付。",
       "monsters": [],
       "quests": [],
       "exits": [
@@ -3415,23 +3661,23 @@
         {
           "code": "10",
           "name": "豐收麥田",
-          "event": "",
+          "event": "城市的邊緣",
           "eventId": "",
-          "detail": ""
+          "detail": "走進那條小巷"
         },
         {
           "code": "10.4",
           "name": "收成季",
-          "event": "",
+          "event": "城市的邊緣",
           "eventId": "",
-          "detail": ""
+          "detail": "開上那條寫著I-10的高速公路"
         },
         {
           "code": "11.6",
           "name": "紅綠燈",
-          "event": "",
+          "event": "亮著綠燈的車庫",
           "eventId": "",
-          "detail": ""
+          "detail": "趁綠燈走下去"
         },
         {
           "code": "14.2",
@@ -3445,7 +3691,7 @@
           "name": "編號的門",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "鑽進大樓牆上那道扭曲的裂縫"
         },
         {
           "code": "34",
@@ -3471,9 +3717,9 @@
         {
           "code": "42",
           "name": "超現實連續體",
-          "event": "",
+          "event": "不該有的窗",
           "eventId": "",
-          "detail": ""
+          "detail": "爬進那扇窗"
         },
         {
           "code": "63",
@@ -3485,16 +3731,16 @@
         {
           "code": "69",
           "name": "希爾伯特旅館",
-          "event": "",
+          "event": "汽水的廣告",
           "eventId": "",
-          "detail": ""
+          "detail": "把手按在海報上"
         },
         {
           "code": "84",
           "name": "千篇一律的天際線",
-          "event": "",
+          "event": "越來越擠的大樓",
           "eventId": "",
-          "detail": ""
+          "detail": "一直往巷子裡走"
         },
         {
           "code": "143",
@@ -3508,7 +3754,7 @@
           "name": "霓虹車站",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "走下那座地鐵站的樓梯"
         },
         {
           "code": "159",
@@ -3534,65 +3780,65 @@
         {
           "code": "806",
           "name": "回到學校",
-          "event": "",
+          "event": "夾在大樓中間的小學",
           "eventId": "",
-          "detail": ""
+          "detail": "走進校門"
         },
         {
           "code": "Fun",
           "name": "派對",
-          "event": "",
+          "event": "畫著動物的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開那扇門"
         },
         {
           "code": "214",
           "name": "MeJo 火鍋宮",
-          "event": "",
+          "event": "兩間茶館之間的暗巷",
           "eventId": "",
-          "detail": ""
+          "detail": "走進暗巷"
         },
         {
           "code": "109",
           "name": "噪音污染",
-          "event": "",
+          "event": "一直在震的門",
           "eventId": "",
-          "detail": ""
+          "detail": "打開門"
         },
         {
           "code": "411",
           "name": "公車總站",
-          "event": "",
+          "event": "11路公車",
           "eventId": "",
-          "detail": ""
+          "detail": "上車"
         },
         {
           "code": "0.22",
           "name": "全面翻修",
-          "event": "",
+          "event": "蓋到一半的大樓",
           "eventId": "",
-          "detail": ""
+          "detail": "從圍籬的縫鑽進去"
         },
         {
           "code": "11.11",
           "name": "淹水的城市",
-          "event": "",
+          "event": "牆上的藤蔓",
           "eventId": "",
-          "detail": ""
+          "detail": "抓著藤蔓，往裡攀"
         },
         {
           "code": "11.3",
           "name": "天際樓群",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "高得不正常的大樓",
+          "eventId": "5feea68639914c56",
+          "detail": "把手貼上那塊玻璃（感知判定成功）"
         },
         {
           "code": "4",
           "name": "廢棄辦公室",
-          "event": "",
+          "event": "還有燈的大廳",
           "eventId": "",
-          "detail": ""
+          "detail": "按下那顆按鈕"
         },
         {
           "code": "404",
@@ -3604,23 +3850,23 @@
         {
           "code": "83.1",
           "name": "木槿之丘",
-          "event": "",
+          "event": "粉紅色的光",
           "eventId": "",
-          "detail": ""
+          "detail": "在長椅上睡一下（並恢復理智）"
         },
         {
           "code": "948",
           "name": "地下道",
-          "event": "",
+          "event": "不該在這裡的地下道",
           "eventId": "",
-          "detail": ""
+          "detail": "走下去"
         },
         {
           "code": "995",
           "name": "因果之地遊樂園",
-          "event": "",
+          "event": "大樓中間的遊樂園",
           "eventId": "",
-          "detail": ""
+          "detail": "走進售票亭旁邊的入口"
         },
         {
           "code": "941",
@@ -3628,6 +3874,216 @@
           "event": "",
           "eventId": "",
           "detail": "沿著那條飄著雪的土路走"
+        },
+        {
+          "code": "2",
+          "name": "管道夢境",
+          "event": "城市的邊緣",
+          "eventId": "",
+          "detail": "爬下人孔（力量判定）"
+        },
+        {
+          "code": "2",
+          "name": "管道夢境",
+          "event": "人孔蓋",
+          "eventId": "",
+          "detail": "爬下去"
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "繞回原點的走廊",
+          "eventId": "",
+          "detail": "走出去"
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "",
+          "eventId": "",
+          "detail": "完成最高的樓頂委託後，走到該層盡頭時選擇返回"
+        },
+        {
+          "code": "11.3",
+          "name": "天際樓群",
+          "event": "",
+          "eventId": "",
+          "detail": "穿過那棟高得插進雲裡的大樓的玻璃"
+        },
+        {
+          "code": "146",
+          "name": "永不停歇的雨",
+          "event": "濕透的牆",
+          "eventId": "",
+          "detail": "穿過去"
+        },
+        {
+          "code": "171",
+          "name": "荒蕪的屋頂",
+          "event": "屋頂的樓梯間",
+          "eventId": "",
+          "detail": "走出去"
+        },
+        {
+          "code": "312",
+          "name": "陽光車站",
+          "event": "沒有目的地的火車",
+          "eventId": "",
+          "detail": "上車"
+        },
+        {
+          "code": "345",
+          "name": "夢核小鎮",
+          "event": "上課的鐘聲",
+          "eventId": "",
+          "detail": "打開那扇門"
+        },
+        {
+          "code": "352",
+          "name": "記憶裡的盛夏",
+          "event": "地面在發燙",
+          "eventId": "",
+          "detail": "踩上去，用力跺腳"
+        },
+        {
+          "code": "411",
+          "name": "公車總站",
+          "event": "11路公車",
+          "eventId": "",
+          "detail": "上車吹一下冷氣就下來（低機率切層，或留原層體力+?、理智+?）"
+        },
+        {
+          "code": "540",
+          "name": "單色都市",
+          "event": "灰色的工廠",
+          "eventId": "",
+          "detail": "走進工廠"
+        },
+        {
+          "code": "690",
+          "name": "通往深淵之路",
+          "event": "空曠的高速公路",
+          "eventId": "",
+          "detail": "走上高速公路"
+        },
+        {
+          "code": "聖劍與因果之地",
+          "name": "砍特瑞雷大陸",
+          "event": "積水的廣場",
+          "eventId": "",
+          "detail": "坐到長椅上，翻翻那本小說（敏捷判定失敗；成功留原層理智+?）"
+        },
+        {
+          "code": "7.22",
+          "name": "海上高塔",
+          "event": "海洋塔維修",
+          "eventId": "",
+          "detail": "推開玻璃門"
+        },
+        {
+          "code": "72",
+          "name": "無盡的市場",
+          "event": "像市場的地方",
+          "eventId": "",
+          "detail": "往裡面走"
+        },
+        {
+          "code": "437",
+          "name": "中國城商場",
+          "event": "巷子裡的歌聲",
+          "eventId": "",
+          "detail": "推開那扇玻璃門"
+        },
+        {
+          "code": "929",
+          "name": "不公正的審視",
+          "event": "",
+          "eventId": "",
+          "detail": "趁天還沒黑，走進那間旅館"
+        },
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "接到遠方的走廊",
+          "eventId": "",
+          "detail": "走出去"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "",
+          "detail": "走進去"
+        },
+        {
+          "code": "187",
+          "name": "艾薇的旅館",
+          "event": "",
+          "eventId": "",
+          "detail": "走進那棟格格不入的高樓"
+        },
+        {
+          "code": "54",
+          "name": "螺旋樓梯",
+          "event": "加固的門",
+          "eventId": "",
+          "detail": "推開"
+        },
+        {
+          "code": "444",
+          "name": "宏偉劇院",
+          "event": "古典的劇院",
+          "eventId": "",
+          "detail": "推開門進去"
+        },
+        {
+          "code": "12",
+          "name": "血肉之屋",
+          "event": "",
+          "eventId": "",
+          "detail": "擠進那條窄得不像話的縫"
+        },
+        {
+          "code": "69",
+          "name": "希爾伯特旅館",
+          "event": "很長很長的巴士",
+          "eventId": "",
+          "detail": "上車"
+        },
+        {
+          "code": "90",
+          "name": "偽閾限",
+          "event": "黑色的門",
+          "eventId": "",
+          "detail": "推開"
+        },
+        {
+          "code": "23",
+          "name": "維也納的星期日",
+          "event": "石子路的老城區",
+          "eventId": "",
+          "detail": "走進那條巷子"
+        },
+        {
+          "code": "822",
+          "name": "荒涼山谷",
+          "event": "",
+          "eventId": "",
+          "detail": "沿著那條積滿沙塵的街一直走"
+        },
+        {
+          "code": "610",
+          "name": "零食後室",
+          "event": "",
+          "eventId": "",
+          "detail": "走進街角那間便利商店"
+        },
+        {
+          "code": "85",
+          "name": "舊時光的永恆",
+          "event": "老廣告看板",
+          "eventId": "",
+          "detail": "跳進看板裡（敏捷檢定）"
         }
       ],
       "entrances": [
@@ -3648,16 +4104,16 @@
         {
           "code": "10",
           "name": "豐收麥田",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "要走，還是要留",
+          "eventId": "5af9f3a91be14",
+          "detail": "沿著路繼續走"
         },
         {
           "code": "10.4",
           "name": "收成季",
-          "event": "",
+          "event": "麥田的盡頭",
           "eventId": "",
-          "detail": ""
+          "detail": "沿著高速公路往北走"
         },
         {
           "code": "11.3",
@@ -3669,23 +4125,23 @@
         {
           "code": "11.6",
           "name": "紅綠燈",
-          "event": "",
+          "event": "出口的光",
           "eventId": "",
-          "detail": ""
+          "detail": "往那道白光走"
         },
         {
           "code": "69",
           "name": "希爾伯特旅館",
-          "event": "",
+          "event": "很長很長的巴士",
           "eventId": "",
-          "detail": ""
+          "detail": "問司機這台車開去哪裡，再選說要回城裡，上車等"
         },
         {
           "code": "21",
           "name": "編號的門",
-          "event": "",
+          "event": "編號的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開一扇號碼牌剛好停住的門"
         },
         {
           "code": "83.1",
@@ -3697,9 +4153,9 @@
         {
           "code": "84",
           "name": "千篇一律的天際線",
-          "event": "",
+          "event": "城市的邊緣？",
           "eventId": "",
-          "detail": ""
+          "detail": "往大樓越來越疏的地方走"
         },
         {
           "code": "352",
@@ -3711,16 +4167,16 @@
         {
           "code": "411",
           "name": "公車總站",
-          "event": "",
+          "event": "所有的引擎",
           "eventId": "",
-          "detail": ""
+          "detail": "去第三月台，等11路"
         },
         {
           "code": "Fun",
           "name": "派對",
-          "event": "",
+          "event": "畫著動物的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開門回去"
         },
         {
           "code": "聖劍與因果之地",
@@ -3734,119 +4190,595 @@
           "name": "下班之後",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "在地毯上發現人形乾涸污漬後，穿過那扇玻璃滑門"
         },
         {
           "code": "499",
           "name": "無盡的保齡球館",
-          "event": "",
+          "event": "下一站",
           "eventId": "",
-          "detail": ""
+          "detail": "等那台電梯"
         },
         {
           "code": "4.3",
           "name": "辦公隔間",
-          "event": "",
+          "event": "經理辦公室",
           "eventId": "",
-          "detail": ""
+          "detail": "一拳按在門上（力量判定成功）"
         },
         {
           "code": "0.66",
           "name": "冰冷的大廳",
-          "event": "",
+          "event": "牆：靜止",
           "eventId": "",
-          "detail": ""
+          "detail": "穿過那面轉了半圈才停住的牆"
         },
         {
           "code": "12",
           "name": "血肉之屋",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "把那面鼓起來的牆撞開"
         },
         {
           "code": "13?",
           "name": "被遺忘的公寓",
-          "event": "",
+          "event": "會停的電梯",
           "eventId": "",
-          "detail": ""
+          "detail": "按那個新的按鈕（感知判定）"
         },
         {
           "code": "36",
           "name": "荒涼的航廈",
-          "event": "",
+          "event": "登機門",
           "eventId": "",
-          "detail": ""
+          "detail": "穿過號碼小的登機門"
         },
         {
           "code": "37.2",
           "name": "陽光泳池",
-          "event": "",
+          "event": "離開陽光",
           "eventId": "",
-          "detail": ""
+          "detail": "爬上天花板的梯子"
         },
         {
           "code": "37.6",
           "name": "真正的永恆",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "推開那扇有門牌號碼的門"
         },
         {
           "code": "42",
           "name": "超現實連續體",
-          "event": "",
+          "event": "開著的窗",
           "eventId": "",
-          "detail": ""
+          "detail": "爬出去"
         },
         {
           "code": "63",
           "name": "平靜之雲",
-          "event": "",
+          "event": "雲的盡頭",
           "eventId": "",
-          "detail": ""
+          "detail": "從雲的邊緣跳下去"
         },
         {
           "code": "109",
           "name": "噪音污染",
-          "event": "",
+          "event": "不會震的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開那扇不會震的門"
         },
         {
           "code": "150",
           "name": "花開忘憂",
-          "event": "",
+          "event": "交流道",
           "eventId": "",
-          "detail": ""
+          "detail": "下交流道，往城市走"
         },
         {
           "code": "154",
           "name": "霓虹車站",
-          "event": "",
+          "event": "霓虹快車",
           "eventId": "",
-          "detail": ""
+          "detail": "跳上一班正要開的車"
         },
         {
           "code": "159",
           "name": "峇里島轉機",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "走進日出航廈"
         },
         {
           "code": "11.11",
           "name": "淹水的城市",
-          "event": "",
+          "event": "大洪水",
           "eventId": "",
-          "detail": ""
+          "detail": "衝進記得的那個地堡（需記住地堡位置）"
         },
         {
           "code": "913",
           "name": "調度場",
+          "event": "一條鐵軌",
+          "eventId": "",
+          "detail": "往城市走"
+        },
+        {
+          "code": "3",
+          "name": "發電站",
+          "event": "停電的區域",
+          "eventId": "",
+          "detail": "爬上那道一直往上延伸的鐵梯"
+        },
+        {
+          "code": "4.3",
+          "name": "辦公隔間",
+          "event": "亮著指令列的電腦",
+          "eventId": "",
+          "detail": "現在就輸入代碼，輸入0011"
+        },
+        {
+          "code": "8.1",
+          "name": "對稱洞窟",
+          "event": "生鏽的鐵門",
+          "eventId": "",
+          "detail": "爬上那道釘在岩壁上的鐵梯"
+        },
+        {
+          "code": "9.99",
+          "name": "暴風雨郊區",
+          "event": "雨小一點的地方",
+          "eventId": "",
+          "detail": "往高樓走"
+        },
+        {
+          "code": "11.6",
+          "name": "紅綠燈",
+          "event": "出口的光",
+          "eventId": "",
+          "detail": "爬上那道鐵梯"
+        },
+        {
+          "code": "15",
+          "name": "未來感的走廊",
+          "event": "走廊的盡頭",
+          "eventId": "",
+          "detail": "打破窗戶，爬出去（力量判定）"
+        },
+        {
+          "code": "18.85",
+          "name": "我是小偵探",
+          "event": "高速公路交會的月台",
+          "eventId": "",
+          "detail": "爬上那座塔（體質判定）"
+        },
+        {
+          "code": "18.85",
+          "name": "我是小偵探",
+          "event": "高速公路交會的月台",
+          "eventId": "",
+          "detail": "走下月台的樓梯，往積木隧道的深處走"
+        },
+        {
+          "code": "31",
+          "name": "溜冰場",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "推那扇旋轉門"
+        },
+        {
+          "code": "34",
+          "name": "下水道",
+          "event": "出口在換地方",
+          "eventId": "",
+          "detail": "從頭頂的人孔蓋爬出去"
+        },
+        {
+          "code": "37.2",
+          "name": "陽光泳池",
+          "event": "天花板的梯子",
+          "eventId": "",
+          "detail": "爬上去推開（力量判定）"
+        },
+        {
+          "code": "42",
+          "name": "超現實連續體",
+          "event": "走廊的盡頭",
+          "eventId": "",
+          "detail": "爬出走廊盡頭那扇開著的窗"
+        },
+        {
+          "code": "73",
+          "name": "射擊場",
+          "event": "逃生門",
+          "eventId": "",
+          "detail": "推開逃生門"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "畫框的邊緣",
+          "eventId": "8ea907fefb514051",
+          "detail": "掀開／撕開畫框外面的空白"
+        },
+        {
+          "code": "154",
+          "name": "霓虹車站",
+          "event": "該走了",
+          "eventId": "",
+          "detail": "爬上鐵梯"
+        },
+        {
+          "code": "171",
+          "name": "荒蕪的屋頂",
+          "event": "樓梯間",
+          "eventId": "",
+          "detail": "往上走"
+        },
+        {
+          "code": "301",
+          "name": "熟悉的黑暗",
+          "event": "旋律",
+          "eventId": "",
+          "detail": "跟著旋律走，想起那個房間"
+        },
+        {
+          "code": "345",
+          "name": "夢核小鎮",
+          "event": "鐘聲",
+          "eventId": "",
+          "detail": "跟著鐘聲走、推開門"
+        },
+        {
+          "code": "461",
+          "name": "靜山州立公園",
+          "event": "下山",
+          "eventId": "",
+          "detail": "推開遊客中心的逃生門"
+        },
+        {
+          "code": "488",
+          "name": "人類最糟的創造",
+          "event": "淡掉",
+          "eventId": "",
+          "detail": "手牽手，不要放開"
+        },
+        {
+          "code": "488",
+          "name": "人類最糟的創造",
+          "event": "淡掉",
+          "eventId": "",
+          "detail": "往還有顏色的地方跑（敏捷判定）"
+        },
+        {
+          "code": "540",
+          "name": "單色都市",
+          "event": "離開",
+          "eventId": "",
+          "detail": "推開咖啡店的門"
+        },
+        {
+          "code": "540",
+          "name": "單色都市",
+          "event": "離開",
+          "eventId": "",
+          "detail": "進圖書館，翻開那本書"
+        },
+        {
+          "code": "595",
+          "name": "OS-95 綠洲",
+          "event": "系統重新開機",
+          "eventId": "",
+          "detail": "趁黑的時候穿牆（敏捷判定）"
+        },
+        {
+          "code": "595",
+          "name": "OS-95 綠洲",
+          "event": "回到控制台",
+          "eventId": "",
+          "detail": "輸入11"
+        },
+        {
+          "code": "690",
+          "name": "通往深淵之路",
+          "event": "往天空掉",
+          "eventId": "",
+          "detail": "放手"
+        },
+        {
+          "code": "777.7",
+          "name": "血洗",
+          "event": "霧的盡頭",
+          "eventId": "",
+          "detail": "走上那條柏油路"
+        },
+        {
+          "code": "806",
+          "name": "回到學校",
+          "event": "放學了",
+          "eventId": "",
+          "detail": "鑽進那張翹起來的海報"
+        },
+        {
+          "code": "913",
+          "name": "調度場",
+          "event": "一條鐵軌",
+          "eventId": "",
+          "detail": "上那台紅色的火車"
+        },
+        {
+          "code": "927",
+          "name": "陽光空城",
+          "event": "閃爍",
+          "eventId": "",
+          "detail": "跑！趁現在！"
+        },
+        {
+          "code": "The Void",
+          "name": "虛空",
+          "event": "光",
+          "eventId": "",
+          "detail": "放手，讓它帶你去"
+        },
+        {
+          "code": "終點",
+          "name": "The End",
+          "event": "出口",
+          "eventId": "",
+          "detail": "等下一次扭曲，穿過去（需曾讀過相關紙條）"
+        },
+        {
+          "code": "11.11",
+          "name": "淹水的城市",
+          "event": "大洪水",
+          "eventId": "",
+          "detail": "找最近的鐵門躲進去（敏捷判定，曾觀察大成功抵達）"
+        },
+        {
+          "code": "154",
+          "name": "霓虹車站",
+          "event": "該走了",
+          "eventId": "",
+          "detail": "搭上最近的一班車"
+        },
+        {
+          "code": "214",
+          "name": "MeJo 火鍋宮",
+          "event": "兩間茶館之間",
+          "eventId": "",
+          "detail": "穿過暗巷"
+        },
+        {
+          "code": "23",
+          "name": "維也納的星期日",
+          "event": "最高的地方",
+          "eventId": "",
+          "detail": "爬上尖塔，走進霧裡"
+        },
+        {
+          "code": "9.99",
+          "name": "暴風雨郊區",
+          "event": "",
+          "eventId": "",
+          "detail": "往那片高樓走"
+        },
+        {
+          "code": "0.66",
+          "name": "冰冷的大廳",
+          "event": "所有的牆都停了",
+          "eventId": "",
+          "detail": "穿過那面有機器聲的牆"
+        },
+        {
+          "code": "82",
+          "name": "光害",
+          "event": "拆掉的路燈",
+          "eventId": "",
+          "detail": "伸手碰燈泡"
+        },
+        {
+          "code": "52",
+          "name": "綠野校園",
+          "event": "不屬於這裡的門",
+          "eventId": "",
+          "detail": "推開門"
+        },
+        {
+          "code": "3.53",
+          "name": "腐蝕的喧囂",
+          "event": "往上的樓梯",
+          "eventId": "",
+          "detail": "爬上樓梯"
+        },
+        {
+          "code": "140",
+          "name": "太空船",
+          "event": "蟲洞",
+          "eventId": "",
+          "detail": "等下一個，這個的顏色不太對"
+        },
+        {
+          "code": "14.2",
+          "name": "下班之後",
+          "event": "橘色的走廊",
+          "eventId": "",
+          "detail": "繼續走"
+        },
+        {
+          "code": "90",
+          "name": "偽閾限",
+          "event": "兩扇黑門",
+          "eventId": "",
+          "detail": "推開 PARTY AVAILABLE"
+        },
+        {
+          "code": "142",
+          "name": "左手，藍色",
+          "event": "發光的圓",
+          "eventId": "",
+          "detail": "你踩進去"
+        },
+        {
+          "code": "38",
+          "name": "汙染的橘色",
+          "event": "電梯",
+          "eventId": "",
+          "detail": "進去按"
+        },
+        {
+          "code": "108",
+          "name": "鎖鏈的世界",
+          "event": "霧的盡頭",
+          "eventId": "",
+          "detail": "水池區域：推開玻璃門"
+        },
+        {
+          "code": "437",
+          "name": "中國城商場",
+          "event": "打烊",
+          "eventId": "",
+          "detail": "從正門走出去"
+        },
+        {
+          "code": "397",
+          "name": "光柱",
+          "event": "海港",
+          "eventId": "",
+          "detail": "郊區海港：上十號太陽的船"
+        },
+        {
+          "code": "350",
+          "name": "任其腐朽",
+          "event": "開滿花的走廊",
+          "eventId": "",
+          "detail": "推開那扇門"
+        },
+        {
+          "code": "327",
+          "name": "暴力之廳",
+          "event": "",
+          "eventId": "",
+          "detail": "跟著金刀指的方向走"
+        },
+        {
+          "code": "306",
+          "name": "藍色清醒",
+          "event": "城的盡頭",
+          "eventId": "",
+          "detail": "往城市邊緣那片荒涼的地方走"
+        },
+        {
+          "code": "184",
+          "name": "NULL",
+          "event": "門",
+          "eventId": "",
+          "detail": "推開有影子的那扇門"
+        },
+        {
+          "code": "238",
+          "name": "明亮的中庭",
+          "event": "",
+          "eventId": "",
+          "detail": "推開讀卡機亮著綠燈的門"
+        },
+        {
+          "code": "860",
+          "name": "深淵的腐朽",
+          "event": "天又暗了一點",
+          "eventId": "",
+          "detail": "推開路邊一間房子的門，從後門出去"
+        },
+        {
+          "code": "666.6",
+          "name": "墨染血祭",
+          "event": "真正的黑暗",
+          "eventId": "",
+          "detail": "走進去"
+        },
+        {
+          "code": "21",
+          "name": "編號的門",
+          "event": "編號的門",
+          "eventId": "",
+          "detail": "用層級鑰匙打開一扇門（消耗層級鑰匙）"
+        },
+        {
+          "code": "終點",
+          "name": "The End",
+          "event": "出口",
+          "eventId": "",
+          "detail": "推開出口的門"
+        },
+        {
+          "code": "902",
+          "name": "血池",
+          "event": "岩石島的洞穴",
+          "eventId": "",
+          "detail": "往洞穴裡面走"
+        },
+        {
+          "code": "451",
+          "name": "烏米特・波拉特的家",
+          "event": "閣樓",
+          "eventId": "",
+          "detail": "推開藍色的門"
+        },
+        {
+          "code": "451",
+          "name": "烏米特・波拉特的家",
+          "event": "閣樓",
+          "eventId": "",
+          "detail": "推開閣樓的其中一扇門"
+        },
+        {
+          "code": "9.6",
+          "name": "霧中郊區",
+          "event": "公寓走廊的地下室",
+          "eventId": "",
+          "detail": "不管是哪裡，走下去"
+        },
+        {
+          "code": "101",
+          "name": "恐怖片的房子",
+          "event": "片尾",
+          "eventId": "",
+          "detail": "開車庫的車"
+        },
+        {
+          "code": "995",
+          "name": "因果之地遊樂園",
+          "event": "雲霄飛車",
+          "eventId": "5b429c076bd44ba9",
+          "detail": "一般搭乘選項"
+        },
+        {
+          "code": "154",
+          "name": "霓虹車站",
+          "event": "被丟下來的車廂",
+          "eventId": "",
+          "detail": "按下駕駛座那個還亮著的按鈕"
+        },
+        {
+          "code": "777",
+          "name": "幻覺",
+          "event": "幻覺",
+          "eventId": "",
+          "detail": "走出去，往霧裡的那條路走"
+        },
+        {
+          "code": "188",
+          "name": "窗之中庭",
+          "event": "窗簾自己開了",
+          "eventId": "",
+          "detail": "把門關上！（敏捷檢定）"
+        },
+        {
+          "code": "184",
+          "name": "NULL",
+          "event": "門",
+          "eventId": "",
+          "detail": "很會看的人，找出最真的那一扇（感知檢定）"
         }
       ]
     },
@@ -4088,6 +5020,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "光",
+          "eventId": "",
+          "detail": "放手，讓它帶你去"
         }
       ],
       "entrances": [
@@ -4176,18 +5115,18 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "畫著動物的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開門回去"
         }
       ],
       "entrances": [
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "畫著動物的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開那扇門"
         }
       ]
     },
@@ -4221,7 +5160,15 @@
           "detail": ""
         }
       ],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "積水的廣場",
+          "eventId": "",
+          "detail": "坐到長椅上，翻翻那本小說（敏捷判定失敗；成功留原層理智+?）"
+        }
+      ]
     },
     {
       "id": "mxbzolby8qsn7",
@@ -4292,6 +5239,20 @@
           "event": "雲霄飛車",
           "eventId": "5b429c076bd44ba9",
           "detail": "坐那一列發著青光的車（遊樂園燈光亮起；體質難度11，成功）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "雲霄飛車",
+          "eventId": "5b429c076bd44ba9",
+          "detail": "一般搭乘選項"
+        },
+        {
+          "code": "143",
+          "name": "藝術家的奢華",
+          "event": "雲霄飛車",
+          "eventId": "5b429c076bd44ba9",
+          "detail": "一般搭乘選項"
         }
       ],
       "entrances": [
@@ -4312,9 +5273,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "大樓中間的遊樂園",
           "eventId": "",
-          "detail": ""
+          "detail": "走進售票亭旁邊的入口"
         },
         {
           "code": "363",
@@ -4334,14 +5295,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "放學了",
+          "eventId": "",
+          "detail": "鑽進那張翹起來的海報"
+        }
+      ],
       "entrances": [
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "夾在大樓中間的小學",
           "eventId": "",
-          "detail": ""
+          "detail": "走進校門"
         }
       ]
     },
@@ -4354,7 +5323,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "幻覺",
+          "eventId": "",
+          "detail": "走出去，往霧裡的那條路走"
+        }
+      ],
       "entrances": []
     },
     {
@@ -4395,7 +5372,15 @@
         "肢團"
       ],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "真正的黑暗",
+          "eventId": "",
+          "detail": "走進去"
+        }
+      ],
       "entrances": []
     },
     {
@@ -4492,7 +5477,15 @@
         "肢團"
       ],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "生鏽的鐵門",
+          "eventId": "",
+          "detail": "爬上那道釘在岩壁上的鐵梯"
+        }
+      ],
       "entrances": [
         {
           "code": "10",
@@ -4589,7 +5582,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "雨小一點的地方",
+          "eventId": "",
+          "detail": "往高樓走"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "往那片高樓走"
+        }
+      ],
       "entrances": [
         {
           "code": "10",
@@ -4662,9 +5670,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "麥田的盡頭",
           "eventId": "",
-          "detail": ""
+          "detail": "沿著高速公路往北走"
         }
       ],
       "entrances": [
@@ -4678,9 +5686,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "城市的邊緣",
           "eventId": "",
-          "detail": ""
+          "detail": "開上那條寫著I-10的高速公路"
         },
         {
           "code": "36",
@@ -4741,9 +5749,16 @@
         {
           "code": "11",
           "name": "水泥叢林",
+          "event": "高得不正常的大樓",
+          "eventId": "5feea68639914c56",
+          "detail": "把手貼上那塊玻璃（感知判定成功）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "穿過那棟高得插進雲裡的大樓的玻璃"
         }
       ]
     },
@@ -4762,18 +5777,25 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "出口的光",
           "eventId": "",
-          "detail": ""
+          "detail": "往那道白光走"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "出口的光",
+          "eventId": "",
+          "detail": "爬上那道鐵梯"
         }
       ],
       "entrances": [
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "亮著綠燈的車庫",
           "eventId": "",
-          "detail": ""
+          "detail": "趁綠燈走下去"
         }
       ]
     },
@@ -4792,10 +5814,18 @@
           "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "把那面鼓起來的牆撞開"
         }
       ],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "擠進那條窄得不像話的縫"
+        }
+      ]
     },
     {
       "id": "mxc00ulc4fxzm",
@@ -4922,9 +5952,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "會停的電梯",
           "eventId": "",
-          "detail": ""
+          "detail": "按那個新的按鈕（感知判定）"
         },
         {
           "code": "3",
@@ -5028,6 +6058,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "走廊的盡頭",
+          "eventId": "",
+          "detail": "打破窗戶，爬出去（力量判定）"
         }
       ],
       "entrances": [
@@ -5350,6 +6387,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "出口在換地方",
+          "eventId": "",
+          "detail": "從頭頂的人孔蓋爬出去"
         }
       ],
       "entrances": [
@@ -5422,6 +6466,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "一塊雜訊",
+          "eventId": "",
+          "detail": "走進去"
         }
       ]
     },
@@ -5454,9 +6505,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "登機門",
           "eventId": "",
-          "detail": ""
+          "detail": "穿過號碼小的登機門"
         },
         {
           "code": "13",
@@ -5574,9 +6625,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "離開陽光",
           "eventId": "",
-          "detail": ""
+          "detail": "爬上天花板的梯子"
         },
         {
           "code": "37",
@@ -5584,6 +6635,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "天花板的梯子",
+          "eventId": "",
+          "detail": "爬上去推開（力量判定）"
         }
       ],
       "entrances": [
@@ -5625,7 +6683,7 @@
           "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "推開那扇有門牌號碼的門"
         },
         {
           "code": "37",
@@ -5703,9 +6761,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "開著的窗",
           "eventId": "",
-          "detail": ""
+          "detail": "爬出去"
         },
         {
           "code": "188",
@@ -5748,6 +6806,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "走廊的盡頭",
+          "eventId": "",
+          "detail": "爬出走廊盡頭那扇開著的窗"
         }
       ],
       "entrances": [
@@ -5761,9 +6826,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "不該有的窗",
           "eventId": "",
-          "detail": ""
+          "detail": "爬進那扇窗"
         }
       ]
     },
@@ -6003,9 +7068,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "雲的盡頭",
           "eventId": "",
-          "detail": ""
+          "detail": "從雲的邊緣跳下去"
         },
         {
           "code": "399",
@@ -6132,9 +7197,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "粉紅色的光",
           "eventId": "",
-          "detail": ""
+          "detail": "在長椅上睡一下（並恢復理智）"
         },
         {
           "code": "118",
@@ -6175,18 +7240,18 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "城市的邊緣？",
           "eventId": "",
-          "detail": ""
+          "detail": "往大樓越來越疏的地方走"
         }
       ],
       "entrances": [
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "越來越擠的大樓",
           "eventId": "",
-          "detail": ""
+          "detail": "一直往巷子裡走"
         }
       ]
     },
@@ -6200,7 +7265,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "老廣告看板",
+          "eventId": "",
+          "detail": "跳進看板裡（敏捷檢定）"
+        }
+      ]
     },
     {
       "id": "mxc0duj7pdz8h",
@@ -6257,9 +7330,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "不會震的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開那扇不會震的門"
         },
         {
           "code": "2",
@@ -6301,9 +7374,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "一直在震的門",
           "eventId": "",
-          "detail": ""
+          "detail": "打開門"
         }
       ]
     },
@@ -6316,7 +7389,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "發光的圓",
+          "eventId": "",
+          "detail": "你踩進去"
+        }
+      ],
       "entrances": []
     },
     {
@@ -6346,9 +7427,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "交流道",
           "eventId": "",
-          "detail": ""
+          "detail": "下交流道，往城市走"
         },
         {
           "code": "13",
@@ -6418,9 +7499,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "霓虹快車",
           "eventId": "",
-          "detail": ""
+          "detail": "跳上一班正要開的車"
         },
         {
           "code": "2",
@@ -6456,6 +7537,27 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "該走了",
+          "eventId": "",
+          "detail": "爬上鐵梯"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "該走了",
+          "eventId": "",
+          "detail": "搭上最近的一班車"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "被丟下來的車廂",
+          "eventId": "",
+          "detail": "按下駕駛座那個還亮著的按鈕"
         }
       ],
       "entrances": [
@@ -6483,16 +7585,16 @@
         {
           "code": "399",
           "name": "霓虹天堂",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "旋轉門",
+          "eventId": "06f54f3556b74a3b",
+          "detail": "搭上大廳裡的列車"
         },
         {
           "code": "11",
           "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "走下那座地鐵站的樓梯"
         },
         {
           "code": "411",
@@ -6586,9 +7688,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "很長很長的巴士",
           "eventId": "",
-          "detail": ""
+          "detail": "問司機這台車開去哪裡，再選說要回城裡，上車等"
         }
       ],
       "entrances": [
@@ -6602,9 +7704,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "汽水的廣告",
           "eventId": "",
-          "detail": ""
+          "detail": "把手按在海報上"
         },
         {
           "code": "34",
@@ -6612,6 +7714,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "很長很長的巴士",
+          "eventId": "",
+          "detail": "上車"
         }
       ]
     },
@@ -6630,7 +7739,7 @@
           "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "走進日出航廈"
         },
         {
           "code": "238",
@@ -6834,6 +7943,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "兩間茶館之間",
+          "eventId": "",
+          "detail": "穿過暗巷"
         }
       ],
       "entrances": [
@@ -6847,9 +7963,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "兩間茶館之間的暗巷",
           "eventId": "",
-          "detail": ""
+          "detail": "走進暗巷"
         }
       ]
     },
@@ -6955,6 +8071,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "地面在發燙",
+          "eventId": "",
+          "detail": "踩上去，用力跺腳"
         }
       ]
     },
@@ -7086,18 +8209,25 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "所有的引擎",
           "eventId": "",
-          "detail": ""
+          "detail": "去第三月台，等11路"
         }
       ],
       "entrances": [
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "11路公車",
           "eventId": "",
-          "detail": ""
+          "detail": "上車"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "11路公車",
+          "eventId": "",
+          "detail": "上車吹一下冷氣就下來（低機率切層，或留原層體力+?、理智+?）"
         }
       ]
     },
@@ -7437,7 +8567,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "往上的樓梯",
+          "eventId": "",
+          "detail": "爬上樓梯"
+        }
+      ],
       "entrances": []
     },
     {
@@ -7550,7 +8688,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "海洋塔維修",
+          "eventId": "",
+          "detail": "推開玻璃門"
+        }
+      ]
     },
     {
       "id": "e4a36c36b24241f3a34dfb367839f09e",
@@ -7597,7 +8743,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "公寓走廊的地下室",
+          "eventId": "",
+          "detail": "不管是哪裡，走下去"
+        }
+      ],
       "entrances": []
     },
     {
@@ -7613,18 +8767,25 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "大洪水",
           "eventId": "",
-          "detail": ""
+          "detail": "衝進記得的那個地堡（需記住地堡位置）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "大洪水",
+          "eventId": "",
+          "detail": "找最近的鐵門躲進去（敏捷判定，曾觀察大成功抵達）"
         }
       ],
       "entrances": [
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "牆上的藤蔓",
           "eventId": "",
-          "detail": ""
+          "detail": "抓著藤蔓，往裡攀"
         }
       ]
     },
@@ -7681,7 +8842,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "高速公路交會的月台",
+          "eventId": "",
+          "detail": "爬上那座塔（體質判定）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "高速公路交會的月台",
+          "eventId": "",
+          "detail": "走下月台的樓梯，往積木隧道的深處走"
+        }
+      ],
       "entrances": []
     },
     {
@@ -7785,9 +8961,16 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "編號的門",
           "eventId": "",
-          "detail": ""
+          "detail": "推開一扇號碼牌剛好停住的門"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "編號的門",
+          "eventId": "",
+          "detail": "用層級鑰匙打開一扇門（消耗層級鑰匙）"
         }
       ],
       "entrances": [
@@ -7810,7 +8993,7 @@
           "name": "水泥叢林",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "鑽進大樓牆上那道扭曲的裂縫"
         },
         {
           "code": "13",
@@ -7837,7 +9020,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "最高的地方",
+          "eventId": "",
+          "detail": "爬上尖塔，走進霧裡"
+        }
+      ],
       "entrances": [
         {
           "code": "363",
@@ -7845,6 +9036,13 @@
           "event": "船掉頭的地方",
           "eventId": "0c61ba6dcee447b7",
           "detail": "坐上那台紅色的廂型車"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "石子路的老城區",
+          "eventId": "",
+          "detail": "走進那條巷子"
         }
       ]
     },
@@ -7943,7 +9141,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "推那扇旋轉門"
+        }
+      ],
       "entrances": [
         {
           "code": "10",
@@ -8007,7 +9213,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "電梯",
+          "eventId": "",
+          "detail": "進去按"
+        }
+      ],
       "entrances": [
         {
           "code": "37",
@@ -8094,7 +9308,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "不屬於這裡的門",
+          "eventId": "",
+          "detail": "推開門"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8114,6 +9336,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "加固的門",
+          "eventId": "",
+          "detail": "推開"
         }
       ]
     },
@@ -8199,7 +9428,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "像市場的地方",
+          "eventId": "",
+          "detail": "往裡面走"
+        }
+      ]
     },
     {
       "id": "c5b4079b90aa4865972f673d1163f2af",
@@ -8210,7 +9447,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "逃生門",
+          "eventId": "",
+          "detail": "推開逃生門"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8246,7 +9491,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "拆掉的路燈",
+          "eventId": "",
+          "detail": "伸手碰燈泡"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8290,8 +9543,24 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "兩扇黑門",
+          "eventId": "",
+          "detail": "推開 PARTY AVAILABLE"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "黑色的門",
+          "eventId": "",
+          "detail": "推開"
+        }
+      ]
     },
     {
       "id": "cd5cdf253670447aabeba4741fb496d4",
@@ -8358,7 +9627,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "片尾",
+          "eventId": "",
+          "detail": "開車庫的車"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8370,7 +9647,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "霧的盡頭",
+          "eventId": "",
+          "detail": "水池區域：推開玻璃門"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8489,7 +9774,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "蟲洞",
+          "eventId": "",
+          "detail": "等下一個，這個的顏色不太對"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8502,7 +9795,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "濕透的牆",
+          "eventId": "",
+          "detail": "穿過去"
+        }
+      ]
     },
     {
       "id": "db3f71c644c94b779c604b38e0dc91bc",
@@ -8557,8 +9858,24 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "樓梯間",
+          "eventId": "",
+          "detail": "往上走"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "屋頂的樓梯間",
+          "eventId": "",
+          "detail": "走出去"
+        }
+      ]
     },
     {
       "id": "7c510186a35b420993cb023011b4ce55",
@@ -8604,7 +9921,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "門",
+          "eventId": "",
+          "detail": "推開有影子的那扇門"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "門",
+          "eventId": "",
+          "detail": "很會看的人，找出最真的那一扇（感知檢定）"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8617,7 +9949,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "走進那棟格格不入的高樓"
+        }
+      ]
     },
     {
       "id": "a17f9dd1605f4e229a5bac166af926b2",
@@ -8672,7 +10012,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "9",
+          "name": "黑暗郊區",
+          "event": "前門",
+          "eventId": "d31b311952a145fa",
+          "detail": "推開前門"
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "前門",
+          "eventId": "d31b311952a145fa",
+          "detail": "鑽進洗衣機"
+        }
+      ],
       "entrances": [
         {
           "code": "0",
@@ -8772,7 +10127,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "推開讀卡機亮著綠燈的門"
+        }
+      ],
       "entrances": [
         {
           "code": "159",
@@ -8872,7 +10235,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "旋律",
+          "eventId": "",
+          "detail": "跟著旋律走，想起那個房間"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8911,7 +10282,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "城的盡頭",
+          "eventId": "",
+          "detail": "往城市邊緣那片荒涼的地方走"
+        }
+      ],
       "entrances": []
     },
     {
@@ -8924,7 +10303,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "沒有目的地的火車",
+          "eventId": "",
+          "detail": "上車"
+        }
+      ]
     },
     {
       "id": "aabd336fb5b64ac9b1d653350118b7e6",
@@ -8995,7 +10382,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "跟著金刀指的方向走"
+        }
+      ],
       "entrances": []
     },
     {
@@ -9090,8 +10485,24 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "鐘聲",
+          "eventId": "",
+          "detail": "跟著鐘聲走、推開門"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "上課的鐘聲",
+          "eventId": "",
+          "detail": "打開那扇門"
+        }
+      ]
     },
     {
       "id": "b3c04cf6cc044ebd8734951b1c1b662d",
@@ -9138,7 +10549,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "開滿花的走廊",
+          "eventId": "",
+          "detail": "推開那扇門"
+        }
+      ],
       "entrances": []
     },
     {
@@ -9338,7 +10757,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "海港",
+          "eventId": "",
+          "detail": "郊區海港：上十號太陽的船"
+        }
+      ],
       "entrances": []
     },
     {
@@ -9418,8 +10845,24 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "打烊",
+          "eventId": "",
+          "detail": "從正門走出去"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "巷子裡的歌聲",
+          "eventId": "",
+          "detail": "推開那扇玻璃門"
+        }
+      ]
     },
     {
       "id": "97c192363073419dbb06410537919fd8",
@@ -9431,7 +10874,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "古典的劇院",
+          "eventId": "",
+          "detail": "推開門進去"
+        }
+      ]
     },
     {
       "id": "e0dc647fb71d43ea8b344245f9d06fdb",
@@ -9442,7 +10893,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "閣樓",
+          "eventId": "",
+          "detail": "推開藍色的門"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "閣樓",
+          "eventId": "",
+          "detail": "推開閣樓的其中一扇門"
+        }
+      ],
       "entrances": []
     },
     {
@@ -9454,7 +10920,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "下山",
+          "eventId": "",
+          "detail": "推開遊客中心的逃生門"
+        }
+      ],
       "entrances": []
     },
     {
@@ -9564,7 +11038,22 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "淡掉",
+          "eventId": "",
+          "detail": "手牽手，不要放開"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "淡掉",
+          "eventId": "",
+          "detail": "往還有顏色的地方跑（敏捷判定）"
+        }
+      ],
       "entrances": []
     },
     {
@@ -9624,8 +11113,31 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "離開",
+          "eventId": "",
+          "detail": "推開咖啡店的門"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "離開",
+          "eventId": "",
+          "detail": "進圖書館，翻開那本書"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "灰色的工廠",
+          "eventId": "",
+          "detail": "走進工廠"
+        }
+      ]
     },
     {
       "id": "d97b8774eac549f49b0532b37d6ac2cc",
@@ -9664,9 +11176,9 @@
         {
           "code": "399",
           "name": "霓虹天堂",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "大交流道",
+          "eventId": "71b06a4281694f9a",
+          "detail": "下 Paradise Road（EXIT 22）"
         }
       ],
       "entrances": [
@@ -9821,7 +11333,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "往天空掉",
+          "eventId": "",
+          "detail": "放手"
+        }
+      ],
       "entrances": [
         {
           "code": "69",
@@ -9836,6 +11356,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "空曠的高速公路",
+          "eventId": "",
+          "detail": "走上高速公路"
         }
       ]
     },
@@ -9940,7 +11467,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "霧的盡頭",
+          "eventId": "",
+          "detail": "走上那條柏油路"
+        }
+      ],
       "entrances": []
     },
     {
@@ -10066,8 +11601,24 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "天又暗了一點",
+          "eventId": "",
+          "detail": "推開路邊一間房子的門，從後門出去"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "10",
+          "name": "豐收麥田",
+          "event": "走近麥田中間那道黑色的裂縫",
+          "eventId": "f567161ee5fe4bb0",
+          "detail": "走近麥田中間那道黑色的裂縫"
+        }
+      ]
     },
     {
       "id": "c2edaa272ff743718b31b10e6b8d5075",
@@ -10177,7 +11728,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "岩石島的洞穴",
+          "eventId": "",
+          "detail": "往洞穴裡面走"
+        }
+      ],
       "entrances": [
         {
           "code": "941",
@@ -10233,9 +11792,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "一條鐵軌",
           "eventId": "",
-          "detail": ""
+          "detail": "往城市走"
         },
         {
           "code": "9",
@@ -10243,6 +11802,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "一條鐵軌",
+          "eventId": "",
+          "detail": "上那台紅色的火車"
         }
       ],
       "entrances": []
@@ -10268,7 +11834,15 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "閃爍",
+          "eventId": "",
+          "detail": "跑！趁現在！"
+        }
+      ],
       "entrances": []
     },
     {
@@ -10281,7 +11855,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "趁天還沒黑，走進那間旅館"
+        }
+      ]
     },
     {
       "id": "38c30224792b422c9da511b154ea1597",
@@ -10317,9 +11899,9 @@
         {
           "code": "11",
           "name": "水泥叢林",
-          "event": "",
+          "event": "不該在這裡的地下道",
           "eventId": "",
-          "detail": ""
+          "detail": "走下去"
         }
       ]
     },
@@ -10587,7 +12169,15 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "走進街角那間便利商店"
+        }
+      ]
     },
     {
       "id": "77a12f338a284b11",
@@ -10623,12 +12213,32 @@
       "monsters": [],
       "quests": [],
       "exits": [],
-      "entrances": []
+      "entrances": [
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "",
+          "eventId": "",
+          "detail": "沿著那條積滿沙塵的街一直走"
+        }
+      ]
     },
     {
       "id": "fd3dc224b7834fb1",
       "code": "100",
       "name": "無聲的聲音",
+      "intro": "",
+      "dangers": "",
+      "special": "",
+      "monsters": [],
+      "quests": [],
+      "exits": [],
+      "entrances": []
+    },
+    {
+      "id": "36585e67c8974e4a",
+      "code": "π",
+      "name": "",
       "intro": "",
       "dangers": "",
       "special": "",
@@ -14044,7 +15654,9 @@
       "id": "a54df9aeadd94c5f",
       "name": "發光的布偶",
       "sellPrice": 3,
-      "kind": "道具"
+      "kind": "裝備",
+      "slot": "飾品",
+      "combatSanityReduction": 2
     },
     {
       "id": "dc78608322454ce1",
@@ -14316,7 +15928,11 @@
       "durability": 30,
       "oneCount": "1",
       "oneSides": "4",
-      "ammo": "[[items:e263a65389654df1|鎮定劑罐]]\n[[items:b9cd87ed624c4454|提神劑罐]]\n[[items:5581079380444177|催淚劑罐]]\n[[items:414668311a3f4734|腐蝕劑罐]]"
+      "ammo": "[[items:e263a65389654df1|鎮定劑罐]]\n[[items:b9cd87ed624c4454|提神劑罐]]\n[[items:5581079380444177|催淚劑罐]]\n[[items:414668311a3f4734|腐蝕劑罐]]",
+      "character": "水格",
+      "characterIds": [
+        "85cce9463d8746d7"
+      ]
     },
     {
       "id": "e263a65389654df1",
@@ -14330,7 +15946,7 @@
       ],
       "effect": "一份2發",
       "ammoCount": 2,
-      "characterExclusive": true,
+      "characterExclusive": false,
       "character": "水格",
       "characterIds": [
         "85cce9463d8746d7"
@@ -14348,7 +15964,7 @@
       ],
       "effect": "一份2發",
       "ammoCount": 2,
-      "characterExclusive": true,
+      "characterExclusive": false,
       "character": "水格",
       "characterIds": [
         "85cce9463d8746d7"
@@ -14366,7 +15982,7 @@
       ],
       "effect": "一份2發",
       "ammoCount": 2,
-      "characterExclusive": true,
+      "characterExclusive": false,
       "character": "水格",
       "characterIds": [
         "85cce9463d8746d7"
@@ -14384,7 +16000,7 @@
       ],
       "effect": "一份2發",
       "ammoCount": 2,
-      "characterExclusive": true,
+      "characterExclusive": false,
       "character": "水格",
       "characterIds": [
         "85cce9463d8746d7"
@@ -15538,7 +17154,8 @@
       "character": "米香",
       "characterIds": [
         "ead6e14c601c4352"
-      ]
+      ],
+      "detail": "紅色的舊項圈，掛著一個會叮噹響的小鈴鐺，名牌上用奇異筆歪歪地寫著「米香」——是村裡的小孩寫的。逃跑的時候跟著鈴鐺聲跑，誰都不會走散。逃跑+2。"
     },
     {
       "id": "2d81729268144f96",
@@ -15676,7 +17293,20 @@
     },
     {
       "id": "d3de7c95983045cb",
-      "name": "祀衣"
+      "name": "祀衣",
+      "kind": "裝備",
+      "slot": "斗篷",
+      "price": 12,
+      "defense": 1,
+      "statusImmune": true,
+      "immuneStatuses": "失溫",
+      "effect": "保暖：不會失溫。穿著它開戰，手背上的印記會先亮一分。",
+      "detail": "祭壇給的白色衣服，又輕又暖，雪國的冷也穿不透。穿著它開戰，手背上的印記會先亮一分。",
+      "characterExclusive": true,
+      "character": "狐玥",
+      "characterIds": [
+        "4eeec22f2ad64cb1"
+      ]
     },
     {
       "id": "feabbeb5f58646c9",
@@ -15684,7 +17314,16 @@
     },
     {
       "id": "572a806c0b684dec",
-      "name": "月牙木符"
+      "name": "月牙木符",
+      "kind": "裝備",
+      "slot": "飾品",
+      "combatSanityReduction": 1,
+      "effect": "更容易察覺線索",
+      "characterExclusive": true,
+      "character": "鬼月",
+      "characterIds": [
+        "6ee1e17c9fc245e1"
+      ]
     },
     {
       "id": "c10b2adcbdbb4b67",
@@ -15743,7 +17382,7 @@
       "name": "改裝電擊棒",
       "kind": "武器",
       "skillText": "[[combatSkills:c177b6f555ec4e2e|電擊]]\n[[combatSkills:8f921f35790d4fde|放電]]",
-      "detail": "白桃在車庫用舊手電筒和電池改裝的電擊棒，握把纏滿絕緣膠帶。",
+      "detail": "白桃在車庫裡用舊手電筒和一堆電池改出來的電擊棒，握把纏滿了絕緣膠帶。按下開關會「滋——」地冒出藍色的電弧。警察看過它三次。知道電流往哪裡走比力氣重要：用智力出手。",
       "durability": 40,
       "weaponTypes": [
         "單手"
@@ -15768,7 +17407,7 @@
       "effect": "更容易察覺線索",
       "slot": "頭部",
       "defense": 1,
-      "detail": "鏡片被焊渣燒出黑斑，戴著能看見很細的線路和縫隙。",
+      "detail": "鏡片被焊渣燒出一點一點的黑斑，戴久了臉上會留一圈白毛被壓扁的痕跡。戴著它，看得見很細的線路和縫隙。",
       "characterExclusive": true,
       "character": "白桃",
       "characterIds": [
@@ -15779,7 +17418,7 @@
       "id": "38b05e55e89e4b72",
       "name": "骨柄獵刀",
       "kind": "武器",
-      "skillText": "放血",
+      "skillText": "[[combatSkills:402f518bf6b44|放血]]",
       "durability": 40,
       "weaponTypes": [
         "單手"
@@ -15832,14 +17471,20 @@
         "鈍擊"
       ],
       "oneCount": "1",
-      "oneSides": "4"
+      "oneSides": "4",
+      "detail": "一根很大很大的骨頭，被啃得光溜溜、亮晶晶的，走到哪裡都叼著。拿來敲東西意外地順手，也丟得出去——只是丟出去了要自己撿回來（力量攻擊、鈍擊、可以投擲）。"
     },
     {
       "id": "92528dd699f14476",
       "name": "一包米香",
       "kind": "道具",
       "sanity": 1,
-      "hunger": 8
+      "hunger": 8,
+      "detail": "村口爆米香的攤子做的，一塊一塊用塑膠袋裝著，甜甜的、脆脆的，咬下去會掉一地屑屑。搖一搖袋子「沙沙沙」——不管跑多遠，都會衝回來。",
+      "referencePrice": 3,
+      "tags": [
+        "消耗品"
+      ]
     },
     {
       "id": "1bb6cbf4862b410c",
@@ -16575,7 +18220,10 @@
       "oneCount": "1",
       "oneSides": "6",
       "ammo": "箭",
-      "ammoType": "箭"
+      "ammoType": "箭",
+      "skillText": "[[combatSkills:9060916ceccb4|射擊]]",
+      "effect": "拉弓的時候另一隻手要空著：拿著的東西會掉在腳邊，這場戰鬥撿不回來，打完才收回背包。",
+      "detail": "光明用慣了的短弓，弓身磨得很亮。比起衝到最前面，他更喜歡在看得清楚的地方出手。用感知瞄準，要用箭。"
     },
     {
       "id": "9b1cfeb4d69a47bb",
@@ -16588,7 +18236,8 @@
       "kind": "裝備",
       "slot": "飾品",
       "combatSanityReduction": 1,
-      "sanityMax": 1
+      "sanityMax": 1,
+      "detail": "光明一直帶在身上的護身符。上面刻著一行字，可是不管誰來看，都只看得到一團亂碼。理智上限+1；精神攻擊的理智傷害-1。"
     },
     {
       "id": "10a64a06d2644bb2",
@@ -16603,7 +18252,8 @@
         "消耗品"
       ],
       "sanity": "1",
-      "hunger": "5"
+      "hunger": "5",
+      "detail": "光明路上摘的莓果，紅紅紫紫的一小袋。吃一顆，好像就沒那麼累了。"
     },
     {
       "id": "d39ef30b074949ab",
@@ -16984,6 +18634,288 @@
       "kind": "道具",
       "price": 7,
       "detail": "鋼筋彎成的鉤子綁在長繩的一頭。甩上去勾住，就能爬上原本上不去的地方。"
+    },
+    {
+      "id": "0075767a23994301",
+      "name": "手寫的邀請卡",
+      "kind": "道具",
+      "price": 2,
+      "source": "Level 860 深淵的腐朽",
+      "detail": "米白色的卡片，邊緣燙著一圈細細的金線。鋼筆寫的字：「親愛的朋友，星期六傍晚誠摯邀請您到家裡共進晚餐。有燉湯、麵包，還有瑪莉拿手的蘋果派。丹與瑪莉敬邀」"
+    },
+    {
+      "id": "9456535e83c84983",
+      "name": "1944 年的紀錄",
+      "kind": "道具",
+      "tags": [],
+      "price": 3,
+      "source": "Level 860 深淵的腐朽",
+      "detail": "一本皮面的筆記本，邊角磨得發白。裡面是鋼筆寫的字，工工整整，寫到一半就沒有了。"
+    },
+    {
+      "id": "f6aa3a956aac41f0",
+      "name": "番茄汁",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "hp": "1",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "3"
+    },
+    {
+      "id": "afc48419d3ed49e7",
+      "name": "小披風",
+      "kind": "裝備",
+      "slot": "斗篷",
+      "six5": 1,
+      "characterExclusive": true,
+      "character": "紅豆",
+      "characterIds": [
+        "08601ea834cd4167"
+      ]
+    },
+    {
+      "id": "17fbcd28df1045aa",
+      "name": "少尉的燧發槍",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "遠程",
+      "weaponAttr": "感知",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "oneCount": "2",
+      "oneSides": "4",
+      "ammoType": "鋼珠",
+      "magazineCapacity": "1",
+      "characterExclusive": true,
+      "character": "蕈",
+      "characterIds": [
+        "415e2ef7dcbf4be3"
+      ],
+      "effect": "彈匣1：每射一發都要換彈（換彈會用掉一次行動）",
+      "skillText": "[[combatSkills:5f5d00c259db4|換彈]]",
+      "detail": ""
+    },
+    {
+      "id": "85351861bb114308",
+      "name": "印弩",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "遠程",
+      "weaponAttr": "敏捷",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "oneCount": "1",
+      "oneSides": "4",
+      "ammo": "不用彈藥",
+      "effect": "不用彈藥、收進背包不佔格。",
+      "skillText": "[[combatSkills:f90a6dcf48894973|射擊]]\n[[combatSkills:242a6be965904eb3|連射]]",
+      "detail": "手背上的印記化成的臂弩，扣在前臂上，另一隻手空著。箭是印記凝出來的，不用弩箭；收起來就回到手背上。",
+      "characterExclusive": true,
+      "character": "狐玥",
+      "characterIds": [
+        "4eeec22f2ad64cb1"
+      ]
+    },
+    {
+      "id": "f2e183b2ee664502",
+      "name": "鳳凰",
+      "kind": "武器",
+      "weaponTypes": [
+        "雙手"
+      ],
+      "weaponRange": "近戰",
+      "weaponAttr": "智力",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "oneCount": "1",
+      "oneSides": "4",
+      "effect": "不會壞",
+      "skillText": "[[combatSkills:fcc85180340443df|丟出鳳凰]]\n[[combatSkills:797ea72b14454e37|點燃鳳凰]]",
+      "detail": "被小櫻雙手捧著的小雞，名字叫鳳凰。打起來的時候，鳳凰會從小櫻的手裡探出頭去啄（刺穿，看智力）。放不下來——鳳凰不肯。",
+      "characterExclusive": true,
+      "character": "小櫻與鳳凰",
+      "characterIds": [
+        "ac8c938edcdc49ae"
+      ]
+    },
+    {
+      "id": "b5b90008d5f44d61",
+      "name": "小櫻的急救包（三次）",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": "4",
+      "sanity": "0",
+      "hunger": "0",
+      "thirst": "0",
+      "cures": "出血\n中毒",
+      "effect": "使用次數：3次",
+      "detail": "一個縫著貓掌印的小布包，平常收在小櫻女僕裝的圍裙口袋裡，裡面的紗布、藥膏都分好了份。小櫻說，分好份才不會在急的時候手忙腳亂。體力+4，止血、解毒。還能用三次。",
+      "characterExclusive": true,
+      "character": "小櫻與鳳凰",
+      "characterIds": [
+        "ac8c938edcdc49ae"
+      ]
+    },
+    {
+      "id": "c25fae365aa04941",
+      "name": "鳳凰的小羽毛",
+      "kind": "道具",
+      "tags": [],
+      "detail": "一根白白的、軟軟的小羽毛。鳳凰說，這是他浴火重生的時候掉下來的。其實是換毛。可是握著它的時候，心裡真的比較安定。有人倒下（體力歸零）或迷失（理智崩潰）的那一刻，可以握著它把人拉回來（自己也能用）；已經倒下或迷失的隊友，也能用它喚醒。用過之後，羽毛會化成一點點暖暖的光，不見了。",
+      "characterExclusive": true,
+      "character": "小櫻與鳳凰",
+      "characterIds": [
+        "ac8c938edcdc49ae"
+      ]
+    },
+    {
+      "id": "13ac26f133844412",
+      "name": "一小包小米",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "hp": "0",
+      "sanity": "2",
+      "hunger": "5",
+      "thirst": "0",
+      "price": 3,
+      "characterExclusive": false,
+      "detail": "用夾鏈袋裝著的一小包小米，是鳳凰的點心。小櫻也會偷偷抓一把來吃——鳳凰每次都看到了。"
+    },
+    {
+      "id": "ac4a4069651b42cc",
+      "name": "白晝與永夜之匕",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "weaponAttr": "敏捷",
+      "damageTypes": [
+        "心靈"
+      ],
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 24,
+      "skillText": "[[combatSkills:178cd50a4b8440dc|晨昏逆轉]]\n[[combatSkills:ecd05378767a4ff9|寬恕]]\n[[combatSkills:d7f6d4fceca746f8|處刑]]",
+      "detail": "一把黑白兩色的短匕首，刃身一半亮得像清晨，一半暗得像沒有月亮的夜。夜瞞著晝偷偷打的，握在誰手裡，刀身就偏向誰的顏色。",
+      "characterExclusive": true,
+      "character": "晝夜",
+      "characterIds": [
+        "c671380746984c7a"
+      ]
+    },
+    {
+      "id": "aff70716d27a4f6d",
+      "name": "破碎靈魂鏡",
+      "kind": "裝備",
+      "slot": "飾品",
+      "six5": 1,
+      "detail": "一面巴掌大的小圓鏡，裂痕從正中間散開，每一片映出來的臉都不太一樣。帶在身上，看得見身邊的人背著多少善因和惡因。",
+      "characterExclusive": true,
+      "character": "晝夜",
+      "characterIds": [
+        "c671380746984c7a"
+      ]
+    },
+    {
+      "id": "1ea92ece4bb747d0",
+      "name": "聖約",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "weaponAttr": "敏捷",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "oneCount": "1",
+      "oneSides": "6",
+      "durability": 28,
+      "extraTags": [
+        "光源"
+      ],
+      "effect": "算是一盞燈（不會熄）",
+      "characterExclusive": true,
+      "character": "露",
+      "characterIds": [
+        "4e40ca69939a4a87"
+      ]
+    },
+    {
+      "id": "9089408638264749",
+      "name": "聖諭",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "weaponAttr": "敏捷",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "oneCount": "1",
+      "oneSides": "6",
+      "durability": 28,
+      "characterExclusive": true,
+      "character": "露",
+      "characterIds": [
+        "4e40ca69939a4a87"
+      ]
+    },
+    {
+      "id": "3ce8c4827cd54297",
+      "name": "忠誠的饋贈",
+      "kind": "裝備",
+      "slot": "背包",
+      "bagSlots": 3,
+      "globalSanityReduction": 1,
+      "effect": "背包+3格；理智傷害-1（戰鬥外也有效）",
+      "characterExclusive": true,
+      "character": "露",
+      "characterIds": [
+        "4e40ca69939a4a87"
+      ]
+    },
+    {
+      "id": "7fbbb6d50d584e96",
+      "name": "光屑短杖",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "遠程",
+      "damageTypes": [
+        "心靈"
+      ],
+      "weaponAttr": "魅力",
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 40,
+      "ammo": "不用彈藥",
+      "effect": "不用彈藥",
+      "skillText": "[[combatSkills:397fa64db0bc4228|射擊]]\n[[combatSkills:e2778ecff7b642b8|亂刺]]",
+      "detail": "一根細細的短杖，杖頭繞著一圈會飄的光屑。指到哪裡，光屑就往哪裡扎。用魅力出手，不用彈藥；用久了光屑會散開，休息時再聚回來。",
+      "characterExclusive": true,
+      "character": "光明",
+      "characterIds": [
+        "e29edcf115bb4e99"
+      ]
     }
   ],
   "monsters": [
@@ -17862,6 +19794,159 @@
       "effect": "[[items:3596a56c1e504d61|另一張團名貼紙]]\n理智上限+2；恐懼+2",
       "itemId": "3596a56c1e504d61",
       "characterId": "e6b2756b8aff435f"
+    },
+    {
+      "id": "046f54488f5b4bc9",
+      "name": "月牙木符",
+      "character": "鬼月",
+      "source": "",
+      "effect": "[[items:572a806c0b684dec|月牙木符]]\n戰鬥中理智傷害-1；更容易察覺線索",
+      "itemId": "572a806c0b684dec",
+      "characterId": "6ee1e17c9fc245e1"
+    },
+    {
+      "id": "1ce9ceb33542416a",
+      "name": "小披風",
+      "character": "紅豆",
+      "source": "",
+      "effect": "[[items:afc48419d3ed49e7|小披風]]\n魅力+1",
+      "itemId": "afc48419d3ed49e7",
+      "characterId": "08601ea834cd4167"
+    },
+    {
+      "id": "43ad22fa7b794d15",
+      "name": "少尉的燧發槍",
+      "character": "蕈",
+      "source": "",
+      "effect": "[[items:17fbcd28df1045aa|少尉的燧發槍]]",
+      "itemId": "17fbcd28df1045aa",
+      "characterId": "415e2ef7dcbf4be3"
+    },
+    {
+      "id": "80705d649501428b",
+      "name": "印弩",
+      "character": "狐玥",
+      "source": "",
+      "effect": "[[items:85351861bb114308|印弩]]\n不用彈藥、收進背包不佔格。",
+      "itemId": "85351861bb114308",
+      "characterId": "4eeec22f2ad64cb1"
+    },
+    {
+      "id": "f83b800ebd164f76",
+      "name": "祀衣",
+      "character": "狐玥",
+      "source": "",
+      "effect": "[[items:d3de7c95983045cb|祀衣]]\n保暖：不會失溫。穿著它開戰，手背上的印記會先亮一分。",
+      "itemId": "d3de7c95983045cb",
+      "characterId": "4eeec22f2ad64cb1"
+    },
+    {
+      "id": "cbe48287c0e548fc",
+      "name": "鳳凰",
+      "character": "小櫻與鳳凰",
+      "source": "",
+      "effect": "[[items:f2e183b2ee664502|鳳凰]]\n不會壞",
+      "itemId": "f2e183b2ee664502",
+      "characterId": "ac8c938edcdc49ae"
+    },
+    {
+      "id": "594474278f0240ce",
+      "name": "小櫻的急救包（三次）",
+      "character": "小櫻與鳳凰",
+      "source": "",
+      "effect": "[[items:b5b90008d5f44d61|小櫻的急救包（三次）]]\n體力+4；治好出血、中毒；使用次數3次。",
+      "itemId": "b5b90008d5f44d61",
+      "characterId": "ac8c938edcdc49ae"
+    },
+    {
+      "id": "86b27a25f67a4f2b",
+      "name": "鳳凰的小羽毛",
+      "character": "小櫻與鳳凰",
+      "source": "",
+      "effect": "[[items:c25fae365aa04941|鳳凰的小羽毛]]\n可將倒下或迷失的人拉回來、喚醒；自己也能使用。使用後消失。",
+      "itemId": "c25fae365aa04941",
+      "characterId": "ac8c938edcdc49ae"
+    },
+    {
+      "id": "e62a7a52a09443aa",
+      "name": "白晝與永夜之匕",
+      "character": "晝夜",
+      "source": "",
+      "effect": "[[items:ac4a4069651b42cc|白晝與永夜之匕]]",
+      "itemId": "ac4a4069651b42cc",
+      "characterId": "c671380746984c7a"
+    },
+    {
+      "id": "62723d134f0640fa",
+      "name": "破碎靈魂鏡",
+      "character": "晝夜",
+      "source": "",
+      "effect": "[[items:aff70716d27a4f6d|破碎靈魂鏡]]\n魅力+1",
+      "itemId": "aff70716d27a4f6d",
+      "characterId": "c671380746984c7a"
+    },
+    {
+      "id": "9b2d6968cfb44460",
+      "name": "聖約",
+      "character": "露",
+      "source": "",
+      "effect": "[[items:1ea92ece4bb747d0|聖約]]\n算是一盞燈（不會熄）",
+      "itemId": "1ea92ece4bb747d0",
+      "characterId": "4e40ca69939a4a87"
+    },
+    {
+      "id": "3db0092cdc474ddc",
+      "name": "聖諭",
+      "character": "露",
+      "source": "",
+      "effect": "[[items:9089408638264749|聖諭]]",
+      "itemId": "9089408638264749",
+      "characterId": "4e40ca69939a4a87"
+    },
+    {
+      "id": "f6aad135cba84d3a",
+      "name": "忠誠的饋贈",
+      "character": "露",
+      "source": "",
+      "effect": "[[items:3ce8c4827cd54297|忠誠的饋贈]]\n背包+3格；全域理智傷害-1",
+      "itemId": "3ce8c4827cd54297",
+      "characterId": "4e40ca69939a4a87"
+    },
+    {
+      "id": "601ea13b98ae438a",
+      "name": "光屑短杖",
+      "character": "光明",
+      "source": "",
+      "effect": "[[items:7fbbb6d50d584e96|光屑短杖]]\n不用彈藥",
+      "itemId": "7fbbb6d50d584e96",
+      "characterId": "e29edcf115bb4e99"
+    },
+    {
+      "id": "647f0335df20498d",
+      "name": "靈狐短弓",
+      "character": "光明",
+      "source": "",
+      "effect": "[[items:14d7a8b064fd4732|靈狐短弓]]\n拉弓的時候另一隻手要空著：拿著的東西會掉在腳邊，這場戰鬥撿不回來，打完才收回背包。",
+      "itemId": "14d7a8b064fd4732",
+      "characterId": "e29edcf115bb4e99"
+    },
+    {
+      "id": "c953dd27dc3b4222",
+      "name": "看不清楚的護身符",
+      "character": "光明",
+      "source": "",
+      "effect": "[[items:9b1cfeb4d69a47bb|看不清楚的護身符]]\n戰鬥中理智傷害-1；理智上限+1",
+      "itemId": "9b1cfeb4d69a47bb",
+      "characterId": "e29edcf115bb4e99"
+    },
+    {
+      "id": "0265ba7d359e45b3",
+      "name": "一小袋莓果",
+      "character": "光明",
+      "source": "",
+      "effect": "[[items:10a64a06d2644bb2|一小袋莓果]]\n理智+1；飢餓+5",
+      "itemId": "10a64a06d2644bb2",
+      "characterId": "e29edcf115bb4e99"
     }
   ],
   "craft": [
@@ -18831,7 +20916,7 @@
       "魅力": "5",
       "detail": "",
       "initialItems": "晚宴(愛娜專屬)\n女僕裝(愛娜專屬)\n完備之匣(愛娜專屬)",
-      "characterEvents": "",
+      "characterEvents": "[[gameEvents:444c71a90efb4808|晚宴的委託]]\n[[gameEvents:f45f862963bc48d2|少了一根螺絲]]",
       "stats": {
         "力量": "0",
         "敏捷": "2",
@@ -19268,7 +21353,7 @@
       "感知": "0",
       "智力": "5",
       "魅力": "0",
-      "detail": "一隻白得發亮的薩摩耶獸人，精通機械和電力。在車庫測試空間穩定器時，牆變成黃色壁紙。",
+      "detail": "一隻白得發亮的薩摩耶獸人，精通機械和電力。整天窩在自己的車庫裡，拆東西、焊東西，做出一堆「很實用」的發明——自製電擊棒、會自己走路的吸塵器、裝了火箭的滑板。每做出一樣新東西，就差一點被警察帶走一次。因為太少出門，一直搞不太懂別人在想什麼：別人在生氣，白桃以為是在誇獎；別人在客氣，白桃就真的收下。那天，白桃在車庫裡測試一台新的「空間穩定器」——按下開關的那一瞬間，車庫的牆變成了黃色的壁紙。",
       "characterSkills": "[[abilities:7a812074a4f54343|對機械維修的偏執]]\n[[combatSkills:0ecc317a69364a55|電擊陷阱]]\n[[abilities:3fc5606d1b0a471c|車庫發明家]]\n[[combatSkills:d1d551e83cde4a4b|超頻一擊]]",
       "bonusStats": {
         "力量": 0,
@@ -19299,7 +21384,7 @@
       "感知": "3",
       "智力": "0",
       "魅力": "4",
-      "detail": "森林裡的狼人獵手，追逐鹿穿過濃霧後來到後室。",
+      "detail": "長年在茂密的森林裡追蹤獵物的狼人，練就了極其敏捷的身手和靈動的反應。骸骸懂得怎麼卸下獵物的警戒，總能在對方察覺之前出其不意地撲上去；敏銳的第六感和對山林的直覺，也常常讓骸骸在危機發生之前，就先聞到細微的不對勁。那天清晨，骸骸追著一頭鹿穿過一片從沒見過的濃霧。鹿不見了，樹也不見了——腳下踩著的，是一片潮濕的地毯。空氣裡沒有風、沒有獵物，只有嗡嗡的燈聲。這是骸骸第一次，聞不出自己在哪裡。",
       "characterSkills": "[[abilities:14679bb6ccc242fb|山林第六感]]\n[[combatSkills:fb251855bef34ea3|察覺殺氣]]\n[[abilities:c0294d88125d4c70|無聲追獵]]\n[[combatSkills:ffa6940e657b4c4a|出其不意]]",
       "bonusStats": {
         "力量": 0,
@@ -19331,7 +21416,7 @@
       "智力": "0",
       "魅力": "1",
       "initialItems": "[[items:d6d3cda3a79d4851|啃得發亮的大骨頭]]\n[[items:f1f034cb4da4461a|寫著米香的舊項圈]]\n[[items:92528dd699f14476|一包米香]]",
-      "detail": "村口大榕樹下貪吃的大黃狗，喜歡撿東西，循著杏仁味鑽進牆縫。",
+      "detail": "村口大榕樹下的那隻大黃狗。名字叫米香，因為小時候最愛守在爆米香的攤子旁邊，等「碰」的那一聲。貪吃，有點胖，跑起來肚子會晃。最喜歡曬太陽：天氣好的下午，整隻翻著肚子躺在榕樹下，叫也叫不起來。最大的興趣是撿東西——路邊的手套、竹竿上的襪子、誰家門口的藍白拖，全都會被叼回榕樹下，排得整整齊齊。很笨，叫了名字要想一下才回頭；可是村裡誰的東西不見了，找米香就對了，一定找得到——雖然大家都懷疑，東西會不見，根本就是米香叼走的。那天下午，榕樹後面的牆縫裡飄出一股從來沒聞過的、甜甜的杏仁味。米香叼著一隻藍白拖，把頭鑽了進去。",
       "characterSkills": "[[abilities:a7b8b2139ea74acf|什麼都撿]]\n[[combatSkills:cf0e340b663c4d43|撿回來！]]\n[[abilities:d0489b0779ff465e|吃飽曬太陽]]\n[[combatSkills:f482be15d2c54c93|先吃再說]]",
       "bonusStats": {
         "力量": 0,
@@ -19965,30 +22050,30 @@
     {
       "id": "e29edcf115bb4e99",
       "name": "光明",
-      "alias": "被#※祝福的靈狐",
+      "alias": "被XX祝福的靈狐",
       "race": "狐狸",
       "stats": {
-        "力量": "0",
-        "敏捷": "3",
-        "體質": "0",
-        "感知": "5",
-        "智力": "0",
-        "魅力": "5"
+        "力量": "1",
+        "敏捷": "4",
+        "體質": "2",
+        "感知": "1",
+        "智力": "1",
+        "魅力": "4"
       },
-      "力量": "0",
-      "敏捷": "3",
-      "體質": "0",
-      "感知": "5",
-      "智力": "0",
-      "魅力": "5",
-      "detail": "受到XX祝福而誕生的靈狐。從一出生就對身邊的一切充滿好奇。因為那份祝福，他身上帶著一股無形的吸引力——附近的生物會不知不覺地靠近他，所以他特別磨亮了感知：一定範圍裡的事物，他都瞭若指掌。名字的由來，是那一身看起來很亮的毛。比起衝到最前面，他更喜歡拿著遠程武器，在看得清楚的地方出手。",
-      "characterSkills": "[[abilities:e2695d041b424845|XX的祝福]]\n[[combatSkills:6e0bf6347bf44b9a|無形的吸引]]\n[[abilities:6f3bfabb36d24955|瞭若指掌]]\n[[combatSkills:a00f955c4dc64a71|看得一清二楚]]",
-      "initialItems": "[[items:14d7a8b064fd4732|靈狐短弓]]\n[[items:mxau9hl8b9u56|箭]]\n[[items:9b1cfeb4d69a47bb|看不清楚的護身符]]\n[[items:10a64a06d2644bb2|一小袋莓果]]",
+      "力量": "1",
+      "敏捷": "4",
+      "體質": "2",
+      "感知": "1",
+      "智力": "1",
+      "魅力": "4",
+      "detail": "受到XX祝福而誕生的靈狐。從一出生就對身邊的一切充滿好奇。因為那份祝福，附近的生物和東西會不知不覺地往他身邊靠。名字的由來，是那一身看起來很亮的毛。比起衝到最前面，他更喜歡待在後面，讓短杖上的光屑替他出手。",
+      "characterSkills": "[[abilities:e2695d041b424845|XX的祝福]]\n[[combatSkills:6e0bf6347bf44b9a|記在帳上]]\n[[combatSkills:3900d54cc1fb4f66|加班申請]]\n[[abilities:6f3bfabb36d24955|星屑]]\n[[combatSkills:a00f955c4dc64a71|星屑歸位]]",
+      "initialItems": "[[items:7fbbb6d50d584e96|光屑短杖]]\n[[items:14d7a8b064fd4732|靈狐短弓]]\n[[items:mxau9hl8b9u56|箭]]\n[[items:9b1cfeb4d69a47bb|看不清楚的護身符]]\n[[items:10a64a06d2644bb2|一小袋莓果]]",
       "bonusStats": {
         "力量": 0,
-        "敏捷": 0,
+        "敏捷": 1,
         "體質": 0,
-        "感知": 1,
+        "感知": 0,
         "智力": 0,
         "魅力": 1
       }
@@ -20228,7 +22313,18 @@
       "體質": "1",
       "感知": "3",
       "智力": "2",
-      "魅力": "2"
+      "魅力": "2",
+      "detail": "森林裡的一株蕈。十九世紀初的一場生化災變裡，士兵們死在混亂和屍變的東西手上；他遇到一位英國少尉——一隻灰狐狸——的遺體，寄生在他身上，過了很久很久。某一天下午茶的時候，他被傳進了黃色的房間。他能寄生剛死去的身體，一次一具、只在需要的時候，用完就回到少尉身上；能跟其他菌類說話，而且非常愛諧音梗。少尉的燧發槍上刻著一行字：「機會是自己創造的」。",
+      "initialItems": "[[items:17fbcd28df1045aa|少尉的燧發槍]]\n[[items:mxau95go7pkus|鋼珠]]",
+      "characterSkills": "[[abilities:7379e2182fdd4211|菌絲網路]]\n[[combatSkills:59516a458fff4cf4|寄生]]\n[[combatSkills:00ea56d54f9241d1|孢子]]\n[[abilities:0a6e163ed062417e|少尉的遺志]]\n[[combatSkills:39bab6daa5894651|齊射]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 0,
+        "魅力": 1
+      }
     },
     {
       "id": "4eeec22f2ad64cb1",
@@ -20249,7 +22345,17 @@
       "感知": "4",
       "智力": "1",
       "魅力": "0",
-      "initialItems": "[[items:d3de7c95983045cb|祀衣]]"
+      "initialItems": "[[items:85351861bb114308|印弩]]\n[[items:d3de7c95983045cb|祀衣]]",
+      "detail": "住在某個雪國的白化九尾狐，安靜沉穩、待人和善，很容易察覺別人的情緒起伏；感覺到誰心裡起了大浪，就會用尾巴把對方圈住安撫。一次出門找物資時跌進一座祭壇，手背多了一個印記、身上多了一件衣服，印記能化成一把弩。離開時出口一陣強光，等看得清楚，已經在陌生的地方了。",
+      "characterSkills": "[[abilities:1bf740294f684bdb|雪中送炭]]\n[[combatSkills:911cc8277d5f4edd|見微知著]]\n[[abilities:7d66a349b30c4b91|祀印]]\n[[combatSkills:46eaa9bde812481b|心弦]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 1,
+        "體質": 0,
+        "感知": 1,
+        "智力": 0,
+        "魅力": 0
+      }
     },
     {
       "id": "e6b2756b8aff435f",
@@ -20293,7 +22399,17 @@
       "感知": "4",
       "智力": "4",
       "魅力": "1",
-      "initialItems": "[[items:572a806c0b684dec|月牙木符]]"
+      "initialItems": "[[items:572a806c0b684dec|月牙木符]]\n[[items:19a094d23f3043fa|草藥膏]] ×2",
+      "detail": "住在深山森林裡的妖貓，天生就會一點妖術。一個人在森林裡長大，什麼都得靠自己：摘草藥、包紮傷口、分辨哪一朵蘑菇不能吃。風的味道變了、蟲叫聲少了一種，鬼月總是第一個發現。那天傍晚，森林裡的蟲突然全都安靜了——樹林的縫隙裡，透出一片泛黃的燈光。",
+      "characterSkills": "[[abilities:4b6292f9f048404c|妖術]]\n[[combatSkills:de56cd83abb54e82|幻影分身]]\n[[abilities:ede7a0b5b1a74041|林間藥師]]\n[[combatSkills:82530fb1dc0f4b57|月下煉藥]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 1,
+        "魅力": 0
+      }
     },
     {
       "id": "c9f6f307b09b4914",
@@ -20334,7 +22450,18 @@
       "體質": "5",
       "感知": "0",
       "智力": "5",
-      "魅力": "0"
+      "魅力": "0",
+      "detail": "一對相依為命的貓娘與小雞——小櫻總是穿著一身女僕裝，鳳凰總是待在她的手心裡。兩個都不擅長打架，卻有著很堅韌的生命力和很豐富的知識。小櫻懂很多醫療的事，危急的時候能救人；鳳凰博學多聞，總能在別人失落的時候給一點安慰。他們也許傷不了敵人，卻願意成為守護、陪伴別人的存在。",
+      "characterSkills": "[[abilities:e84b70f500b841eb|貓娘醫師]]\n[[combatSkills:ca47e907dcd04700|細心包紮]]\n[[abilities:72ac8a2c60a24e78|博學的小雞]]\n[[combatSkills:7b5949c0cc224baf|啾啾打氣]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 0,
+        "魅力": 1
+      },
+      "initialItems": "[[items:f2e183b2ee664502|鳳凰]]\n[[items:b5b90008d5f44d61|小櫻的急救包（三次）]]\n[[items:c25fae365aa04941|鳳凰的小羽毛]]\n[[items:13ac26f133844412|一小包小米]]"
     },
     {
       "id": "430b387549f34bd6",
@@ -20626,6 +22753,37 @@
       "感知": "4",
       "智力": "2",
       "魅力": "0"
+    },
+    {
+      "id": "c671380746984c7a",
+      "name": "晝夜",
+      "alias": "正邪雙生的少女",
+      "race": "貓",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "4",
+        "感知": "0",
+        "智力": "3",
+        "魅力": "2"
+      },
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "4",
+      "感知": "0",
+      "智力": "3",
+      "魅力": "2",
+      "detail": "一個身體裡住著兩個靈魂：溫柔、有原則的晝，和護短、不擇手段的夜。大學時在災區當醫療志工，某個夏天的下午被空間扭曲吞了進來。身上帶著出生時震碎的那面鏡子，和夜瞞著晝打的一把匕首。",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 1,
+        "感知": 0,
+        "智力": 1,
+        "魅力": 0
+      },
+      "characterSkills": "[[abilities:17129779fe4b4cbf|雙魂雙生]]\n[[combatSkills:0f14c62a0ae54939|罪與赦]]\n[[abilities:ae983d8b76a54bc1|善惡同行]]\n[[combatSkills:34501327bd9244b4|救贖與殺戮]]",
+      "initialItems": "[[items:ac4a4069651b42cc|白晝與永夜之匕]]\n[[items:aff70716d27a4f6d|破碎靈魂鏡]]"
     },
     {
       "id": "6a7fd3a7f65a4836",
@@ -21318,7 +23476,7 @@
       "感知": "2",
       "智力": "4",
       "魅力": "1",
-      "detail": "有趣第一、安全第二的藥庫實習生，身上總帶著提神藥片和飲料。做事果斷，最痛苦的工作是寫化學品安全資料表。",
+      "detail": "有趣第一、安全第二的實習生，身上總是帶著各種提神的藥片和飲料。平常下班看起來又懶又累，一碰到截止期限就整個人緊繃起來，像要去殺誰。做事果斷，不太管後果，儀器在他手上沒壞是個奇蹟。他管著藥庫，偶爾偷拿一點，再找別的理由報銷。最痛苦的工作是寫化學品的安全資料表。",
       "characterSkills": "[[abilities:d62a11f5f6e843d0|失敗筆記]]\n[[abilities:8578bd1dcc084d95|藥庫管理員]]",
       "initialItems": "[[items:e7119ee6c3a044c7|藥劑噴霧發射器(水格專屬)]]\n[[items:e263a65389654df1|鎮定劑罐]]\n[[items:b9cd87ed624c4454|提神劑罐]]\n[[items:5581079380444177|催淚劑罐]]\n[[items:414668311a3f4734|腐蝕劑罐]]",
       "bonusStats": {
@@ -21431,6 +23589,68 @@
       "魅力": "0"
     },
     {
+      "id": "4e40ca69939a4a87",
+      "name": "露",
+      "alias": "侍奉秩序之神的天使",
+      "race": "其他",
+      "stats": {
+        "力量": "1",
+        "敏捷": "5",
+        "體質": "4",
+        "感知": "0",
+        "智力": "1",
+        "魅力": "2"
+      },
+      "力量": "1",
+      "敏捷": "5",
+      "體質": "4",
+      "感知": "0",
+      "智力": "1",
+      "魅力": "2",
+      "detail": "秩序之庭最純粹的執行者，秩序之神親手造出來的天使。千百年來，她修剪偏離軌道的星辰，抹去違背常理的奇蹟。這一次，那位大人給了她一道銀白色的座標，她收起羽翼，走進了嗡嗡作響的門。",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 1,
+        "體質": 1,
+        "感知": 0,
+        "智力": 0,
+        "魅力": 0
+      },
+      "characterSkills": "[[abilities:587ae7671c6b4a38|神明與執行者的共振]]\n[[combatSkills:0214b1648c1d46b8|秩序統合]]\n[[combatSkills:286e31c20c18496e|樂園放逐]]\n[[abilities:afbea99af0bd4312|無疑的信仰]]\n[[combatSkills:15b288dff7a44509|調停之光]]",
+      "initialItems": "[[items:1ea92ece4bb747d0|聖約]]\n[[items:9089408638264749|聖諭]]\n[[items:3ce8c4827cd54297|忠誠的饋贈]]"
+    },
+    {
+      "id": "08601ea834cd4167",
+      "name": "紅豆",
+      "alias": "半熟的吸血鬼",
+      "race": "特殊角色",
+      "stats": {
+        "力量": "1",
+        "敏捷": "4",
+        "體質": "1",
+        "感知": "3",
+        "智力": "1",
+        "魅力": "3"
+      },
+      "力量": "1",
+      "敏捷": "4",
+      "體質": "1",
+      "感知": "3",
+      "智力": "1",
+      "魅力": "3",
+      "initialItems": "[[items:f6aa3a956aac41f0|番茄汁]] ×2\n[[items:afc48419d3ed49e7|小披風]]",
+      "detail": "蝙蝠獸人裡，有一些人會在成年的那一晚「醒」成吸血鬼——紅豆剛成年，那一晚就變了。吸血鬼能變成人類、變成蝙蝠，也能停在中間的樣子；可是他還不熟練：變成人類會留著尖耳朵和尖牙，變成蝙蝠撐不了多久就會「啵」一聲變回來，所以平常都是現在這副模樣——黑灰色的短毛、一對很大的耳朵、收在背上的薄膜翅膀，一笑就露出兩顆小尖牙。怕痛，不敢咬陌生人，喝血還會嗆到，只好先喝番茄汁假裝。個性隨興，白天老是想睡；很黏人，喜歡掛在別人身上撒嬌。某天倒掛在天花板上睡午覺，一個翻身掉了下來——沒有掉到地上，掉進了這裡。",
+      "characterSkills": "[[abilities:cb80f7f0aa7b492a|血的味道]]\n[[combatSkills:dedd15e0a6c6425b|尖牙]]\n[[abilities:33b84aa1c2624f7d|半熟的吸血鬼]]\n[[combatSkills:272c2adb8dba4b4c|討一口血]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 0,
+        "魅力": 1
+      }
+    },
+    {
       "id": "0fea48ae31284501",
       "name": "小卒",
       "alias": "棋盤上走下來的棋子",
@@ -21480,6 +23700,12 @@
       "name": "12/11",
       "date": "12/11",
       "detail": "4名新角色\n[[characters:47f816ebd96a4a50|白洛祈]]、[[characters:1de06465ebb74d99|赤月狼]]、[[characters:e6b2756b8aff435f|克伊]]、[[characters:e74003f9d8404396|阿帕]]\n11個樓層\n[[floors:6584e2be9a18435e|撞球間]]\n[[floors:960adda3bcd54ca7|夜曲航程]]\n[[floors:4121fa992cd64ae0|扭曲的巷子]]\n[[floors:53150f53239644e5|震動的展覽廳]]\n[[floors:d803ff4188db437b|無盡舞台]]\n[[floors:d60a754bc852440e|腐朽的記憶]]\n[[floors:422bbe736e964439|比原子還小]]\n[[floors:70c8640dff884813|農業烏托邦]]\n[[floors:a18eb6e5ffa74aaa|零食後室]]\n[[floors:77a12f338a284b11|黑暗聖所]]\n[[floors:e19529124c2a4229|淹水的圖書館]]\n新功能：斷線暫停，不斷地發生在戰鬥中意外斷線，回來的時候房主已經被毆死了，現在有人斷線後，遊戲會短時間的暫停等他回來，對方回來or全隊投票跳過or時間太久後會結束這個暫停\n修正舊有的出入口大約30多個\n所有123個角色加入第二件劇情獲得專屬道具\n遊樂模式第二期(第一期將保留，直到第三期出現時才會刪掉第一期)\n遊樂模式第二期boss 卡爾 亨婷 艾提\n新增存檔功能 有六格空位保存屬性調整 取名 保存自訂角色設定\n自訂角色增強 新增數種自訂角色技能 專屬武器等"
+    },
+    {
+      "id": "5cb726a371354423",
+      "name": "12/15",
+      "date": "12/15",
+      "detail": "新增兩名角色\n[[characters:c671380746984c7a|晝夜]]、[[characters:4e40ca69939a4a87|露]]\n[[characters:e29edcf115bb4e99|光明]]技能改動\n新增樓層\n[[floors:36585e67c8974e4a|Level π]]"
     }
   ],
   "events": [],
@@ -21543,7 +23769,7 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "[[statuses:mxaludjnxxncl|貧血]]",
-      "treatment": "過一陣子會自己止住\n[[items:mxau3k1ja74v4|繃帶]]\n[[items:mxb5lnezwcs71|急救包]]"
+      "treatment": "過一陣子會自己止住\n[[items:mxau3k1ja74v4|繃帶]]\n[[items:mxb5lnezwcs71|急救包]]\n[[items:b5b90008d5f44d61|小櫻的急救包（三次）]]"
     },
     {
       "id": "mxaty74mlmi93",
@@ -21588,7 +23814,7 @@
       "six5": 0,
       "statusType": "負面",
       "worsening": "[[statuses:mxavjzwhzrylg|毒素擴散]]",
-      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]"
+      "treatment": "[[items:230f17b2988f4|抗生素]]\n[[items:mxb5lnezwcs71|急救包]]\n[[items:b5b90008d5f44d61|小櫻的急救包（三次）]]"
     },
     {
       "id": "mxavjzwhzrylg",
@@ -26463,7 +28689,7 @@
       "options": [
         {
           "name": "選一個人坐第一排",
-          "effect": "看坐在第一排的那個人做過的事｜體質難度14",
+          "effect": "看坐在第一排的那個人做過的事｜體質難度14；好名聲：所有種類樓層；普通名聲：除絕對安全外的樓層；壞名聲：僅危險樓層。機率及樓層種類未知，已知可能抵達 Level 11、Level 143。",
           "checkAttr": "體質",
           "requirement": {
             "type": ""
@@ -26473,7 +28699,7 @@
         },
         {
           "name": "你擠在同一節車廂",
-          "effect": "看你做過的事（平均）｜你 體質難度14",
+          "effect": "看你做過的事（平均）｜你 體質難度14；好名聲：所有種類樓層；普通名聲：除絕對安全外的樓層；壞名聲：僅危險樓層。機率及樓層種類未知，已知可能抵達 Level 11、Level 143。",
           "checkAttr": "體質",
           "requirement": {
             "type": ""
@@ -27557,6 +29783,742 @@
           ]
         }
       ]
+    },
+    {
+      "id": "69af124dfcad4bec",
+      "name": "有人在叫你",
+      "eventType": "常規事件",
+      "triggerFloorIds": [],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "你聽見了。從不同的方向、用不同的聲音——媽媽的、朋友的、以前某個重要的人的——在叫自己的名字。\n「你在哪裡？」「回來吃飯了。」「我在這邊，過來。」\n你聽到的都不一樣。",
+      "options": [
+        {
+          "name": "往那個聲音走過去",
+          "effect": "魅力 難度12",
+          "checkAttr": "魅力",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "qte": false,
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "無事發生"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "摀住耳朵，一直往前走",
+          "effect": "體質 難度11",
+          "checkAttr": "體質",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "qte": false,
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "大聲喊自己的名字，蓋過那些聲音",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "qte": false
+        }
+      ]
+    },
+    {
+      "id": "444c71a90efb4808",
+      "name": "晚宴的委託",
+      "eventType": "角色專屬事件",
+      "tags": [
+        "角色專屬"
+      ],
+      "characterIds": [
+        "mxb62175x8o5q"
+      ],
+      "triggerFloorIds": [],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "營火旁邊坐著一個瘦高的男人，一直在磨一根鐵條。他看見拉麵腰間那把細長的餐刀，盯著刀柄上那圈黑緞帶看了好一會兒。\n「你看起來，知道怎麼用那個。」他壓低聲音，朝營地另一頭的帳篷抬了抬下巴：「那傢伙偷了我的水，整整三瓶。我付錢，你替我……處理一下。」\n帳篷裡的人蜷在睡袋裡，背對著這邊，一直在咳。\n拉麵沒有馬上回答。她看了看男人乾裂的嘴唇，又看了看那頂帳篷，最後把視線落回營火上。",
+      "options": [
+        {
+          "name": "準備一場真正的晚宴",
+          "effect": "愛娜自行決定；魅力 難度13",
+          "checkAttr": "魅力",
+          "requirement": {
+            "type": "角色專屬",
+            "value": "[[characters:mxb62175x8o5q|愛娜]]"
+          },
+          "results": [],
+          "qte": false,
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [
+                "損失狀態"
+              ],
+              "text": "",
+              "stats": {
+                "理智": -2
+              },
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "收下那袋錢",
+          "effect": "愛娜自行決定",
+          "checkAttr": "",
+          "requirement": {
+            "type": "角色專屬",
+            "value": "[[characters:mxb62175x8o5q|愛娜]]"
+          },
+          "results": [],
+          "qte": false
+        },
+        {
+          "name": "客氣地回絕這份委託",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "qte": false
+        }
+      ]
+    },
+    {
+      "id": "f45f862963bc48d2",
+      "name": "少了一根螺絲",
+      "eventType": "角色專屬事件",
+      "tags": [
+        "角色專屬"
+      ],
+      "characterIds": [
+        "mxb62175x8o5q"
+      ],
+      "triggerFloorIds": [],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "長椅上坐著一個女人，把一副眼鏡舉到眼前，瞇著眼睛看了又看。眼鏡的右腳鬆鬆地垂著，連著鏡框的那一顆小螺絲不見了。\n「掉到哪裡去了……」她趴到長椅底下摸了好久：「沒有眼鏡，我連地圖上的字都看不清楚。」\n拉麵已經解開了腰後那個小皮匣的扣子：「請稍等，我找找看。」",
+      "options": [
+        {
+          "name": "一格一格找",
+          "effect": "愛娜自行決定；感知 難度16",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": "角色專屬",
+            "value": "[[characters:mxb62175x8o5q|愛娜]]"
+          },
+          "results": [],
+          "qte": false,
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "[[items:mxallua2s1vtf|瓶裝水]] X1",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "幫不上忙，先走了",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "qte": false
+        }
+      ]
+    },
+    {
+      "id": "a49faf62dee64a06",
+      "name": "沿著那條有車輪痕的泥土路一直走",
+      "eventType": "岔路選擇事件",
+      "triggerFloorIds": [
+        "mxb7d2q0n6tlc"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "路的盡頭，灰色的天邊有一排方方正正的影子",
+      "options": [],
+      "tags": [
+        "切層"
+      ],
+      "floors": ""
+    },
+    {
+      "id": "5a2833f805a34f9f",
+      "name": "跳進那座很深的湖",
+      "eventType": "岔路選擇事件",
+      "triggerFloorIds": [
+        "mxb7d2q0n6tlc"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "湖水清得看不見底——深得不像一座湖",
+      "options": [],
+      "tags": [
+        "切層"
+      ],
+      "floors": "[[floors:mxbzgie7ez160|深海恐懼]]"
+    },
+    {
+      "id": "f567161ee5fe4bb0",
+      "name": "走近麥田中間那道黑色的裂縫",
+      "eventType": "岔路選擇事件",
+      "triggerFloorIds": [
+        "mxb7d2q0n6tlc"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "麥田中間有一道裂縫，黑得看不到底，旁邊的麥子朝它歪著，像被什麼拉過去",
+      "options": [],
+      "tags": [
+        "切層"
+      ],
+      "floors": "[[floors:bc8201092f3d4c70ae18a5de03869406|深淵的腐朽]]"
+    },
+    {
+      "id": "d31b311952a145fa",
+      "name": "前門",
+      "detail": "一扇門，跟這裡其他的門都不一樣：門上有貓眼、門口有踏墊、門把上掛著一串鑰匙。門縫底下，透進來路燈的光。\n旁邊的儲藏室裡，有一台洗衣機的門開著。",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "3ae16e45e0bd4d159f6d13e28ef01f2b"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "推開前門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "9",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "鑽進洗衣機",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "text": "",
+              "stats": {},
+              "items": "",
+              "floors": "4",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "還不想走",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "71b06a4281694f9a",
+      "name": "大交流道",
+      "detail": "前面是一座很大、很大的交流道，路一圈一圈地繞，往上、往下、往旁邊分出去，像一束打結的緞帶。\n每一條分出去的路上都掛著路牌。大部分的牌子左上角都是空的——只有幾塊不是。\n天的另一頭，正在慢慢變暗。",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "e898fe1af6da4196bea431ef4bcf577d"
+      ],
+      "triggerName": "",
+      "options": [
+        {
+          "name": "下 Home Street（EXIT 7）",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "下 Paradise Road（EXIT 22）",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "399",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "往天色變暗的那一頭開",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "先不走，再多探索幾步",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ],
+      "questIds": []
+    },
+    {
+      "id": "4994c9ba18ec4ef7",
+      "name": "最難的機台",
+      "eventType": "常規事件",
+      "triggerFloorIds": [
+        "mxb74dz3smcyn"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "一台很舊的街機，螢幕上的最高分高得不像人類打得出來。旁邊的服務員手裡捧著一個小小的絲絨盒子：\n「打破紀錄的人，可以拿到這個。」\n圍觀的人說，這台機台送出過很稀有的東西。",
+      "options": [
+        {
+          "name": "用最快的手速打最難的機台",
+          "effect": "選項需求：敏捷≥4",
+          "checkAttr": "",
+          "requirement": {
+            "type": "六維",
+            "attr": "敏捷",
+            "operator": ">=",
+            "value": "4"
+          },
+          "results": [
+            {
+              "tags": [
+                "獲得資源"
+              ],
+              "text": "超級大獎！",
+              "stats": {},
+              "items": "硬幣 X8\n[[items:a54df9aeadd94c5f|發光的布偶]] X1",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "06f54f3556b74a3b",
+      "name": "旋轉門",
+      "eventType": "安頓事件",
+      "triggerFloorIds": [
+        "mxb74dz3smcyn"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "你在這一層待了很久。大廳櫃台的正對面，出現了一扇金色的旋轉門，門外是你來這裡之前待的地方。\n服務員站在門邊，向你鞠躬：「隨時歡迎回來。」",
+      "options": [
+        {
+          "name": "推開旋轉門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "搭上大廳裡的列車",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "154",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "留下來，加入 Megacolony",
+          "effect": "出現需求：因為 Megacolony 說過隨時歡迎（前置事件名稱待確認）",
+          "checkAttr": "",
+          "requirement": {
+            "type": "事件",
+            "value": "Megacolony 說過隨時歡迎（前置事件名稱待確認）"
+          },
+          "results": [
+            {
+              "tags": [
+                "安頓"
+              ],
+              "stats": {},
+              "text": "安頓",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "先不走，再多探索幾步",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ],
+      "eventTypes": [
+        "安頓事件",
+        "切層事件"
+      ]
+    },
+    {
+      "id": "a9952aabbbd4426d",
+      "name": "牆上的畫",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "碰一下那扇畫出來的門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "143",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "8ea907fefb514051",
+      "name": "畫框的邊緣",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxb74ugw04l9n"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "掀開／撕開畫框外面的空白",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "0",
+              "quests": ""
+            },
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "4",
+              "quests": ""
+            },
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "11",
+              "quests": ""
+            },
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "37",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "走進美術館的麥田",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "10",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4c0f6d5308ba444d",
+      "name": "美術館",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxb74ugw04l9n"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "走進那片麥田",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "10",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ec0464d229de4570",
+      "name": "畫出來的門",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxb74ugw04l9n"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "握住那個門把",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "4",
+              "quests": ""
+            }
+          ]
+        }
+      ]
     }
   ],
   "abilities": [
@@ -27571,7 +30533,7 @@
       "six3": 0,
       "six4": 1,
       "six5": 0,
-      "effect": "修得好電器 機關 門鎖",
+      "effect": "修得好電器、機關和門鎖。",
       "skillText": "[[combatSkills:mxaidzywt09ta|電擊陷阱]]"
     },
     {
@@ -27584,7 +30546,7 @@
       "six3": 0,
       "six4": 0,
       "six5": 0,
-      "effect": "飢餓 口渴下降的比較慢",
+      "effect": "飢餓和口渴下降得比較慢。",
       "skillText": "[[combatSkills:mxaj79cy637l4|咬牙撐住]]",
       "inGame": false
     },
@@ -27598,7 +30560,7 @@
       "six3": 0,
       "six4": 0,
       "six5": 0,
-      "effect": "看得懂廢棄建築的記號和暗門",
+      "effect": "看得懂廢棄建築裡的記號和暗門。",
       "skillText": "[[combatSkills:mxaleg2aarg7b|強光照射]]",
       "inGame": false
     },
@@ -27612,7 +30574,7 @@
       "six3": 1,
       "six4": 0,
       "six5": 0,
-      "effect": "比別人更容易察覺前方的路通往哪裡",
+      "effect": "比別人更容易察覺前方的路通往哪裡。",
       "skillText": "[[combatSkills:mxalfyh41449m|撤退路線]]",
       "inGame": false
     },
@@ -27626,7 +30588,7 @@
       "six3": 0,
       "six4": 1,
       "six5": 0,
-      "effect": "回復體力的道具效果+2 \n可以將體力歸零的隊友拉起 每層能對每名隊友各使用一次 (智力檢定)",
+      "effect": "回復體力的物品多回2點，能救倒下的隊友。\n原有詳細條件：可以將體力歸零的隊友拉起，每層能對每名隊友各使用一次（智力檢定）。",
       "skillText": "[[combatSkills:mxb4omy2fhhhd|緊急處置]]",
       "inGame": false
     },
@@ -27669,7 +30631,7 @@
       "six3": 0,
       "six4": 0,
       "six5": 1,
-      "effect": "戰鬥中受到的理智傷害 -1，能安撫迷失的隊友。",
+      "effect": "戰鬥中受到的理智傷害-1，能安撫迷失的隊友。",
       "skillText": "[[combatSkills:b6ce87c3f0c245c2|穩住大家]]"
     },
     {
@@ -27683,7 +30645,7 @@
       "six3": 0,
       "six4": 0,
       "six5": 0,
-      "effect": "攻擊傷害 +1。",
+      "effect": "攻擊傷害+1。",
       "skillText": "[[combatSkills:246a0383b2ea4ce9|壓制打擊]]"
     },
     {
@@ -27697,7 +30659,7 @@
       "six3": 0,
       "six4": 0,
       "six5": 1,
-      "effect": "全隊商店價格 -1，開局多3硬幣。",
+      "effect": "全隊商店價格-1，開局多3硬幣。",
       "skillText": "[[combatSkills:3c9636085e264644|分散注意]]"
     },
     {
@@ -28320,9 +31282,9 @@
       "id": "d62a11f5f6e843d0",
       "name": "失敗筆記",
       "abilityType": "其他能力",
-      "effect": "同層隊友被同種敵人打傷或沒打中牠，記一筆；每三筆大家被牠打中傷害-1。隊友事件大失敗，下次檢定+2。",
+      "effect": "這一層裡，隊友被同一種敵人打傷或打牠沒打中，你都記一筆；每三筆，大家被牠打中的傷害-1。隊友在事件裡大失敗，你會把他罵醒：他下一次檢定+2。",
       "six4": 1,
-      "inGame": true,
+      "inGame": false,
       "skillText": "",
       "six0": 0,
       "six1": 0,
@@ -28334,9 +31296,9 @@
       "id": "8578bd1dcc084d95",
       "name": "藥庫管理員",
       "abilityType": "其他能力",
-      "effect": "每層一次，最撐不住的人理智+2。只有你能調製藥劑罐，有時多一罐。第四回合起噴灑效果+1，每回合理智-1。",
+      "effect": "每一層一次，把私藏的提神藥分給最撐不住的人：理智+2。只有你調得出藥劑罐，有時候還會多一罐。戰鬥拖到第四回合起，噴灑效果+1，可是你每回合理智-1。",
       "six1": 0,
-      "inGame": true,
+      "inGame": false,
       "skillText": "",
       "six0": 0,
       "six2": 1,
@@ -28348,8 +31310,8 @@
       "id": "7a812074a4f54343",
       "name": "對機械維修的偏執",
       "abilityType": "其他能力",
-      "inGame": true,
-      "effect": "機械維修選項都能選，自己擲的檢定難度-3；失敗時失去的理智加倍。",
+      "inGame": false,
+      "effect": "修得好電器、機關和門鎖：「機械維修」的選項都能選，自己擲的檢定難度-3；可是失敗時失去的理智加倍。",
       "skillText": "[[combatSkills:0ecc317a69364a55|電擊陷阱]]",
       "six0": 0,
       "six1": 0,
@@ -28362,8 +31324,8 @@
       "id": "3fc5606d1b0a471c",
       "name": "車庫發明家",
       "abilityType": "其他能力",
-      "inGame": true,
-      "effect": "合成武器、彈藥、裝備或工具有三成機會多做一份。電擊武器每命中一次充一格電，充滿3格可超頻一擊。",
+      "inGame": false,
+      "effect": "合成武器、彈藥、裝備或工具時，有三成機會多做出一份。拿電擊武器每打中一下，充一格電（這一場）；充滿3格，打得出「超頻一擊」。",
       "skillText": "[[combatSkills:d1d551e83cde4a4b|超頻一擊]]",
       "six0": 0,
       "six1": 0,
@@ -28376,8 +31338,8 @@
       "id": "14679bb6ccc242fb",
       "name": "山林第六感",
       "abilityType": "其他能力",
-      "inGame": true,
-      "effect": "更容易察覺線索，開戰恐懼檢定+2。",
+      "inGame": false,
+      "effect": "在茂密的森林裡追了一輩子獵物，危機發生之前就察覺得到細微的異狀：更容易察覺線索，開戰時的恐懼檢定+2。戰鬥中可以「察覺殺氣」，提醒一個人防備下一擊。",
       "skillText": "[[combatSkills:fb251855bef34ea3|察覺殺氣]]",
       "six0": 0,
       "six1": 0,
@@ -28390,8 +31352,8 @@
       "id": "c0294d88125d4c70",
       "name": "無聲追獵",
       "abilityType": "其他能力",
-      "inGame": true,
-      "effect": "先攻+2。每次行動沒有攻擊，對手警戒卸下一層，攻擊後歸零。",
+      "inGame": false,
+      "effect": "追蹤獵物練出來的身手和耐性：先攻+2。卸下警戒：他每一次行動沒有攻擊，對手的警戒就卸下一層，攻擊過就歸零。戰鬥中可以從死角「出其不意」地撲上去。",
       "skillText": "[[combatSkills:ffa6940e657b4c4a|出其不意]]",
       "six0": 0,
       "six1": 1,
@@ -28404,7 +31366,7 @@
       "id": "a7b8b2139ea74acf",
       "name": "什麼都撿",
       "abilityType": "其他能力",
-      "inGame": true,
+      "inGame": false,
       "effect": "戰鬥丟出或掉落的武器離開時會叼回來；大失敗掉的東西也常叼回。",
       "skillText": "[[combatSkills:cf0e340b663c4d43|撿回來！]]",
       "six0": 0,
@@ -28418,7 +31380,7 @@
       "id": "d0489b0779ff465e",
       "name": "吃飽曬太陽",
       "abilityType": "其他能力",
-      "inGame": true,
+      "inGame": false,
       "effect": "吃東西飢餓多回5，但餓得較快。休息自己體力多回2，隊友理智+1。",
       "skillText": "[[combatSkills:f482be15d2c54c93|先吃再說]]",
       "six0": 0,
@@ -28971,22 +31933,22 @@
       "six3": 0,
       "six4": 0,
       "six5": 1,
-      "effect": "被祝福的靈狐身上有一股無形的吸引力：戰鬥中，隊上還有別人的時候，敵人比較常挑光明（大約兩倍）；可是被吸引過來的敵人有點恍神，打光明命中-2。體力剩一半以下，這兩樣都沒有了。每一層有一半的機會，某樣被吸引過來的小東西滾到光明腳邊。",
-      "skillText": "[[combatSkills:6e0bf6347bf44b9a|無形的吸引]]"
+      "effect": "阿帕開協奏的時候，光明自動當他的眷屬；光明不擲命中的攻擊，疊信仰負債也不減半。阿帕的追擊打中這一段光明打過的敵人，光點+1。每一層有一半的機會，某樣被吸引過來的小東西滾到他腳邊。",
+      "skillText": "[[combatSkills:6e0bf6347bf44b9a|記在帳上]]\n[[combatSkills:3900d54cc1fb4f66|加班申請]]"
     },
     {
       "id": "6f3bfabb36d24955",
-      "name": "瞭若指掌",
+      "name": "星屑",
       "abilityType": "其他能力",
       "inGame": false,
       "six0": 0,
       "six1": 0,
-      "six2": 0,
-      "six3": 1,
+      "six2": 1,
+      "six3": 0,
       "six4": 0,
       "six5": 0,
-      "effect": "一定範圍裡的事物，光明都感覺得到：岔路上察覺前面有東西的機會比較高，察覺到的時候還知道大概有幾個；每一層一次，第一次踩到危險的前一刻會察覺到，自己避開。",
-      "skillText": "[[combatSkills:a00f955c4dc64a71|看得一清二楚]]"
+      "effect": "光屑短杖打中，光屑再補扎一下1點心靈。戰鬥中自己每打中一下，得到1點光點。",
+      "skillText": "[[combatSkills:a00f955c4dc64a71|星屑歸位]]"
     },
     {
       "id": "4a99c84b49fa4367",
@@ -29225,28 +32187,602 @@
       "six5": 0,
       "effect": "整隊都知道每一層的名稱；遇過一次的實體就想得通怎麼應付。",
       "skillText": "[[combatSkills:f5f0ac4c02e945ba|指出弱點]]"
+    },
+    {
+      "id": "4b6292f9f048404c",
+      "name": "妖術",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "effect": "天生就會一點妖術：讓東西看起來不在那裡、讓一個影子看起來像自己。戰鬥中能變出幾個自己的幻影，替大家擋下攻擊。",
+      "skillText": "[[combatSkills:de56cd83abb54e82|幻影分身]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0
+    },
+    {
+      "id": "ede7a0b5b1a74041",
+      "name": "林間藥師",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "effect": "一個人在森林裡長大，認得草藥、會包紮：使用回復體力的東西時多回2點。風的味道變了、草葉歪了一點，都逃不過鬼月的眼睛。",
+      "skillText": "[[combatSkills:82530fb1dc0f4b57|月下煉藥]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "cb80f7f0aa7b492a",
+      "name": "血的味道",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "effect": "鼻子對血特別靈：每一層一次，不在戰鬥中，隊友的傷口在流血，紅豆會湊過去舔一舔——吸血鬼的口水會讓傷口合起來，血就止住了。戰鬥中打正在流血的敵人，命中+2。",
+      "skillText": "[[combatSkills:dedd15e0a6c6425b|尖牙]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "33b84aa1c2624f7d",
+      "name": "半熟的吸血鬼",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "effect": "剛成年的那一晚才變成吸血鬼，還不太會當：普通的食物吃不太飽，可是也不太會餓（飢餓、口渴下降得比較慢）。真的很想喝血的時候，會先眨著眼睛問一聲。",
+      "skillText": "[[combatSkills:272c2adb8dba4b4c|討一口血]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 1
+    },
+    {
+      "id": "7379e2182fdd4211",
+      "name": "菌絲網路",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "effect": "每一層第一個岔路口，附近的菌類會告訴你，哪幾條路上有東西在等。",
+      "skillText": "[[combatSkills:59516a458fff4cf4|寄生]]\n[[combatSkills:00ea56d54f9241d1|孢子]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0
+    },
+    {
+      "id": "0a6e163ed062417e",
+      "name": "少尉的遺志",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "effect": "少尉的身體還記得怎麼帶隊、怎麼喊口令。",
+      "skillText": "[[combatSkills:39bab6daa5894651|齊射]]",
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 1
+    },
+    {
+      "id": "1bf740294f684bdb",
+      "name": "雪中送炭",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "察覺得到情緒的起伏：隊友一次掉3點以上理智時，她用尾巴把對方圈住，那一下只掉一半，她自己理智-1（理智不到3就圈不動）。每一層每個人一次。",
+      "skillText": "[[combatSkills:911cc8277d5f4edd|見微知著]]"
+    },
+    {
+      "id": "7d66a349b30c4b91",
+      "name": "祀印",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "手背的印記能化成印弩。每次輪到她卻沒有用印弩射擊，印記就亮一分（最多三分）；下一發每一分命中+1、傷害+1d4。",
+      "skillText": "[[combatSkills:46eaa9bde812481b|心弦]]"
+    },
+    {
+      "id": "e84b70f500b841eb",
+      "name": "貓娘醫師",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "用回復體力的東西多回2點；每一層一次，休息時替一個人處理一種休息好不了的傷。隊上還有別人時，敵人比較少挑小櫻與鳳凰。",
+      "skillText": "[[combatSkills:ca47e907dcd04700|細心包紮]]"
+    },
+    {
+      "id": "72ac8a2c60a24e78",
+      "name": "博學的小雞",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 1,
+      "effect": "比較容易注意到線索；每一層一次，休息時陪一個人聊天，治好一種休息好不了的心事。小小不死鳥：每一層一次，第一個要倒下的人會留著1點體力。",
+      "skillText": "[[combatSkills:7b5949c0cc224baf|啾啾打氣]]"
+    },
+    {
+      "id": "17129779fe4b4cbf",
+      "name": "雙魂雙生",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "晝醒著理智傷害-15%，夜醒著體力傷害-15%；做了壞事、有人體力掉到三分之一以下換夜，做了好事、休息、到下一層換晝。戰鬥中只有晨昏逆轉和體力掉下去會換人。",
+      "skillText": "[[combatSkills:0f14c62a0ae54939|罪與赦]]"
+    },
+    {
+      "id": "ae983d8b76a54bc1",
+      "name": "善惡同行",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "善和惡各記一本帳，事件看醒著的那一本；晝醒著，隊友事件普通失敗可以花2點善減輕（每層兩次）。夜醒著，敵人普通打中身上有惡因的隊友，拿掉一個惡因、傷害-(1+智力÷2)（每場兩次）。",
+      "skillText": "[[combatSkills:34501327bd9244b4|救贖與殺戮]]"
+    },
+    {
+      "id": "587ae7671c6b4a38",
+      "name": "神明與執行者的共振",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "攻擊只差一點沒中時改成擦過，傷害減半。隊友倒下或自己傷重時，光環會亮起來。",
+      "skillText": "[[combatSkills:0214b1648c1d46b8|秩序統合]]\n[[combatSkills:286e31c20c18496e|樂園放逐]]"
+    },
+    {
+      "id": "afbea99af0bd4312",
+      "name": "無疑的信仰",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "她不懷疑那位大人，也不懷疑自己的劍：開戰時的恐懼檢定一定過。",
+      "skillText": "[[combatSkills:15b288dff7a44509|調停之光]]"
+    },
+    {
+      "id": "643670d39c844e96",
+      "name": "拾荒者",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "搜到東西時，常常會順手多摸到一樣。",
+      "skillText": "[[combatSkills:518fef17a092451f|就地取材]]"
+    },
+    {
+      "id": "32f6f622baf34612",
+      "name": "廚師",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "吃東西時飢餓多回5點，能把奇怪的食材變成一餐。",
+      "skillText": "[[combatSkills:2664dac7a0324d85|打氣便當]]"
+    },
+    {
+      "id": "61f51581672a4fc9",
+      "name": "運動員",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "逃跑檢定+4。跑、跳、爬，都難不倒你。",
+      "skillText": "[[combatSkills:2555ec50efe84a7a|衝刺打擊]]"
+    },
+    {
+      "id": "a2898d59702d42ee",
+      "name": "怪運氣",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 1,
+      "effect": "你身邊總是發生不可思議的事——好事壞事都有。整隊遇到稀奇古怪事情的機率變高。",
+      "skillText": "[[combatSkills:fedb814dc79d41c1|賭一把]]"
+    },
+    {
+      "id": "873a53d4d05e461e",
+      "name": "強韌體魄",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "體力上限+3。",
+      "skillText": ""
+    },
+    {
+      "id": "52171db214bd4236",
+      "name": "清醒頭腦",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "理智上限+3。",
+      "skillText": ""
+    },
+    {
+      "id": "d70d02d4c4ec4cd8",
+      "name": "經驗老到",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "屬性點+1。",
+      "skillText": ""
+    },
+    {
+      "id": "6a369895320b4428",
+      "name": "有備而來",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "開局裝備點數+2。",
+      "skillText": ""
+    },
+    {
+      "id": "78e488f2977443bc",
+      "name": "口袋很深",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "背包+3格。",
+      "skillText": ""
+    },
+    {
+      "id": "eaadd97fc646426a",
+      "name": "殺價高手",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "全隊商店價格-1（好幾個人會殺價也只算-1），開局多2硬幣。",
+      "skillText": ""
+    },
+    {
+      "id": "5f29f63f796b463d",
+      "name": "藏私房錢",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "開局多7硬幣。",
+      "skillText": ""
+    },
+    {
+      "id": "b23842c367914c6d",
+      "name": "第六感",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "更容易察覺前方的線索（感知不到3也有機會）。",
+      "skillText": ""
+    },
+    {
+      "id": "d616226a89b24b15",
+      "name": "心神安定",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "使用任何回復理智的東西都多回2點（整局有效），開局多一瓶杏仁水。",
+      "skillText": ""
+    },
+    {
+      "id": "834c1818565c4bc9",
+      "name": "急救常識",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "使用任何回復體力的東西都多回2點（整局有效），開局多一卷繃帶。",
+      "skillText": ""
+    },
+    {
+      "id": "7b5687f14c9f462e",
+      "name": "鐵胃",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "飢餓和口渴下降得比較慢，最多可以到50。",
+      "skillText": ""
+    },
+    {
+      "id": "8fafd860a23b4b20",
+      "name": "腳底抹油",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "逃跑檢定+4（敵人越多越難跑的時候特別有用）。",
+      "skillText": ""
+    },
+    {
+      "id": "d5a58f2c910b4b8d",
+      "name": "愛惜工具",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "每次要扣武器耐久的時候，有20%的機會不扣。",
+      "skillText": ""
+    },
+    {
+      "id": "6ebf8f37daef4140",
+      "name": "反應很快",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "擲先攻的時候骰兩次，取高的那一個。",
+      "skillText": ""
+    },
+    {
+      "id": "f80a3f8af535491f",
+      "name": "越挫越勇",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "體力剩一半以下的時候，命中+2、傷害+1。",
+      "skillText": ""
+    },
+    {
+      "id": "06e496413332494c",
+      "name": "命運重擲",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "（只能用一次：帶進冒險就用掉）開局時六項屬性各自重新擲成0～5，蓋掉原本的分配——可能超強，也可能超弱。",
+      "skillText": ""
+    },
+    {
+      "id": "094dec90a5094020",
+      "name": "撿便宜",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "全隊賣東西給商店，多拿15%（好幾個人有也只算一次）。",
+      "skillText": ""
+    },
+    {
+      "id": "335031b383544dc4",
+      "name": "拾荒眼",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "每打贏一場，有20%多翻到一樣材料（碎玻璃、破布、膠帶這類）。",
+      "skillText": ""
+    },
+    {
+      "id": "b8cd12644756411b",
+      "name": "淺眠",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "在休息處、商店被追上的那一場：先攻+5，也不會被嚇到。",
+      "skillText": ""
+    },
+    {
+      "id": "b14046a8f393420e",
+      "name": "識破虛實",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "察覺到的線索，是假的機會減半。",
+      "skillText": ""
+    },
+    {
+      "id": "3c264f108bbb49b4",
+      "name": "快手",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "有彈匣的槍換子彈種類，每場一次不花行動。",
+      "skillText": ""
+    },
+    {
+      "id": "93e2dab925404007",
+      "name": "趁手",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "自己手上武器的詞條，數字照多深20層算。",
+      "skillText": ""
+    },
+    {
+      "id": "b3647f23366b4605",
+      "name": "手巧",
+      "abilityType": "碎片商店",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "每把武器可以多強化一次（最多4個），用膠帶修補武器多補4點耐久；開局多一卷膠帶。",
+      "skillText": ""
     }
   ],
   "combatSkills": [
     {
       "id": "mxaidzywt09ta",
       "name": "電擊陷阱",
-      "effect": "在地上佈滿通電的線\n每名敵人各擲一次智力檢定\n踩到的受到 2+智力/2 的傷害\n手中金屬武器耐久減少2+敵人數量\n若手中沒有金屬武器 自己承受造成的最高傷害的三分之一 (每場戰鬥一次）"
+      "effect": "在地上佈滿通電的線：每個敵人各擲一次智力命中，踩到的受到1D6+智力÷2-1傷害。電從手上的近戰武器走：它少3點耐久，每多一個目標再少1點；手上沒有近戰武器，自己會被電到，受最重那一下的三分之一。（每場一次）"
     },
     {
       "id": "mxaj79cy637l4",
       "name": "咬牙撐住",
-      "effect": "恢復自己 3+體質/2 體力 \n並擺出防禦姿勢\n（每場一次）"
+      "effect": "自己回復3+體質÷2體力，並擺出防禦姿勢。（每場一次）"
     },
     {
       "id": "mxaleg2aarg7b",
       "name": "強光照射",
-      "effect": "所有敵人下一次行動命中-3（會被光吸引的除外）；怕光的東西會被燒掉目前體力的三成（每場一次）"
+      "effect": "所有敵人下一次行動命中-3（會被光吸引的除外）；怕光的東西會被燒掉目前體力的三成。（每場一次）"
     },
     {
       "id": "mxalfyh41449m",
       "name": "撤退路線",
-      "effect": "指出退路：\n自己和願意跟著走的隊友使用額外點敏捷來逃跑（每場一次）"
+      "effect": "指出退路：自己和願意跟著走的隊友，敏捷+5嘗試逃離戰鬥。（每場一次）"
     },
     {
       "id": "mxaudijvr5p28",
@@ -29276,7 +32812,7 @@
     {
       "id": "mxb4omy2fhhhd",
       "name": "緊急處置",
-      "effect": "替狀態最差的隊友恢復4 + 智力/2 體力，1 理智 (每場戰鬥一次)"
+      "effect": "替狀況最差的隊友回復4+智力÷2體力、1理智。（每場一次）"
     },
     {
       "id": "mxb67bbb3zudz",
@@ -29397,17 +32933,17 @@
     {
       "id": "b6ce87c3f0c245c2",
       "name": "穩住大家",
-      "effect": "所有隊友理智 +2（每一層一次）。"
+      "effect": "所有隊友理智+2。（每一層一次）"
     },
     {
       "id": "246a0383b2ea4ce9",
       "name": "壓制打擊",
-      "effect": "命中 +3 的近戰攻擊，命中時讓敵人錯過下一次行動（每場一次）。"
+      "effect": "命中+3的近戰攻擊，命中時讓敵人錯過下一次行動。（每場一次）"
     },
     {
       "id": "3c9636085e264644",
       "name": "分散注意",
-      "effect": "魅力檢定難度12，成功讓一個敵人錯過下一次行動（每場一次）。"
+      "effect": "魅力檢定難度12，成功讓一個敵人錯過下一次行動。（每場一次）"
     },
     {
       "id": "e1441e1beddb4777",
@@ -29713,7 +33249,7 @@
     {
       "id": "f5f0ac4c02e945ba",
       "name": "指出弱點",
-      "effect": "說出這個實體的弱點：這場戰鬥所有人打牠命中+3（每場一次）。"
+      "effect": "說出這個實體的弱點：這場戰鬥所有人打牠命中+3。（每場一次）"
     },
     {
       "id": "3298725d4a234f50",
@@ -29748,37 +33284,37 @@
     {
       "id": "c177b6f555ec4e2e",
       "name": "電擊",
-      "effect": "命中+1、傷害-1，命中六成機會使敵人錯過下次行動，消耗2耐久。",
+      "effect": "命中+1、傷害-1，命中時六成機會讓敵人錯過下一次行動（會消耗2耐久）。",
       "internalCode": "白桃的電擊"
     },
     {
       "id": "8f921f35790d4fde",
       "name": "放電",
-      "effect": "命中+1，命中後電弧跳至最多兩個敵人，半傷害，可能電暈，消耗3耐久。",
+      "effect": "把電流開到最大（命中+1）：打中的話電弧再跳到最多兩個敵人身上（一半傷害，可能把牠們電暈），消耗3耐久。",
       "internalCode": "白桃的放電"
     },
     {
       "id": "0ecc317a69364a55",
       "name": "電擊陷阱",
-      "effect": "每個敵人各擲智力命中，踩到受到1D6+智力÷2-1傷害。近戰武器耐久-3，每多一個目標再-1；無近戰武器則自己承受最重一下的三分之一。每場一次。",
+      "effect": "在地上佈滿通電的線：每個敵人各擲一次智力命中，踩到的受到1D6＋智力÷2－1傷害。電從手上的近戰武器走：它少3點耐久，每多一個目標再少1點；手上沒有近戰武器，自己會被電到，受最重那一下的三分之一。（每場一次）",
       "internalCode": "白桃的電擊陷阱"
     },
     {
       "id": "d1d551e83cde4a4b",
       "name": "超頻一擊",
-      "effect": "消耗3格電，命中+1、傷害+智力，命中使敵人錯過下次行動，電量歸零。",
+      "effect": "電充滿3格才能用：把改裝電池接上武器全力打一下，命中+1、傷害+智力，打中讓敵人錯過下一次行動。用完電歸零。",
       "internalCode": "白桃的超頻一擊"
     },
     {
       "id": "fb251855bef34ea3",
       "name": "察覺殺氣",
-      "effect": "選一名隊友（可自己），防禦+（2+感知÷2）直到自己下次行動開始，每場一次。",
+      "effect": "脖子後面的毛全豎起來了——下一擊要來了：選一個隊友（可以是自己），防禦+（2+感知÷2），直到你的下一次行動開始（每場一次）。",
       "internalCode": "骸骸的察覺殺氣"
     },
     {
       "id": "ffa6940e657b4c4a",
       "name": "出其不意",
-      "effect": "命中+層數，傷害+層數×（1+敏捷÷3），用完歸零。",
+      "effect": "從死角撲上去：命中+層數、傷害+層數×（1+敏捷÷3），用完歸零。",
       "internalCode": "骸骸的出其不意"
     },
     {
@@ -30054,13 +33590,19 @@
     },
     {
       "id": "6e0bf6347bf44b9a",
-      "name": "無形的吸引",
-      "effect": "擲魅力，把一隻敵人吸引到光明面前：成功的話，到牠的下一次行動，所有人打牠命中+3、傷害+2。不管成不成功，牠下一次都衝著光明來，命中-2；沒打中的話，光明可以回射一箭。（每場一次）"
+      "name": "記在帳上",
+      "effect": "那一隻接下來被打中的前魅力÷2下，每下多1點心靈。協奏開著，再直接疊1+魅力÷4層信仰負債。（每場2次）",
+      "damageTypes": [
+        "心靈"
+      ]
     },
     {
       "id": "a00f955c4dc64a71",
-      "name": "看得一清二楚",
-      "effect": "用手上的遠程武器射擊，一定命中；牠正被吸引過來的話，傷害×1.5。每場兩次。"
+      "name": "星屑歸位",
+      "effect": "放出全部光點：協奏開著，每點變成一層信仰負債；沒開，每點變成一顆1點心靈的光屑。每場一次，阿帕在場兩次。",
+      "damageTypes": [
+        "心靈"
+      ]
     },
     {
       "id": "b87337f0eebf4c9c",
@@ -30160,7 +33702,7 @@
     {
       "id": "4e25c66f6a0e457b",
       "name": "預感",
-      "effect": "感覺到下一擊要來了：所有隊友防禦+3，直到你的下一次行動開始（每場一次）。"
+      "effect": "感覺到下一擊要來了：所有隊友防禦+3，直到你的下一次行動開始。（每場一次）"
     },
     {
       "id": "2c6d4e53782445b9",
@@ -30190,6 +33732,175 @@
       "id": "5d4e77d46a894d0b",
       "name": "乾粉噴射",
       "effect": "噴出一大片白霧：所有敵人下一次行動命中-5（會被光吸引的牠也有效）。每場一次。"
+    },
+    {
+      "id": "de56cd83abb54e82",
+      "name": "幻影分身",
+      "effect": "變出兩個幻影，智力5以上是三個：敵人打中隊友時，會先打在幻影上，只有傷理智的攻擊擋不住。理智-4，每場一次。",
+      "internalCode": "鬼月的幻影分身"
+    },
+    {
+      "id": "82530fb1dc0f4b57",
+      "name": "月下煉藥",
+      "effect": "把採來的草藥隨手一配，擲1d20看煉出什麼，也可能炸在自己手上。每場兩次。",
+      "internalCode": "鬼月的月下煉藥"
+    },
+    {
+      "id": "dedd15e0a6c6425b",
+      "name": "尖牙",
+      "effect": "撲上去咬一口（用敏捷命中，手上拿著什麼都可以）：1d6穿刺傷害（每升一級+1），咬中的敵人開始[[statuses:512073a0a4ef4c31|流血]]；牠每流一次血，紅豆回1點體力（每場3次）。",
+      "internalCode": "紅豆的尖牙"
+    },
+    {
+      "id": "272c2adb8dba4b4c",
+      "name": "討一口血",
+      "effect": "問一個還站著、沒有[[statuses:mxaludjnxxncl|貧血]]的隊友能不能喝一口，對方要按「給他喝」才算。答應了：對方[[statuses:mxaludjnxxncl|貧血]]，紅豆體力+1d6+2，接下來三次自己的行動命中+3、傷害+3（再喝一次重新算）；不答應、或一直沒回答，這一次行動就浪費了。",
+      "internalCode": "紅豆的討一口血"
+    },
+    {
+      "id": "59516a458fff4cf4",
+      "name": "寄生",
+      "effect": "擲智力：這一場倒下的一隻敵人站起來，撲向選的那一隻打一下（傷害+智力÷2），然後倒回去。每場一次。"
+    },
+    {
+      "id": "00ea56d54f9241d1",
+      "name": "孢子",
+      "effect": "擲智力：孢子長在一隻敵人身上，每回合1d4+智力÷3腐蝕傷害，到戰鬥結束。牠倒下，孢子跳到另一隻身上。沒有血肉的種不上。每場兩次。"
+    },
+    {
+      "id": "39bab6daa5894651",
+      "name": "齊射",
+      "effect": "喊一聲口令：你朝選的敵人開一槍，拿著遠程武器的隊友可以跟著開一槍，不花行動、傷害減半。每場一次。"
+    },
+    {
+      "id": "911cc8277d5f4edd",
+      "name": "見微知著",
+      "effect": "看出一隻敵人下一下要打誰：被盯上的人對牠的下一下防禦+3；牠落空的話，她立刻用印弩回射一發（每場兩次）。"
+    },
+    {
+      "id": "46eaa9bde812481b",
+      "name": "心弦",
+      "effect": "射向這一場讓隊友掉最多理智的那隻敵人：傷害再加上牠造成的理智損失，最多+8（每場一次）。"
+    },
+    {
+      "id": "f90a6dcf48894973",
+      "name": "射擊",
+      "internalCode": "射擊D",
+      "effect": "用敏捷射出印記凝成的箭，不用彈藥。"
+    },
+    {
+      "id": "242a6be965904eb3",
+      "name": "連射",
+      "effect": "連射兩發，每發命中-2，印記只算在第一發。理智-1（每場兩次）。"
+    },
+    {
+      "id": "ca47e907dcd04700",
+      "name": "細心包紮",
+      "effect": "小櫻替一個隊友（或自己）包紮：回復3+智力÷2體力，順便止血或解毒。每場一次。"
+    },
+    {
+      "id": "7b5949c0cc224baf",
+      "name": "啾啾打氣",
+      "effect": "鳳凰飛到一個隊友（或自己）的肩上唱歌：理智+3，到你的下一次行動開始，防禦+2。（每場一次）"
+    },
+    {
+      "id": "fcc85180340443df",
+      "name": "丟出鳳凰",
+      "effect": "把鳳凰整隻丟出去撞牠：擲體質，1D8+體質÷2鈍擊傷害。鳳凰下一個回合才飛得回來，那一回合不能攻擊。"
+    },
+    {
+      "id": "797ea72b14454e37",
+      "name": "點燃鳳凰",
+      "effect": "用打火機或火把把鳳凰點著：之後啄中、丟中都多1D4火焰傷害；可是抱著燒起來的鳳凰，每回合自己受1點傷害。戰鬥結束就熄了。（每場一次）"
+    },
+    {
+      "id": "0f14c62a0ae54939",
+      "name": "罪與赦",
+      "effect": "全隊命中、應對+(1+等級÷8)，到你第三次行動結束。期間用應對趕走敵人的人得1善因，打倒敵人的人得1惡因。（每場一次）"
+    },
+    {
+      "id": "34501327bd9244b4",
+      "name": "救贖與殺戮",
+      "effect": "一隻敵人防禦-(1+智力÷2)，到你第三次行動前：牠打善多於惡的人命中-(2+智力÷2)；惡多於善的人每次行動第一下打中牠，多一下一半傷害。（每場一次）"
+    },
+    {
+      "id": "178cd50a4b8440dc",
+      "name": "晨昏逆轉",
+      "effect": "理智-(1+等級÷8)，換另一個人醒著；換上來的那一個到你下一次行動前，晝每次理智傷害-1、夜每次體力傷害-1。（每場一次）"
+    },
+    {
+      "id": "ecd05378767a4ff9",
+      "name": "寬恕",
+      "effect": "晝醒著時，用匕首攻擊一隻敵人。會打倒牠就讓牠離開，沒打倒牠下一次命中-(1+晝÷3)。（與處刑共用每場2次）"
+    },
+    {
+      "id": "d7f6d4fceca746f8",
+      "name": "處刑",
+      "effect": "夜醒著時，用匕首攻擊一隻敵人。牠體力不到三分之一，傷害+(1+夜÷3)。（與寬恕共用每場2次）"
+    },
+    {
+      "id": "0214b1648c1d46b8",
+      "name": "秩序統合",
+      "effect": "擲敏捷刺一隻敵人，多1D4光傷。從你上次行動到現在，每有一個人打中過牠，再多1D4。（每場2次）",
+      "damageTypes": [
+        "光"
+      ]
+    },
+    {
+      "id": "286e31c20c18496e",
+      "name": "樂園放逐",
+      "effect": "光環亮著時才能用：兩把劍合成雙刃，掃過所有敵人，各擲敏捷，2D6光+等級加成。兩把劍各少3耐久。每層一次。",
+      "damageTypes": [
+        "光"
+      ]
+    },
+    {
+      "id": "15b288dff7a44509",
+      "name": "調停之光",
+      "effect": "替一個隊友擋下一次攻擊：你擲敏捷跟那一下比，贏了整下撥開、回刺1D6+等級÷3光；輸了傷害少1+體質÷2。擋的是聖諭指著的人，再+1+等級÷4。（每場3次）",
+      "damageTypes": [
+        "光"
+      ]
+    },
+    {
+      "id": "3900d54cc1fb4f66",
+      "name": "加班申請",
+      "effect": "花3點光點，讓協奏多開1回合。不花行動，每次協奏一次。"
+    },
+    {
+      "id": "397fa64db0bc4228",
+      "name": "射擊",
+      "internalCode": "射擊E",
+      "effect": "用魅力瞄準丟出去，不用彈藥。"
+    },
+    {
+      "id": "e2778ecff7b642b8",
+      "name": "亂刺",
+      "internalCode": "亂刺B",
+      "effect": "連刺2+敏捷÷3下，每下各擲命中，1D2+等級加成÷3心靈。每場1+魅力÷4次。阿帕在場：多刺一下，每場多一次。",
+      "damageTypes": [
+        "心靈"
+      ]
+    },
+    {
+      "id": "518fef17a092451f",
+      "name": "就地取材",
+      "effect": "在四周翻出能用的東西：隨機得到一樣小道具。（每一層一次）"
+    },
+    {
+      "id": "2664dac7a0324d85",
+      "name": "打氣便當",
+      "effect": "拿出藏好的點心：所有隊友體力+2、飢餓+5。（每一層一次）"
+    },
+    {
+      "id": "2555ec50efe84a7a",
+      "name": "衝刺打擊",
+      "effect": "助跑一段再打：命中+4、傷害+1。（每場一次）"
+    },
+    {
+      "id": "fedb814dc79d41c1",
+      "name": "賭一把",
+      "effect": "擲硬幣：正面對目標造成8傷害，反面自己受到3傷害。（每場一次）"
     }
   ],
   "characterSkills": [
@@ -30418,23 +34129,8 @@
     },
     {
       "type": "characters",
-      "name": "白桃",
-      "source": "角色介紹為摘要，需逐字核對圖片；初始道具技能與未提供的獨立道具詳細資料待核對"
-    },
-    {
-      "type": "characters",
-      "name": "水格",
-      "source": "角色介紹為摘要，需逐字核對圖片；初始道具技能與未提供的獨立道具詳細資料待核對"
-    },
-    {
-      "type": "characters",
       "name": "骸骸",
-      "source": "角色介紹為摘要，需逐字核對圖片；初始道具技能與未提供的獨立道具詳細資料待核對"
-    },
-    {
-      "type": "characters",
-      "name": "米香",
-      "source": "角色介紹為摘要，需逐字核對圖片；初始道具技能與未提供的獨立道具詳細資料待核對"
+      "source": "角色背景、能力及初始道具數值已核對；骨柄獵刀、狼牙項鍊的獨立道具詳細介紹尚未提供。"
     },
     {
       "type": "characters",
@@ -30510,11 +34206,6 @@
       "type": "characters",
       "name": "赤月狼",
       "source": "角色介紹為摘要，需逐字核對圖片；初始道具技能與未提供的獨立道具詳細資料待核對"
-    },
-    {
-      "type": "combatSkills",
-      "name": "放血",
-      "source": "骨柄獵刀：技能詳細效果待確認"
     },
     {
       "type": "combatSkills",
@@ -30880,9 +34571,163 @@
       "name": "銅線蛇",
       "source": "血量、抗性、弱點、出現樓層待確認；掉落來源依道具介紹推定",
       "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "積水的廣場",
+      "source": "成功理智+?",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "11路公車",
+      "source": "留原層體力+?、理智+?",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "有人在叫你",
+      "source": "觸發樓層、選項一其他檢定結果、選項二全部檢定結果、選項三效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "晚宴的委託",
+      "source": "觸發樓層、選項一其他檢定結果、選項二及三效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "少了一根螺絲",
+      "source": "觸發樓層、選項一其他檢定結果及選項二效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "沿著那條有車輪痕的泥土路一直走",
+      "source": "切層目的地待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "前門",
+      "source": "選項三「還不想走」效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "combatSkills",
+      "name": "月下煉藥",
+      "source": "1D20煉藥結果表待補充。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "大交流道",
+      "source": "選項一、三、四效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "最難的機台",
+      "source": "其餘選項名稱、效果及位置順序未知。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "旋轉門",
+      "source": "選項三前置事件名稱待確認（因為 Megacolony 說過隨時歡迎）；選項一、四效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "牆上的畫",
+      "source": "目前僅知圖片所列選項及切層結果，事件介紹、其他選項與條件待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "畫框的邊緣",
+      "source": "目前僅知圖片所列選項及切層結果，事件介紹、其他選項與條件待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "美術館",
+      "source": "目前僅知圖片所列選項及切層結果，事件介紹、其他選項與條件待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "畫出來的門",
+      "source": "目前僅知圖片所列選項及切層結果，事件介紹、其他選項與條件待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "floors",
+      "name": "Level 143 藝術家的奢華",
+      "source": "Level 595 入口「在螢幕上按 Ctrl+Alt+Del」的事件名稱待確認；畫框的邊緣四個可能目的地的機率未知。",
+      "status": "待確認"
+    },
+    {
+      "type": "floors",
+      "name": "Level π",
+      "source": "樓層名稱待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "拾荒者",
+      "source": "取得方式待確認；暫未勾選遊戲內取得。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "廚師",
+      "source": "取得方式待確認；暫未勾選遊戲內取得。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "運動員",
+      "source": "取得方式待確認；暫未勾選遊戲內取得。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "怪運氣",
+      "source": "取得方式待確認；暫未勾選遊戲內取得。",
+      "status": "待確認"
     }
   ],
   "damageTypeDisplayNames": {
-    "音波": "特殊傷害"
-  }
+    "音波": "特殊傷害",
+    "光": "特殊傷害",
+    "星光": "特殊傷害",
+    "心靈": "特殊傷害",
+    "空間": "特殊傷害",
+    "腐蝕": "特殊傷害",
+    "精神": "特殊傷害"
+  },
+  "damageTypeTags": {
+    "揮砍": "揮砍",
+    "穿刺": "穿刺",
+    "鈍擊": "鈍擊",
+    "冰": "冰",
+    "冰霜": "冰",
+    "冰凍": "冰",
+    "寒冷": "冰",
+    "火": "火焰",
+    "火焰": "火焰",
+    "電": "雷電",
+    "雷電": "雷電",
+    "電擊": "雷電",
+    "光": "特殊傷害",
+    "星光": "特殊傷害",
+    "心靈": "特殊傷害",
+    "音波": "特殊傷害",
+    "空間": "特殊傷害",
+    "腐蝕": "特殊傷害",
+    "精神": "特殊傷害"
+  },
+  "defaultDamageTypeTag": "特殊傷害"
 }
