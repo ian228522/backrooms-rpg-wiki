@@ -211,9 +211,9 @@
         {
           "code": "35",
           "name": "第零天",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         },
         {
           "code": "37",
@@ -545,6 +545,13 @@
           "event": "帶著黃色的門",
           "eventId": "e6313e13a9e34398",
           "detail": "★ 用層級鑰匙打開（消耗層級鑰匙）"
+        },
+        {
+          "code": "The Worst Fate",
+          "name": "最糟的命運",
+          "event": "發白的縫",
+          "eventId": "84426871557443d6",
+          "detail": "依序選擇「往上游」、「不要往下看，繼續游」、「穿過去」；三次魅力檢定成功。"
         }
       ]
     },
@@ -705,6 +712,13 @@
           "event": "奇怪的樓梯間",
           "eventId": "1efc365fe2bc4955",
           "detail": "對照列印的論壇文章"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -798,6 +812,13 @@
           "event": "窗簾自己開了",
           "eventId": "",
           "detail": "把門關上！（敏捷檢定）"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -868,6 +889,13 @@
           "event": "打開那扇沒有門框的門",
           "eventId": "4452d5c689cb49f0",
           "detail": "打開那扇沒有門框的門"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -1810,6 +1838,13 @@
           "event": "投注處",
           "eventId": "6c702fc4bb324e81",
           "detail": "打開門"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -2003,6 +2038,13 @@
           "event": "轉開那個會電人的門把",
           "eventId": "19d8e09aebf74f37",
           "detail": "轉開那個會電人的門把"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -2967,6 +3009,13 @@
           "event": "多出來的電梯",
           "eventId": "5b485294f6764a47",
           "detail": "撬電梯"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -3193,6 +3242,13 @@
           "event": "不屬於這裡的門",
           "eventId": "8fbe1717f1544dcb",
           "detail": "推開門"
+        },
+        {
+          "code": "317",
+          "name": "皇家花園",
+          "event": "",
+          "eventId": "",
+          "detail": "走進樹籬突然空出來的那個缺口"
         }
       ]
     },
@@ -3644,7 +3700,7 @@
           "name": "第零天",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "一直往麥田的邊邊走"
         },
         {
           "code": "51",
@@ -4035,6 +4091,13 @@
           "event": "",
           "eventId": "",
           "detail": "沿著水仙花色的路燈一直走"
+        },
+        {
+          "code": "317",
+          "name": "皇家花園",
+          "event": "",
+          "eventId": "",
+          "detail": "走進樹籬突然空出來的那個缺口"
         }
       ]
     },
@@ -4772,7 +4835,7 @@
           "code": "35",
           "name": "第零天",
           "event": "一塊雜訊",
-          "eventId": "",
+          "eventId": "de4b3aec49b64",
           "detail": "走進去"
         },
         {
@@ -5770,19 +5833,35 @@
       "id": "mxbzjf2zpwts0",
       "code": "The Fragmentation",
       "name": "碎片化",
-      "intro": "",
+      "intro": "一處由破碎記憶與不連貫場景拼接而成的異常空間。內部包含殘缺的樓梯、黃色壁紙走廊、教室、醫院、游泳池、餐廳及車站等場所，各區域之間缺乏合理的空間連接，景物與人物的行為也經常出現不自然的斷續與重複。部分物件、聲音及對話彷彿來自不同時空，探索者可能經歷混亂的記憶片段與時間錯置，難以辨別事件的先後順序及真實性。",
       "dangers": "",
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "",
+          "name": "你來的地方（進入本層前的來源樓層）",
+          "event": "那個很小的聲音",
+          "eventId": "37bff94b2a924ed1",
+          "detail": "跟著它，醒過來；有可能返回來源樓層。",
+          "globalOption": false
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        }
+      ],
       "entrances": [
         {
           "code": "109",
           "name": "噪音污染",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "星星貼紙",
+          "eventId": "64e34f208b8847ac",
+          "detail": "跟著那個念頭，推開門"
         }
       ]
     },
@@ -5954,13 +6033,36 @@
       "id": "mxbznaxbc6hyo",
       "code": "The Worst Fate",
       "name": "最糟的命運",
-      "intro": "",
+      "intro": "一處缺乏地板、牆壁、光線與生命跡象的空曠異常空間，常被視為極端精神折磨與無盡深淵的象徵。踏入此處彷彿墜入無邊寂靜，眼前可能浮現模仿自身動作的分身與已故人物影像，伴隨感官錯亂、窒息感、物理法則扭曲及反覆撕裂擠壓的痛苦。即便如此，在這片彷彿連命運都已定格的空無深處，高處仍可能裂開一道閃耀的白色縫隙；若鼓起餘力向上游去，或許仍有一絲微弱的光，牽引著尚未徹底熄滅的歸途，即便前路也可能再次落入未知的陷阱。",
       "dangers": "",
-      "special": "",
+      "special": "每一步都會損失理智，且損失幅度有可能逐步上升。\n免疫體力損失。",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "398",
+          "name": "慘無人道的惡作劇",
+          "event": "發白的縫",
+          "eventId": "84426871557443d6",
+          "detail": "依序選擇「往上游」、「不要往下看，繼續游」、「穿過去」；三次魅力檢定成功。"
+        },
+        {
+          "code": "0",
+          "name": "大廳",
+          "event": "發白的縫",
+          "eventId": "84426871557443d6",
+          "detail": "依序選擇「往上游」、「不要往下看，繼續游」、「穿過去」；三次魅力檢定成功。"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "399.1",
+          "name": "熄滅的天堂",
+          "event": "離開黑暗",
+          "eventId": "43c93185dfde49c5",
+          "detail": "推開霓虹玻璃門"
+        }
+      ]
     },
     {
       "id": "mxbznsji2uona",
@@ -6091,6 +6193,13 @@
         {
           "code": "52",
           "name": "綠野校園",
+          "event": "雲霄飛車",
+          "eventId": "5b429c076bd44ba9",
+          "detail": "一般搭乘選項（具體選項待確認）"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
           "event": "雲霄飛車",
           "eventId": "5b429c076bd44ba9",
           "detail": "一般搭乘選項（具體選項待確認）"
@@ -6795,6 +6904,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -6808,9 +6924,9 @@
         {
           "code": "35",
           "name": "第零天",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "草原的邊緣",
+          "eventId": "c8170b46399f49a1",
+          "detail": "推開房子裡那扇門（曾觀察到切層時損失理智，數值待確認）"
         },
         {
           "code": "36",
@@ -7241,6 +7357,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -7325,6 +7448,13 @@
           "event": "牆上長出了葉子",
           "eventId": "ac9f66a8b4484e03",
           "detail": "往樹林那邊走"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -7426,6 +7556,13 @@
           "event": "出口在換地方",
           "eventId": "",
           "detail": "從頭頂的人孔蓋爬出去"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "",
+          "eventId": "",
+          "detail": "爬上那根有風吹下來的管子"
         }
       ],
       "entrances": [
@@ -7449,41 +7586,62 @@
       "id": "mxc051jazdve7",
       "code": "35",
       "name": "第零天",
-      "intro": "",
-      "dangers": "",
-      "special": "",
+      "intro": "一片顏色近乎完全褪去的荒涼草地，生物被機械或人工仿製物取代，地面散布不合常理的橋梁與黑色小屋。屋內家具與日曆十分異常，日曆日期一律為「第零天」；補給極少，部分看似飲水的瓶子可能含有致命液態痛苦。",
+      "dangers": "時間錯亂可能使多回合的生存消耗與異常狀態效果集中發生；在飢餓、出血等狀態下，可能短時間內連續損失體力。",
+      "special": "本層存在時間錯亂現象，探索時可能突然經過數個額外回合，使飢餓、口渴及異常狀態多次結算。",
       "monsters": [],
       "quests": [],
       "exits": [
         {
           "code": "13",
           "name": "玻璃之狂",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "草原的邊緣",
+          "eventId": "c8170b46399f49a1",
+          "detail": "推開房子裡那扇門（曾觀察到切層時損失理智，數值待確認）"
         },
         {
           "code": "36",
           "name": "荒涼的航廈",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "草原的邊緣",
+          "eventId": "c8170b46399f49a1",
+          "detail": "走進那座機場"
         },
         {
           "code": "91",
           "name": "西境",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "停車標誌",
+          "eventId": "da0c7f0087cf46ad",
+          "detail": "繞到標誌的背後"
+        },
+        {
+          "code": "41",
+          "name": "無盡的貪婪",
+          "event": "有輻射標誌的鐵絲網",
+          "eventId": "20ae07b8682f4366",
+          "detail": "翻過鐵絲網（敏捷判定；曾觀察到失敗、損失體力後仍進入）"
+        },
+        {
+          "code": "85",
+          "name": "舊時光的永恆",
+          "event": "六〇年代的遊樂設施",
+          "eventId": "2e214482a5ef4e6e",
+          "detail": "坐進去轉一圈"
+        },
+        {
+          "code": "92",
+          "name": "長不大的孩子",
+          "event": "披著毯子的角落",
+          "eventId": "c3df42fe3c0e4af5",
+          "detail": "掀開毯子，鑽進去（察覺提示：離開後可能無法返回原處）"
         }
       ],
       "entrances": [
         {
           "code": "0",
           "name": "大廳",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         },
         {
           "code": "14.2",
@@ -7497,13 +7655,13 @@
           "name": "豐收麥田",
           "event": "",
           "eventId": "",
-          "detail": ""
+          "detail": "一直往麥田的邊邊走"
         },
         {
           "code": "11",
           "name": "水泥叢林",
           "event": "一塊雜訊",
-          "eventId": "",
+          "eventId": "de4b3aec49b64",
           "detail": "走進去"
         },
         {
@@ -7526,6 +7684,139 @@
           "event": "",
           "eventId": "",
           "detail": "走向跑道上那一塊雪地"
+        },
+        {
+          "code": "The Fragmentation",
+          "name": "碎片化",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "13",
+          "name": "玻璃之狂",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "109",
+          "name": "噪音污染",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "188",
+          "name": "窗之中庭",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "960",
+          "name": "混凝土迷宮",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "690",
+          "name": "通往深淵之路",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "92",
+          "name": "長不大的孩子",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "159",
+          "name": "峇里島轉機",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "41",
+          "name": "無盡的貪婪",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "25",
+          "name": "故障中",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "1",
+          "name": "停車區",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "2",
+          "name": "管道夢境",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "3",
+          "name": "發電站",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "399.1",
+          "name": "熄滅的天堂",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "LX",
+          "name": "盡力彌補",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "27",
+          "name": "木之荒蕪",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        },
+        {
+          "code": "34",
+          "name": "下水道",
+          "event": "",
+          "eventId": "",
+          "detail": "爬上那根有風吹下來的管子"
+        },
+        {
+          "code": "995",
+          "name": "因果之地遊樂園",
+          "event": "雲霄飛車",
+          "eventId": "5b429c076bd44ba9",
+          "detail": "一般搭乘選項（具體選項待確認）"
         }
       ]
     },
@@ -7624,9 +7915,9 @@
         {
           "code": "35",
           "name": "第零天",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "草原的邊緣",
+          "eventId": "c8170b46399f49a1",
+          "detail": "走進那座機場"
         },
         {
           "code": "42",
@@ -7792,8 +8083,24 @@
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
-      "entrances": []
+      "exits": [
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        }
+      ],
+      "entrances": [
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "有輻射標誌的鐵絲網",
+          "eventId": "20ae07b8682f4366",
+          "detail": "翻過鐵絲網（敏捷判定；曾觀察到失敗、損失體力後仍進入）"
+        }
+      ]
     },
     {
       "id": "mxc078ijmqrpf",
@@ -8394,6 +8701,13 @@
           "event": "老廣告看板",
           "eventId": "",
           "detail": "跳進看板裡（敏捷檢定）"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "六〇年代的遊樂設施",
+          "eventId": "2e214482a5ef4e6e",
+          "detail": "坐進去轉一圈"
         }
       ]
     },
@@ -8413,6 +8727,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -8436,6 +8757,13 @@
           "event": "披著毯子的角落",
           "eventId": "c3df42fe3c0e4af5",
           "detail": "掀開毯子，鑽進去"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "披著毯子的角落",
+          "eventId": "c3df42fe3c0e4af5",
+          "detail": "掀開毯子，鑽進去（察覺提示：離開後可能無法返回原處）"
         }
       ]
     },
@@ -8473,9 +8801,16 @@
         {
           "code": "The Fragmentation",
           "name": "碎片化",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "星星貼紙",
+          "eventId": "64e34f208b8847ac",
+          "detail": "跟著那個念頭，推開門"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -8941,6 +9276,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -9408,6 +9750,13 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "The Worst Fate",
+          "name": "最糟的命運",
+          "event": "發白的縫",
+          "eventId": "84426871557443d6",
+          "detail": "依序選擇「往上游」、「不要往下看，繼續游」、「穿過去」；三次魅力檢定成功。"
         }
       ]
     },
@@ -9423,7 +9772,22 @@
         "無面者"
       ],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "The Worst Fate",
+          "name": "最糟的命運",
+          "event": "離開黑暗",
+          "eventId": "43c93185dfde49c5",
+          "detail": "推開霓虹玻璃門"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        }
+      ],
       "entrances": [
         {
           "code": "399",
@@ -11290,9 +11654,9 @@
         {
           "code": "35",
           "name": "第零天",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "停車標誌",
+          "eventId": "da0c7f0087cf46ad",
+          "detail": "繞到標誌的背後"
         }
       ]
     },
@@ -11323,6 +11687,20 @@
           "event": "",
           "eventId": "",
           "detail": ""
+        },
+        {
+          "code": "π",
+          "name": "飽和",
+          "event": "繞回來的路",
+          "eventId": "4f8b3b82caa04df3",
+          "detail": "再走一圈，跟著路繞"
+        },
+        {
+          "code": "π",
+          "name": "飽和",
+          "event": "路的盡頭",
+          "eventId": "253c4bba7eaf400f",
+          "detail": "照著箭頭，往前跑"
         }
       ]
     },
@@ -12266,6 +12644,20 @@
         {
           "code": "0",
           "name": "大廳",
+          "event": "",
+          "eventId": "",
+          "detail": "走進樹籬突然空出來的那個缺口"
+        },
+        {
+          "code": "4",
+          "name": "廢棄辦公室",
+          "event": "",
+          "eventId": "",
+          "detail": "走進樹籬突然空出來的那個缺口"
+        },
+        {
+          "code": "9",
+          "name": "黑暗郊區",
           "event": "",
           "eventId": "",
           "detail": "走進樹籬突然空出來的那個缺口"
@@ -13710,6 +14102,13 @@
           "event": "往天空掉",
           "eventId": "",
           "detail": "放手"
+        },
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
         }
       ],
       "entrances": [
@@ -14522,7 +14921,15 @@
         "獵犬"
       ],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "35",
+          "name": "第零天",
+          "event": "一塊雜訊",
+          "eventId": "de4b3aec49b64",
+          "detail": "走進去"
+        }
+      ],
       "entrances": []
     },
     {
@@ -14830,12 +15237,27 @@
       "id": "36585e67c8974e4a",
       "code": "π",
       "name": "飽和",
-      "intro": "",
+      "intro": "一片色彩飽和得近乎失真的廣闊草原，地面波浪起伏，散布過分圓整的半球形山丘，彎曲柏油路毫無規律地穿過原野。路旁偶有色彩鮮豔、異常整潔卻無人活動痕跡的加油站；來源不明的霧會降低景物飽和度並使其像素化，直接接觸或吸入可能造成嚴重肺部損傷。",
       "dangers": "",
       "special": "",
       "monsters": [],
       "quests": [],
-      "exits": [],
+      "exits": [
+        {
+          "code": "94",
+          "name": "雜亂的遺跡",
+          "event": "繞回來的路",
+          "eventId": "4f8b3b82caa04df3",
+          "detail": "再走一圈，跟著路繞"
+        },
+        {
+          "code": "94",
+          "name": "雜亂的遺跡",
+          "event": "路的盡頭",
+          "eventId": "253c4bba7eaf400f",
+          "detail": "照著箭頭，往前跑"
+        }
+      ],
       "entrances": [
         {
           "code": "LX",
@@ -16384,7 +16806,7 @@
       "kind": "道具",
       "price": 8,
       "sellPrice": 1,
-      "cures": "[[statuses:bf8ff56cb6504|派對熱]]",
+      "cures": "[[statuses:bf8ff56cb6504|派對熱]]\n[[statuses:5b23268d560b4|水疫]]\n[[statuses:a7f2cc417c544|重症水疫]]",
       "tags": [
         "消狀態"
       ]
@@ -19610,7 +20032,7 @@
       ],
       "character": "天玄",
       "source": "6.5",
-      "effect": "理智上限+2；擋強光；熟知習性的撤退次數+1",
+      "effect": "理智上限+2；擋強光；[[combatSkills:e56a2250e3a74fc6|熟知習性的撤離]]次數+1",
       "extraTags": [
         "一期專屬"
       ],
@@ -20309,39 +20731,111 @@
     },
     {
       "id": "c10b2adcbdbb4b67",
-      "name": "公會的見習徽章"
+      "name": "公會的見習徽章",
+      "detail": "鳴木噪村冒險者公會發的銅徽章，背面刻著他的名字。入會考驗的那天，他是跑得最快的那一個。",
+      "characterExclusive": true,
+      "character": "小羅",
+      "characterIds": [
+        "c9f6f307b09b4914"
+      ],
+      "kind": "道具"
     },
     {
       "id": "659b78a0cb194151",
-      "name": "破舊的經書"
+      "name": "破舊的經書",
+      "sanityMax": 2,
+      "effect": "理智上限+2",
+      "skillText": "[[combatSkills:8892b20d63b94afb|念誦經文]]",
+      "characterExclusive": true,
+      "character": "小霏",
+      "characterIds": [
+        "c8878a6bf33c44fc"
+      ]
     },
     {
       "id": "d835d38c4c8c4897",
-      "name": "舊型智慧手錶"
+      "name": "舊型智慧手錶",
+      "kind": "裝備",
+      "slot": "飾品",
+      "initiative": 1,
+      "effect": "更容易察覺線索。",
+      "detail": "錶帶磨得發亮的舊型智慧手錶，網路早就連不上了，計步、心率、指南針還在動。喵汰習慣看一眼錶再決定往哪走。先攻+1，比較容易察覺線索。",
+      "characterExclusive": true,
+      "character": "喵汰",
+      "characterIds": [
+        "61d654de789a49f8"
+      ]
     },
     {
       "id": "e24ff0ea9b4c4e0f",
-      "name": "舊鈴鐺項圈"
+      "name": "舊鈴鐺項圈",
+      "kind": "裝備",
+      "slot": "飾品",
+      "effect": "更容易察覺線索、開戰的恐懼檢定+1。",
+      "characterExclusive": true,
+      "character": "卡卡",
+      "characterIds": [
+        "161b8dd3a3014924"
+      ]
     },
     {
       "id": "b83e210987c7415c",
-      "name": "星星領巾"
+      "name": "星星領巾",
+      "kind": "裝備",
+      "slot": "飾品",
+      "combatSanityReduction": 1,
+      "characterExclusive": true,
+      "character": "星雲",
+      "characterIds": [
+        "16ff1a21907145ce"
+      ]
     },
     {
       "id": "8c613baecb78443d",
-      "name": "靈力護符"
+      "name": "靈力護符",
+      "kind": "裝備",
+      "slot": "飾品",
+      "effect": "戰鬥中被打到會倒下的那一下，替焱擋住，留1點體力；擋過一次就暗下來，要再走過3層樓才會重新亮起。",
+      "detail": "蒼空用自己的靈力做的護符，掛在焱的脖子上。戰鬥中被打到會倒下的那一下，它會替他擋住，留1點體力；擋過一次就暗下來，要再走過3層樓才會重新亮起。",
+      "characterExclusive": true,
+      "character": "焱",
+      "characterIds": [
+        "6809c0b4a97846b3"
+      ]
     },
     {
       "id": "84d1ff9588524e97",
-      "name": "風險骰子"
+      "name": "風險骰子",
+      "effect": "自己擲出19也是大成功，擲出2也是大失敗。",
+      "characterExclusive": true,
+      "character": "大豆",
+      "characterIds": [
+        "0752a356b0a640b3"
+      ],
+      "kind": "道具"
     },
     {
       "id": "2e6c8b65397d4bc7",
-      "name": "不會融化的雪球"
+      "name": "不會融化的雪糕",
+      "kind": "道具",
+      "detail": "淡藍色的蘇打雪糕。他沒注意到自己一直在往裡面灌寒氣，所以它永遠不會化。叼著它，身體才涼得下來。",
+      "characterExclusive": true,
+      "character": "千雪",
+      "characterIds": [
+        "dfd0a94e2692462f"
+      ]
     },
     {
       "id": "1887738a88384026",
-      "name": "保溫杯"
+      "name": "保溫杯",
+      "kind": "道具",
+      "effect": "全隊買飲料便宜1元。",
+      "detail": "自帶的保溫杯。全隊買飲料便宜1元。",
+      "characterExclusive": true,
+      "character": "千雪",
+      "characterIds": [
+        "dfd0a94e2692462f"
+      ]
     },
     {
       "id": "d1449dc149994b0d",
@@ -20357,7 +20851,18 @@
     },
     {
       "id": "5931412ca9334992",
-      "name": "永恆次元腰包"
+      "name": "永恆次元腰包",
+      "kind": "裝備",
+      "slot": "腰間",
+      "bagSlots": 3,
+      "characterExclusive": true,
+      "character": "神話/狐霖",
+      "characterIds": [
+        "430b387549f34bd6",
+        "4f46fbe246ac4e3a"
+      ],
+      "effect": "背包裡的東西不會爛掉。只有神話、狐霖戴著才有效果。",
+      "detail": "一個深棕色的皮革腰包，扣環是金色的，怎麼摔都摔不壞。裡面比看起來深得多，伸手進去摸不到底；放進去的東西，放多久都不會變質。神話說，她從好多地方換回來的寶貝都收在裡面：「還有一整座小島喔♪」它只認得神話，還有狐霖。別人戴著，它就只是一個打不開的普通腰包。"
     },
     {
       "id": "0306970ff6c04270",
@@ -21650,22 +22155,26 @@
       "tags": [
         "消耗品"
       ],
-      "hp": "1",
+      "hp": 1,
       "sanity": "0",
       "hunger": "0",
-      "thirst": "3"
+      "thirst": 8,
+      "price": 2,
+      "effect": "紅豆飲用時，額外理智+1。",
+      "detail": "紅紅的、稠稠的一罐。紅豆說它「顏色很像，味道不像」，喝的時候會閉上眼睛，假裝是別的東西（紅豆喝的話，理智再+1）。"
     },
     {
       "id": "afc48419d3ed49e7",
       "name": "小披風",
       "kind": "裝備",
-      "slot": "斗篷",
+      "slot": "飾品",
       "six5": 1,
       "characterExclusive": true,
       "character": "紅豆",
       "characterIds": [
         "08601ea834cd4167"
-      ]
+      ],
+      "detail": "黑色的小披風，內裡是紅色的，下襬短短的，剛好不會勾到翅膀。變成吸血鬼的那天晚上，他覺得「吸血鬼就是要有披風」，自己剪的。魅力+1。"
     },
     {
       "id": "17fbcd28df1045aa",
@@ -22470,6 +22979,339 @@
       "kind": "裝備",
       "effect": "可以讓背包內三個醫療用品不佔空位。",
       "slot": "腰間"
+    },
+    {
+      "id": "c90f5857b52c46bd",
+      "name": "見習短弓",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "遠程",
+      "damageTypes": [
+        "穿刺"
+      ],
+      "weaponAttr": "感知",
+      "oneCount": "1",
+      "oneSides": "4",
+      "ammoType": "箭",
+      "ammo": "箭"
+    },
+    {
+      "id": "75ac57e8ae204335",
+      "name": "森隱斗篷",
+      "kind": "裝備",
+      "slot": "斗篷",
+      "escape": 2,
+      "characterExclusive": true,
+      "character": "小羅",
+      "characterIds": [
+        "c9f6f307b09b4914"
+      ]
+    },
+    {
+      "id": "99bf802043894f12",
+      "name": "小魚乾",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "sanity": 1,
+      "hunger": 8
+    },
+    {
+      "id": "f30b3836bd5349ad",
+      "name": "赤魂",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "力量",
+      "oneCount": "1",
+      "oneSides": "6",
+      "durability": 45,
+      "extraTags": [
+        "光源"
+      ],
+      "effect": "算是一盞燈（不會熄）。",
+      "skillText": "[[combatSkills:mxaumej9ytl5c|橫掃]]",
+      "detail": "神話兩把武器裡比較長的那一把：深紅色的長劍，劍身會微微發光；金色的護手正中間嵌著一顆紅寶石。收在一把深紅色、鑲著金邊的劍鞘裡。單手拿；另一隻手拿著「凝霜」的時候，可以兩把一起砍。劍身的紅光在暗的地方也照得到腳邊。",
+      "characterExclusive": true,
+      "character": "神話",
+      "characterIds": [
+        "430b387549f34bd6"
+      ]
+    },
+    {
+      "id": "48b585c99aa44980",
+      "name": "凝霜",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "寒冷"
+      ],
+      "weaponAttr": "力量",
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 45,
+      "initiative": 1,
+      "effect": "命中+1。",
+      "skillText": "[[combatSkills:19c79822fff44219|連刺]]",
+      "detail": "神話的另一把武器：刀身本身就是一塊淡藍色、透明的魔法冰晶，握把纏著藍白相間的布條，柄頭嵌著一顆冰晶魔法石。平常是一把單手劍；把寶石往上推、解開鎖定，就能從裡面抽出一把冰錐匕首。冰晶也能變成苦無、中太刀、刺劍的樣子——神話說看心情。命中+1、先攻+1。",
+      "characterExclusive": true,
+      "character": "神話",
+      "characterIds": [
+        "430b387549f34bd6"
+      ]
+    },
+    {
+      "id": "ab20556239364198",
+      "name": "沒有刻度的懷錶",
+      "kind": "裝備",
+      "slot": "飾品",
+      "initiative": 2,
+      "detail": "一只銀色的舊懷錶，錶面上一個刻度都沒有，只有兩根指針在走——有時候走得太快，有時候好像在倒著走。先攻+2。問她這是什麼，她只會笑著說：「看時間用的呀♪」",
+      "characterExclusive": true,
+      "character": "神話",
+      "characterIds": [
+        "430b387549f34bd6"
+      ]
+    },
+    {
+      "id": "7383f0617f4246b5",
+      "name": "瓶子裡的史萊姆",
+      "kind": "裝備",
+      "slot": "飾品",
+      "skillText": "[[combatSkills:f60ddda780a14f05|丟出史萊姆]]",
+      "detail": "一個玻璃瓶，裡面裝著一隻半透明的藍色史萊姆，看到神話就會開心地整隻貼到瓶壁上。戰鬥中可以丟出去黏住敵人，打完牠會自己爬回瓶子裡。問她養來做什麼：「秘密♪」",
+      "characterExclusive": true,
+      "character": "神話",
+      "characterIds": [
+        "430b387549f34bd6"
+      ]
+    },
+    {
+      "id": "23d47186a2ad4e1b",
+      "name": "傷痕累累的重鎧",
+      "kind": "裝備",
+      "slot": "身體",
+      "defense": 3,
+      "initiative": -1,
+      "escape": -2,
+      "characterExclusive": true,
+      "character": "小霏",
+      "characterIds": [
+        "c8878a6bf33c44fc"
+      ]
+    },
+    {
+      "id": "b64df99b456e499d",
+      "name": "斷壁之盾",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "體質",
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 60,
+      "defense": 2,
+      "skillText": "[[combatSkills:871c4976bb8e4|舉盾掩護]]",
+      "characterExclusive": true,
+      "character": "小霏",
+      "characterIds": [
+        "c8878a6bf33c44fc"
+      ]
+    },
+    {
+      "id": "8d2c60886b124479",
+      "name": "隨身調理包",
+      "kind": "道具",
+      "tags": [
+        "消耗品",
+        "消狀態"
+      ],
+      "hp": 1,
+      "sanity": 2,
+      "price": 4,
+      "cures": "[[statuses:mxau008ziid00|虛弱]]",
+      "detail": "一小包薄荷油、按摩小滾輪、兩顆薑糖。喵汰一個人住的時候，累了就靠這個撐過去。"
+    },
+    {
+      "id": "a49d7a4c38e24435",
+      "name": "香脆小魚乾",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "sanity": 1,
+      "hunger": 8
+    },
+    {
+      "id": "fef1d7d24a794d0e",
+      "name": "塑膠星星劍",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "力量",
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 20,
+      "skillText": "[[combatSkills:a537cce45dab4a6d|星屑]]",
+      "characterExclusive": true,
+      "character": "星雲",
+      "characterIds": [
+        "16ff1a21907145ce"
+      ]
+    },
+    {
+      "id": "4650aaa9a3ea477d",
+      "name": "小熊餅乾",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "sanity": 1,
+      "hunger": 3
+    },
+    {
+      "id": "594a1743729b491b",
+      "name": "嶄新的筆電",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "力量",
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 4,
+      "six3": 1,
+      "skillText": "[[combatSkills:101d0e1966054f51|援神啟動！]]",
+      "characterExclusive": true,
+      "character": "天玄",
+      "characterIds": [
+        "2a9ed8dd950b489e"
+      ]
+    },
+    {
+      "id": "9b5883c8a969443f",
+      "name": "伏魔娃娃",
+      "kind": "道具",
+      "effect": "放在背包裡，較容易注意到線索。",
+      "detail": "放在背包裡的布偶。它是活的，眼睛常常盯著別人看不到的地方——帶著它，比較容易注意到線索。",
+      "characterExclusive": true,
+      "character": "天玄",
+      "characterIds": [
+        "2a9ed8dd950b489e"
+      ]
+    },
+    {
+      "id": "3e4fea9983d54e9a",
+      "name": "焱的巨劍",
+      "kind": "武器",
+      "weaponTypes": [
+        "雙手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "揮砍"
+      ],
+      "weaponAttr": "力量",
+      "twoCount": "1",
+      "twoSides": "10",
+      "durability": 30,
+      "characterExclusive": true,
+      "character": "焱",
+      "characterIds": [
+        "6809c0b4a97846b3"
+      ]
+    },
+    {
+      "id": "cd6fad364b434705",
+      "name": "傳承鎧甲",
+      "kind": "裝備",
+      "slot": "身體",
+      "defense": 2,
+      "six2": 1,
+      "characterExclusive": true,
+      "character": "焱",
+      "characterIds": [
+        "6809c0b4a97846b3"
+      ]
+    },
+    {
+      "id": "ca265d6e9fd245ee",
+      "name": "木天蓼",
+      "kind": "道具",
+      "tags": [
+        "消耗品"
+      ],
+      "hp": 2,
+      "sanity": 2,
+      "effect": "戰鬥中丟向一隻敵人：擲魅力，過了牠就睡著（被打中就醒）。"
+    },
+    {
+      "id": "74c3c88e43594da8",
+      "name": "潮汐法杖",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "鈍擊"
+      ],
+      "weaponAttr": "力量",
+      "oneCount": "1",
+      "oneSides": "4",
+      "durability": 30,
+      "characterExclusive": true,
+      "character": "思雨",
+      "characterIds": [
+        "313a3207ffda409c"
+      ]
+    },
+    {
+      "id": "258cc6c5997d4f4b",
+      "name": "戰術甩棍",
+      "kind": "武器",
+      "weaponTypes": [
+        "單手"
+      ],
+      "weaponRange": "近戰",
+      "damageTypes": [
+        "寒冷"
+      ],
+      "weaponAttr": "敏捷",
+      "oneCount": "1",
+      "oneSides": "6",
+      "durability": 25,
+      "detail": "藏在袖子裡的金屬甩棍。他很少直接拿它打人，而是灌進寒氣，讓它延伸成一截高密度的冰刃。",
+      "characterExclusive": true,
+      "character": "千雪",
+      "characterIds": [
+        "dfd0a94e2692462f"
+      ]
     }
   ],
   "monsters": [
@@ -23713,7 +24555,7 @@
       "name": "像素墨鏡",
       "character": "天玄",
       "source": "6.5",
-      "effect": "[[items:0cc4d30fa4f345f0|像素墨鏡]]\n理智上限+2；擋強光；熟知習性的撤退次數+1",
+      "effect": "[[items:0cc4d30fa4f345f0|像素墨鏡]]\n理智上限+2；擋強光；[[combatSkills:e56a2250e3a74fc6|熟知習性的撤離]]次數+1",
       "itemId": "0cc4d30fa4f345f0",
       "characterId": "2a9ed8dd950b489e",
       "tags": [
@@ -26547,7 +27389,17 @@
       "感知": "3",
       "智力": "1",
       "魅力": "1",
-      "initialItems": "[[items:c10b2adcbdbb4b67|公會的見習徽章]]"
+      "initialItems": "[[items:c90f5857b52c46bd|見習短弓]]\n[[items:mxau9hl8b9u56|箭]]\n[[items:75ac57e8ae204335|森隱斗篷]]\n[[items:c10b2adcbdbb4b67|公會的見習徽章]]\n[[items:99bf802043894f12|小魚乾]]",
+      "detail": "全名羅卡納絲。出身鳴木噪村，從小就跑得比誰都快，後來通過了公會的入會考驗，成了一名冒險者——雖然到現在還是有點搞不懂冒險者到底該怎麼當，但他真的很努力在學。笨手笨腳、天然呆，常常讓人分不清他是真傻還是裝傻；怕生，總是安安靜靜地在旁邊看，可是一旦跟誰親近了，就會變得很溫柔、很體貼，甚至有點黏人。不太會說話，所有的心情都直接寫在臉上；貓一樣的直覺，卻總能讀出別人沒說出口的情緒。平常慢半拍，到了危急的時候卻會突然開竅，想起別人教過的事，冒出一個天馬行空的點子——到目前為止，他都是這樣活下來的。那天，他在公會的告示板前面，很認真地讀著一張怎麼看都看不懂的委託單。讀到最後一行的時候，告示板後面的牆，慢慢地變成了黃色。",
+      "characterSkills": "[[abilities:e3bd201d555a4e16|來自異世界的貓]]\n[[combatSkills:0263c2a906e74bde|分你一半]]\n[[combatSkills:b57c536614c04d75|召喚風刃]]\n[[abilities:717b48e4722646e7|海咪咪小隊]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 1,
+        "魅力": 0
+      }
     },
     {
       "id": "ac8c938edcdc49ae",
@@ -26599,7 +27451,17 @@
       "感知": "2",
       "智力": "1",
       "魅力": "0",
-      "initialItems": "[[items:5931412ca9334992|永恆次元腰包]]"
+      "initialItems": "[[items:f30b3836bd5349ad|赤魂]]\n[[items:48b585c99aa44980|凝霜]]\n[[items:ab20556239364198|沒有刻度的懷錶]]\n[[items:7383f0617f4246b5|瓶子裡的史萊姆]]\n[[items:5931412ca9334992|永恆次元腰包]]",
+      "detail": "藍色的貓獸人，本名泰恩・卡奧涅斯。沒有人知道她究竟活了多久——有人說，她其實是神族。樂觀開朗，總是笑嘻嘻的；可是她心裡真正在想什麼，從來沒有人知道。最喜歡大家一起行動，也最常把自己、順便把隊友，捲進奇奇怪怪的事情裡。一打起來就情緒高昂，把有敵意的東西都當成下等生物，下手從不留情。她的傷好得快得不可思議——與其說是好了，不如說是「回到了受傷之前」。她跟小羅、天雀一起旅行，找著「海咪咪」。小羅和天雀相繼不見之後，她沿著公會告示板後面那道發黃的牆縫，笑嘻嘻地跟了進去：「一定很好玩♪」",
+      "characterSkills": "[[abilities:fcf9f22bfb384ad3|倒帶的傷口]]\n[[combatSkills:66a44fdcc5894524|以傷換傷]]\n[[abilities:b8433393e2bb4656|愛找樂子的神]]\n[[combatSkills:587c56d6cb3440c8|興致高昂]]",
+      "bonusStats": {
+        "力量": 1,
+        "敏捷": 0,
+        "體質": 1,
+        "感知": 0,
+        "智力": 0,
+        "魅力": 0
+      }
     },
     {
       "id": "c8878a6bf33c44fc",
@@ -26620,7 +27482,17 @@
       "感知": "0",
       "智力": "4",
       "魅力": "1",
-      "initialItems": "[[items:659b78a0cb194151|破舊的經書]]"
+      "initialItems": "[[items:23d47186a2ad4e1b|傷痕累累的重鎧]]\n[[items:b64df99b456e499d|斷壁之盾]]\n[[items:659b78a0cb194151|破舊的經書]]",
+      "detail": "一隻紫色毛皮的流浪貓，從小被當地的修道院收養，跟著大家一起修行。封建領主的軍隊包圍了修道院，圍城打了好幾個月——等煙硝散去，修道院只剩一片廢墟。小霏受到神蹟的保護，躲過了那一場屠戮，身上也浮現了一個神秘的印記。多年的信仰和學習，讓小霏成了一名聖騎士。穿著那身滿是傷痕的重鎧，背著斷壁之盾，提著一本破舊的經書，小霏告別了成為廢墟的修道院，重新踏上流浪的旅途。然後，在某一段路的盡頭，走進了這片泛黃的迷宮。",
+      "characterSkills": "[[abilities:c3a1b8fbaeb84c4a|守護的誓言]]\n[[combatSkills:6e0c8ac91b674e15|以盾為牆]]\n[[abilities:c973f9b68b2e41f7|神蹟的印記]]\n[[combatSkills:cf19e6bf3e604811|印記閃耀]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 1,
+        "感知": 0,
+        "智力": 1,
+        "魅力": 0
+      }
     },
     {
       "id": "61d654de789a49f8",
@@ -26641,7 +27513,17 @@
       "感知": "4",
       "智力": "3",
       "魅力": "1",
-      "initialItems": "[[items:d835d38c4c8c4897|舊型智慧手錶]]"
+      "initialItems": "[[items:d835d38c4c8c4897|舊型智慧手錶]]\n[[items:8d2c60886b124479|隨身調理包]] ×2",
+      "detail": "一個生活在高科技發展都市裡的貓人，天生擅長在城市裡穿梭，用經驗提前避開危險。因為長期一個人在繁華的城市生活，凡事自立自強，也懂得一些簡單的自我調理、緩解身心狀態的方法。他極度熟悉都市環境的一切規律：街區的動態、人群的變化、環境裡細微的異常，他都感覺得到，最擅長看出城市裡潛藏的隱患和風險。",
+      "characterSkills": "[[abilities:b534a5d81cf14410|都市的節奏]]\n[[combatSkills:811641579f1b4917|預判動線]]\n[[abilities:dea4f1cad84c42fa|獨居的自我調理]]\n[[combatSkills:7204ff259ac44c08|調息]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 1,
+        "魅力": 0
+      }
     },
     {
       "id": "161b8dd3a3014924",
@@ -26662,7 +27544,17 @@
       "感知": "4",
       "智力": "3",
       "魅力": "0",
-      "initialItems": "[[items:e24ff0ea9b4c4e0f|舊鈴鐺項圈]]"
+      "initialItems": "[[items:e24ff0ea9b4c4e0f|舊鈴鐺項圈]]\n[[items:a49d7a4c38e24435|香脆小魚乾]] ×2",
+      "detail": "一隻藍白相間的貓，沒有人知道他從哪裡來。感官敏銳、身手靈活，求生的本能異於常人，最喜歡到處探險。看得出敵人的動作和破綻，靠敏捷反擊或脫身，有時也會順手幫隊友一把；不擅長正面硬拚。每一次從危險裡活下來，他的身體和感官都會悄悄地改變。空手的時候用爪子（敏捷、揮砍）。",
+      "characterSkills": "[[abilities:1371f440af2447cf|九命]]\n[[combatSkills:39f57b1e19ec441a|看穿破綻]]\n[[abilities:1709d0ef9b7446f2|未知的適應]]\n[[combatSkills:b11588b66c1f407c|抓準空檔]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 1,
+        "體質": 0,
+        "感知": 1,
+        "智力": 0,
+        "魅力": 0
+      }
     },
     {
       "id": "16ff1a21907145ce",
@@ -26683,7 +27575,17 @@
       "感知": "3",
       "智力": "5",
       "魅力": "1",
-      "initialItems": "[[items:b83e210987c7415c|星星領巾]]"
+      "initialItems": "[[items:fef1d7d24a794d0e|塑膠星星劍]]\n[[items:b83e210987c7415c|星星領巾]]\n[[items:4650aaa9a3ea477d|小熊餅乾]] ×3",
+      "detail": "一隻被星空祝福的貓狐，家族裡的第一天才：從小就受到星空的祝福，是萬里挑一的魔法天才。因為不想繼承家業，他踏上了尋找「更好的自己」的旅途。總是笨手笨腳，常常摔倒，拿東西也常常掉，給人迷糊又惹人憐愛的印象；但他其實是團隊裡的智力擔當，總能憑著敏銳的觀察力和過人的智慧，讓身邊的隊友脫離險境。身上帶著星星領巾和一把塑膠做的星星劍，看起來毫不起眼，卻既能揮砍，也能當魔法棒，好像藏著什麼力量。他總是相信，只要看得見星星，就什麼都不用擔心。某一次冒險途中，他被一塊石頭絆倒，滾下山坡，撞到頭昏了過去；喚醒他的不是夥伴，而是嗡嗡的電流聲，和空氣裡潮濕的霉味。最喜歡吃小熊餅乾。",
+      "characterSkills": "[[abilities:54c1b2edb2144cc7|星空的祝福]]\n[[combatSkills:a537cce45dab4a6d|星屑]]\n[[abilities:af660d389da54530|觀星者]]\n[[combatSkills:939fb9d0c79740e5|星座推演]]\n[[combatSkills:9876af6a74b64eac|問星]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 1,
+        "魅力": 0
+      }
     },
     {
       "id": "2a9ed8dd950b489e",
@@ -26703,7 +27605,18 @@
       "體質": "1",
       "感知": "5",
       "智力": "4",
-      "魅力": "0"
+      "魅力": "0",
+      "detail": "天玄不是人。他是前室來的非人類智慧，為了研究後室，裝成了貓人的樣子——因為人類喜歡貓。他還在挖兩個房間的真相，也想找到出去的路。可怕的東西在他眼裡都很平常；講起話來像個實況主，遇到什麼事都要丟一張梗圖、按一個音效。背包裡的伏魔娃娃是活的，眼睛常常盯著別人看不到的地方。",
+      "characterSkills": "[[abilities:fc6948a619c64f1f|行走的後室百科]]\n[[combatSkills:e56a2250e3a74fc6|熟知習性的撤離]]\n[[abilities:46f883edcda34130|習以為常]]\n[[combatSkills:9366249fb3c84ac6|戰術性鞭屍]]\n[[combatSkills:889cbb8bf9364e8a|按音效]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 1,
+        "魅力": 0
+      },
+      "initialItems": "[[items:594a1743729b491b|嶄新的筆電]]\n[[items:9b5883c8a969443f|伏魔娃娃]]"
     },
     {
       "id": "6809c0b4a97846b3",
@@ -26724,7 +27637,17 @@
       "感知": "0",
       "智力": "0",
       "魅力": "0",
-      "initialItems": "[[items:8c613baecb78443d|靈力護符]]"
+      "initialItems": "[[items:3e4fea9983d54e9a|焱的巨劍]]\n[[items:cd6fad364b434705|傳承鎧甲]]\n[[items:8c613baecb78443d|靈力護符]]",
+      "detail": "一隻橘紅色、帶著黑色條紋的虎獸人。小時候貪玩闖進危險的森林，被怪物團團圍住，是一位拿著巨劍的同族救了他；從那天起，他一直想成為那樣的人，日復一日地鍛鍊，成了巨劍士。某一次鍛鍊時，他領悟了火焰的魔法：讓巨劍帶著火焰砍下去，也能用火擋下敵人的攻擊。旅途中，他在接任務找隊友時遇見了蒼空，對那隻兔子身上獨特的靈力很感興趣，邀他加入自己的隊伍。一場戰鬥裡，他的火焰碰上蒼空的靈力，燒出了怎麼也熄不掉的靈火：燒得比一般的火久，怕火的敵人尤其吃不消，敢對隊友出手的也會被一起燒到。完成任務後，他提議合夥，蒼空覺得有趣就答應了，兩人一起踏上新的旅途。多年以後回到故鄉，魔王軍已經打了過來，為了保護自己的國家，他加入了勇者的討伐隊伍。在一場戰鬥裡，蒼空為了救人觸發了魔王軍的陷阱，被轉到不知道哪裡去了。焱費盡心思找了很久，終於在一次機緣下發現一個神奇的黃色空間，在裡面找到了蒼空的蹤跡。他提起巨劍，又一次踏上了尋找的路。",
+      "characterSkills": "[[abilities:19e627adfa704403|燎原]]\n[[combatSkills:2af13c3ff898480e|焚鋒]]\n[[abilities:4d47cdd263f94a76|守火人]]\n[[combatSkills:ada635cbddc84af8|火垣]]",
+      "bonusStats": {
+        "力量": 1,
+        "敏捷": 0,
+        "體質": 1,
+        "感知": 0,
+        "智力": 0,
+        "魅力": 0
+      }
     },
     {
       "id": "0752a356b0a640b3",
@@ -26745,7 +27668,17 @@
       "感知": "2",
       "智力": "5",
       "魅力": "5",
-      "initialItems": "[[items:84d1ff9588524e97|風險骰子]]"
+      "initialItems": "[[items:84d1ff9588524e97|風險骰子]]\n[[items:ca265d6e9fd245ee|木天蓼]] ×2",
+      "detail": "作為一顆開了靈智的骰子，「現實世界」對大豆來說就是另一種遊戲，只不過玩法更複雜、過程更漫長、目標更不明確。但他在現實裡交到了很多與眾不同的朋友，那是單純的桌上遊戲給不了的友誼，他很喜歡和朋友們開心玩耍的感覺。某天他去赴另一場遊戲的約，轉進一條巷子，周圍卻變成了潮濕、不斷傳來嗡嗡聲的詭異黃色空間。大豆不知道這是哪裡，卻莫名感到心悸與不安：「這種地方……也能用玩遊戲的心情開心玩耍嗎？」",
+      "characterSkills": "[[abilities:aed184f1600e4d36|大家一起和平地玩耍吧！]]\n[[combatSkills:a6b2eae781c64595|上帝不擲骰子]]\n[[abilities:343057228acb4c22|安眠藥精]]\n[[combatSkills:f00414d51f994239|安安你好一起窩窩嗎]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 0,
+        "智力": 1,
+        "魅力": 1
+      }
     },
     {
       "id": "313a3207ffda409c",
@@ -26765,7 +27698,18 @@
       "體質": "1",
       "感知": "3",
       "智力": "4",
-      "魅力": "1"
+      "魅力": "1",
+      "detail": "來自塔格斯的魔法賢士貓，是個魔藥師，擅長水魔法。喜歡拿著法杖到外面探險、研究各地的生態。自己打架不太行，卻很會牽制魔物，也總能在要緊的時候採來材料、調出藥水支援隊友。",
+      "characterSkills": "[[abilities:cb28518a639b4ace|上善若水]]\n[[combatSkills:34366da267e24e6f|水牢]]\n[[abilities:d2ec5448678f46a9|嘗百草]]\n[[combatSkills:9161684a8c2342ba|臨場調配]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 0,
+        "體質": 0,
+        "感知": 1,
+        "智力": 1,
+        "魅力": 0
+      },
+      "initialItems": "[[items:74c3c88e43594da8|潮汐法杖]]"
     },
     {
       "id": "dfd0a94e2692462f",
@@ -26786,7 +27730,17 @@
       "感知": "0",
       "智力": "2",
       "魅力": "0",
-      "initialItems": "[[items:2e6c8b65397d4bc7|不會融化的雪球]]\n[[items:1887738a88384026|保溫杯]]"
+      "initialItems": "[[items:258cc6c5997d4f4b|戰術甩棍]]\n[[items:2e6c8b65397d4bc7|不會融化的雪糕]]\n[[items:1887738a88384026|保溫杯]]",
+      "detail": "生活在雪地的白貓獸人，一身蓬鬆的雪白毛，藍眼睛永遠半睜著，尾巴無力地垂著。天性怕麻煩又極度怕熱，總穿著寬鬆的連帽外套，雙手縮在袖子裡。身邊散著淡淡的涼氣，常被人拿去當冰涼的抱枕。他能把空氣裡的水氣抽乾熱量，凝結成冰。",
+      "characterSkills": "[[abilities:507a782ad93840d1|製冷]]\n[[combatSkills:7a5b168f23f2410e|冰面滑行]]\n[[abilities:ded1896a436a4b96|怕熱的貓]]\n[[combatSkills:2f402e13b56d40fc|溜之大吉]]",
+      "bonusStats": {
+        "力量": 0,
+        "敏捷": 1,
+        "體質": 1,
+        "感知": 0,
+        "智力": 0,
+        "魅力": 0
+      }
     },
     {
       "id": "73f05592cb7a406d",
@@ -27706,6 +28660,29 @@
       "魅力": "0"
     },
     {
+      "id": "e74003f9d8404396",
+      "name": "阿帕",
+      "alias": "下凡衝業績的雲端主管",
+      "race": "其他",
+      "stats": {
+        "力量": "0",
+        "敏捷": "4",
+        "體質": "2",
+        "感知": "4",
+        "智力": "1",
+        "魅力": "2"
+      },
+      "力量": "0",
+      "敏捷": "4",
+      "體質": "2",
+      "感知": "4",
+      "智力": "1",
+      "魅力": "2",
+      "detail": "至高天之主阿帕的分身，被派下凡替神明衝信仰業績，一不小心掉進了後室。表面上是高冷、怕麻煩、很愛面子的雲端主管，嘴上一直抱怨眷屬難帶；其實很護短，什麼都看在眼裡。站在後排拉弓，把隊友一個一個冊封成眷屬。",
+      "characterSkills": "[[abilities:ed3751c298284e0b|協奏・致新世界]]\n[[combatSkills:6db7dcef54aa4acd|協奏]]\n[[combatSkills:3a3d96747c7d4a90|免洗眷屬章]]\n[[abilities:6c28fa27f0e44cd6|至高天第一勞模]]",
+      "initialItems": "[[items:3be3f8a6e5e443ef|阿帕牌・信仰催繳弓(阿帕專屬)]]\n[[items:e94526d761d44dcc|阿帕牌・摸魚天環(阿帕專屬)]]"
+    },
+    {
       "id": "4e40ca69939a4a87",
       "name": "露",
       "alias": "侍奉秩序之神的天使",
@@ -27786,29 +28763,6 @@
       "感知": "3",
       "智力": "3",
       "魅力": "3"
-    },
-    {
-      "id": "e74003f9d8404396",
-      "name": "阿帕",
-      "alias": "下凡衝業績的雲端主管",
-      "race": "特殊角色",
-      "stats": {
-        "力量": "0",
-        "敏捷": "4",
-        "體質": "2",
-        "感知": "4",
-        "智力": "1",
-        "魅力": "2"
-      },
-      "力量": "0",
-      "敏捷": "4",
-      "體質": "2",
-      "感知": "4",
-      "智力": "1",
-      "魅力": "2",
-      "detail": "至高天之主阿帕的分身，被派下凡替神明衝信仰業績，一不小心掉進了後室。表面上是高冷、怕麻煩、很愛面子的雲端主管，嘴上一直抱怨眷屬難帶；其實很護短，什麼都看在眼裡。站在後排拉弓，把隊友一個一個冊封成眷屬。",
-      "characterSkills": "[[abilities:ed3751c298284e0b|協奏・致新世界]]\n[[combatSkills:6db7dcef54aa4acd|協奏]]\n[[combatSkills:3a3d96747c7d4a90|免洗眷屬章]]\n[[abilities:6c28fa27f0e44cd6|至高天第一勞模]]",
-      "initialItems": "[[items:3be3f8a6e5e443ef|阿帕牌・信仰催繳弓(阿帕專屬)]]\n[[items:e94526d761d44dcc|阿帕牌・摸魚天環(阿帕專屬)]]"
     }
   ],
   "updates": [
@@ -27913,16 +28867,16 @@
       "id": "mxau008ziid00",
       "name": "虛弱",
       "effect": "戰鬥中傷害-1",
-      "detail": "吃了太多不會腐爛的麥子......身體好像比昨天輕了一點。",
+      "detail": "吃了太多不會腐爛的麥子……身體好像比昨天輕了一點。",
       "six0": -1,
-      "six1": -1,
-      "six2": 0,
+      "six1": 0,
+      "six2": -1,
       "six3": 0,
       "six4": 0,
       "six5": 0,
       "statusType": "負面",
       "worsening": "",
-      "treatment": "吃點真正的食物(罐頭、熱湯、皇家口糧)\n好好休息"
+      "treatment": "吃點真正的食物(罐頭、熱湯、皇家口糧)\n好好休息\n[[items:8d2c60886b124479|隨身調理包]]"
     },
     {
       "id": "mxavijevbj94s",
@@ -28198,13 +29152,13 @@
       "id": "5b23268d560b4",
       "name": "水疫",
       "statusType": "負面",
-      "detail": "碰到了髒水裡的細菌:發燒、全身無力、腦袋昏昏沉沉的。",
+      "detail": "碰到了髒水裡的細菌：發燒、全身無力、腦袋昏昏沉沉的。抗生素能治好——好好休息不會好。拖太久會變成重症水疫。",
       "effect": "",
       "treatment": "[[items:230f17b2988f4|抗生素]]",
       "worsening": "[[statuses:a7f2cc417c544|重症水疫]]",
       "six0": 0,
-      "six1": -1,
-      "six2": 0,
+      "six1": 0,
+      "six2": -1,
       "six3": 0,
       "six4": -1,
       "six5": 0
@@ -28213,15 +29167,15 @@
       "id": "a7f2cc417c544",
       "name": "重症水疫",
       "statusType": "負面",
-      "detail": "",
-      "effect": "",
+      "detail": "水疫拖太久了：皮膚底下一塊一塊地發黑，咳出來的東西帶著血。只有抗生素救得回來。",
+      "effect": "每走一步都可能失去體力。戰鬥中逃跑-2。",
       "treatment": "[[items:230f17b2988f4|抗生素]]",
       "worsening": "",
       "six0": 0,
       "six1": 0,
-      "six2": 0,
+      "six2": -3,
       "six3": 0,
-      "six4": 0,
+      "six4": -1,
       "six5": 0
     },
     {
@@ -29812,7 +30766,24 @@
       "triggerFloorIds": [
         "mxaehjoikpqff",
         "mxaehw9j5011i",
-        "mxbze80s7hxht"
+        "mxbze80s7hxht",
+        "mxbzjf2zpwts0",
+        "mxc00ulc4fxzm",
+        "mxc0e5nee5cel",
+        "mxav88ejqnp37",
+        "b30bd8f2dc0f41238ec65f40f589d1d3",
+        "ccf517f0a27b4ecab013929f42c24520",
+        "mxc0duj7pdz8h",
+        "mxc0jwhm8yz6m",
+        "mxc06t4tqmdo2",
+        "mxc03qzddz9il",
+        "mxb6kdlwbdn3d",
+        "mxb6kmlhdzmh6",
+        "mxb72ykapr4ky",
+        "mxbzh5p2b9me3",
+        "mxc0pjvtneee6",
+        "mxavanr5n1hlg",
+        "mxc041pdzddi8"
       ],
       "questIds": [],
       "detail": "前面的空氣裡，浮著一塊黑白的雜訊——像老電視收不到訊號的那種，沙沙沙地閃著，大概一扇門那麼大。\n靠近一點，聽得到另一邊有蟲在叫、有風吹過草地的聲音。",
@@ -32900,7 +33871,7 @@
       ],
       "triggerName": "",
       "questIds": [],
-      "detail": "霧裡出現了一座雲霄飛車的站台。一列車廂停在月台邊，安全桿打開著，好像在等你。\n軌道往上一直延伸進霧裡，看不見會通到哪裡。\n這座樂園只有這一個出口。車子會怎麼開、開到哪裡，好像要看坐在上面的人。\n已知一般搭乘選項可能抵達 Level 317「皇家花園」；未確認對應哪一個一般搭乘選項。\n一般搭乘選項另已知可能抵達 Level 187「艾薇的旅館」；具體選項待確認。\n一般搭乘選項另可能抵達 Level 52「綠野校園」，具體對應選項待確認。",
+      "detail": "霧裡出現了一座雲霄飛車的站台。一列車廂停在月台邊，安全桿打開著，好像在等你。\n軌道往上一直延伸進霧裡，看不見會通到哪裡。\n這座樂園只有這一個出口。車子會怎麼開、開到哪裡，好像要看坐在上面的人。\n已知一般搭乘選項可能抵達 Level 317「皇家花園」；未確認對應哪一個一般搭乘選項。\n一般搭乘選項另已知可能抵達 Level 187「艾薇的旅館」；具體選項待確認。\n一般搭乘選項另可能抵達 Level 52「綠野校園」，具體對應選項待確認。\n一般搭乘選項另可能抵達 Level 35「第零天」，具體對應選項待確認。",
       "options": [
         {
           "name": "選一個人坐第一排",
@@ -39556,11 +40527,12 @@
       "name": "披著毯子的角落",
       "eventType": "切層事件",
       "triggerFloorIds": [
-        "4336d502de624b94b1b4e17c7b2a3d0b"
+        "4336d502de624b94b1b4e17c7b2a3d0b",
+        "mxc051jazdve7"
       ],
       "triggerName": "",
       "questIds": [],
-      "detail": "",
+      "detail": "Level 35「第零天」：察覺提示指出離開後可能無法返回原處。",
       "options": [
         {
           "name": "掀開毯子，鑽進去",
@@ -40258,6 +41230,386 @@
               "text": "有可能進入該樓層；機率未知。",
               "items": "",
               "floors": "11",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "4f8b3b82caa04df3",
+      "name": "繞回來的路",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "36585e67c8974e4a"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "再走一圈，跟著路繞",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:49e15d5c67c84c96a1e0e9e148bc808e|雜亂的遺跡]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "253c4bba7eaf400f",
+      "name": "路的盡頭",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "36585e67c8974e4a"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "照著箭頭，往前跑",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:49e15d5c67c84c96a1e0e9e148bc808e|雜亂的遺跡]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "43c93185dfde49c5",
+      "name": "離開黑暗",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxc0pjvtneee6"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "推開霓虹玻璃門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:mxbznaxbc6hyo|最糟的命運]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "84426871557443d6",
+      "name": "發白的縫",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxbznaxbc6hyo"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "依序選擇「往上游」、「不要往下看，繼續游」、「穿過去」，經過三次成功的魅力檢定後，有可能切層。各次檢定難度、失敗結果及目的地機率待確認。",
+      "options": [
+        {
+          "name": "往上游",
+          "effect": "第一步；需依序完成三次成功的魅力檢定。",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "不要往下看，繼續游",
+          "effect": "第二步；需依序完成三次成功的魅力檢定。",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "穿過去",
+          "effect": "第三步；須依序選擇前兩項並完成三次成功的魅力檢定。",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "三次魅力檢定成功後可能進入。",
+              "items": "",
+              "floors": "[[floors:mxc0oywprsezh|慘無人道的惡作劇]]",
+              "quests": ""
+            },
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "三次魅力檢定成功後可能進入。",
+              "items": "",
+              "floors": "[[floors:mxaehjoikpqff|大廳]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "64e34f208b8847ac",
+      "name": "星星貼紙",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxc0e5nee5cel"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "跟著那個念頭，推開門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:mxbzjf2zpwts0|碎片化]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "37bff94b2a924ed1",
+      "name": "那個很小的聲音",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxbzjf2zpwts0"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "跟著它，醒過來",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能返回「你來的地方」（進入本層前的來源樓層）。",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "c8170b46399f49a1",
+      "name": "草原的邊緣",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxc051jazdve7"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "推開房子裡那扇門",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入；曾觀察到切層時損失理智，數值待確認。",
+              "items": "",
+              "floors": "[[floors:mxc00ulc4fxzm|玻璃之狂]]",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "走進那座機場",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:mxc05hjcn14hp|荒涼的航廈]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "20ae07b8682f4366",
+      "name": "有輻射標誌的鐵絲網",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxc051jazdve7"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "翻過鐵絲網",
+          "effect": "敏捷判定；曾觀察到判定失敗、損失體力後仍進入 Level 41。難度、體力損失數值及其他結果待確認。",
+          "checkAttr": "敏捷",
+          "requirement": {
+            "type": ""
+          },
+          "results": [],
+          "qte": false,
+          "outcomes": {
+            "失敗": {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "曾觀察到失敗、損失體力後仍切層，數值待確認。",
+              "items": "",
+              "floors": "[[floors:mxc06t4tqmdo2|無盡的貪婪]]",
+              "quests": ""
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "2e214482a5ef4e6e",
+      "name": "六〇年代的遊樂設施",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxc051jazdve7"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "坐進去轉一圈",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:mxc0der1ww55e|舊時光的永恆]]",
+              "quests": ""
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "id": "da0c7f0087cf46ad",
+      "name": "停車標誌",
+      "eventType": "切層事件",
+      "triggerFloorIds": [
+        "mxc051jazdve7"
+      ],
+      "triggerName": "",
+      "questIds": [],
+      "detail": "",
+      "options": [
+        {
+          "name": "繞到標誌的背後",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "有可能進入該樓層；機率未知。",
+              "items": "",
+              "floors": "[[floors:cd5cdf253670447aabeba4741fb496d4|西境]]",
               "quests": ""
             }
           ]
@@ -41979,7 +43331,7 @@
       "name": "半熟的吸血鬼",
       "abilityType": "其他能力",
       "inGame": false,
-      "effect": "剛成年的那一晚才變成吸血鬼，還不太會當：普通的食物吃不太飽，可是也不太會餓（飢餓、口渴下降得比較慢）。真的很想喝血的時候，會先眨著眼睛問一聲。",
+      "effect": "飢餓、口渴下降得比較慢。真的很想喝血的時候，會先問一聲。",
       "skillText": "[[combatSkills:272c2adb8dba4b4c|討一口血]]",
       "six0": 0,
       "six1": 0,
@@ -42505,6 +43857,314 @@
       "six5": 0,
       "effect": "每把武器可以多強化一次（最多4個），用膠帶修補武器多補4點耐久；開局多一卷膠帶。",
       "skillText": ""
+    },
+    {
+      "id": "e3bd201d555a4e16",
+      "name": "來自異世界的貓",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "先攻-2。危急的時候命中+2、防禦+2，還會冒出天馬行空的點子。",
+      "skillText": "[[combatSkills:0263c2a906e74bde|分你一半]]\n[[combatSkills:b57c536614c04d75|召喚風刃]]"
+    },
+    {
+      "id": "717b48e4722646e7",
+      "name": "海咪咪小隊",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "身邊總有一群奇怪的傢伙。",
+      "skillText": ""
+    },
+    {
+      "id": "fcf9f22bfb384ad3",
+      "name": "倒帶的傷口",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "戰鬥中每回合開始時，體力沒滿就回1，剩三分之一以下回2；流血兩回合就自己止住。戰鬥中可以「以傷換傷」。",
+      "skillText": "[[combatSkills:66a44fdcc5894524|以傷換傷]]"
+    },
+    {
+      "id": "b8433393e2bb4656",
+      "name": "愛找樂子的神",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 1,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "有她在，奇怪的事比較容易發生。開戰時不會被嚇住；一直砍同一個敵人，每打中一次，下一次傷害+1，換目標或沒打中就重算；雙持攻擊沒有懲罰。防禦-1。",
+      "skillText": "[[combatSkills:587c56d6cb3440c8|興致高昂]]"
+    },
+    {
+      "id": "c3a1b8fbaeb84c4a",
+      "name": "守護的誓言",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "身上的護具不會讓小霏變慢。戰鬥中可以「以盾為牆」，擋在最危險的隊友前面。",
+      "skillText": "[[combatSkills:6e0c8ac91b674e15|以盾為牆]]"
+    },
+    {
+      "id": "c973f9b68b2e41f7",
+      "name": "神蹟的印記",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "每一層一次，有人的理智要歸零時，印記會讓他留著1點。戰鬥中可以讓印記發出聖光。",
+      "skillText": "[[combatSkills:cf19e6bf3e604811|印記閃耀]]"
+    },
+    {
+      "id": "b534a5d81cf14410",
+      "name": "都市的節奏",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "事件裡失敗會出事的選項，他看得出來有風險，替全隊標在選項上；在城市一類的地方，還說得出失敗會怎樣。",
+      "skillText": "[[combatSkills:811641579f1b4917|預判動線]]"
+    },
+    {
+      "id": "dea4f1cad84c42fa",
+      "name": "獨居的自我調理",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "每一層一次，身上有休息就會好的狀態、或理智掉到三分之二以下時，替自己調理：治好一種那樣的狀態，沒有的話理智+2。",
+      "skillText": "[[combatSkills:7204ff259ac44c08|調息]]"
+    },
+    {
+      "id": "1371f440af2447cf",
+      "name": "九命",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "戰鬥外每一層一次，要倒下時會在最後一刻閃開，體力留1。",
+      "skillText": "[[combatSkills:39f57b1e19ec441a|看穿破綻]]"
+    },
+    {
+      "id": "1709d0ef9b7446f2",
+      "name": "未知的適應",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "活過危險就會適應，每一層一次，離開很危險的層再一次；每3點長出一種新的變化。",
+      "skillText": "[[combatSkills:b11588b66c1f407c|抓準空檔]]"
+    },
+    {
+      "id": "54c1b2edb2144cc7",
+      "name": "星空的祝福",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "摔倒也摔對地方：事件裡自己的敏捷檢定擲出1、2都是大失敗；每一層第一次大失敗，會剛好摔對地方，變成成功。",
+      "skillText": "[[combatSkills:a537cce45dab4a6d|星屑]]"
+    },
+    {
+      "id": "af660d389da54530",
+      "name": "觀星者",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "交給我想辦法：每一層一次，隊友在事件裡的檢定沒過，改由他擲智力，過了就算過。",
+      "skillText": "[[combatSkills:939fb9d0c79740e5|星座推演]]\n[[combatSkills:9876af6a74b64eac|問星]]"
+    },
+    {
+      "id": "fc6948a619c64f1f",
+      "name": "行走的後室百科",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "只有你看得到每一層的名字；岔路通到哪裡，你比誰都容易察覺。",
+      "skillText": "[[combatSkills:e56a2250e3a74fc6|熟知習性的撤離]]"
+    },
+    {
+      "id": "46f883edcda34130",
+      "name": "習以為常",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "可怕的東西對你很平常：一次掉的理智，最多是現在理智的一半。隊友倒下或迷失，你反而心情很好：理智+智力÷2。",
+      "skillText": "[[combatSkills:9366249fb3c84ac6|戰術性鞭屍]]\n[[combatSkills:889cbb8bf9364e8a|按音效]]"
+    },
+    {
+      "id": "19e627adfa704403",
+      "name": "燎原",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 1,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "用焱的巨劍打中時，多1點火焰傷害。",
+      "skillText": "[[combatSkills:2af13c3ff898480e|焚鋒]]"
+    },
+    {
+      "id": "4d47cdd263f94a76",
+      "name": "守火人",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "隊友打中被你點燃的敵人，那一下多1點傷害。蒼空在隊上、還站著時，你點的火多燒一回合，火垣擋下時出手的那一隻再受1D6。",
+      "skillText": "[[combatSkills:ada635cbddc84af8|火垣]]"
+    },
+    {
+      "id": "aed184f1600e4d36",
+      "name": "大家一起和平地玩耍吧！",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "每一層一次，隊友要迷失時擲智力把他拉回來，理智回到上限的四分之一。隊友每迷失一次，自己這一局的理智上限-1。",
+      "skillText": "[[combatSkills:a6b2eae781c64595|上帝不擲骰子]]"
+    },
+    {
+      "id": "343057228acb4c22",
+      "name": "安眠藥精",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 1,
+      "effect": "睡著就沒有防備：你站著的時候，全隊打睡著的敵人命中+2。",
+      "skillText": "[[combatSkills:f00414d51f994239|安安你好一起窩窩嗎]]"
+    },
+    {
+      "id": "cb28518a639b4ace",
+      "name": "上善若水",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 0,
+      "six4": 1,
+      "six5": 0,
+      "effect": "能用水把敵人困住。",
+      "skillText": "[[combatSkills:34366da267e24e6f|水牢]]"
+    },
+    {
+      "id": "d2ec5448678f46a9",
+      "name": "嘗百草",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 0,
+      "six3": 1,
+      "six4": 0,
+      "six5": 0,
+      "effect": "每打贏一場就擲感知採藥材，大成功採兩份。休息時用2份藥材調一瓶藥，最多兩瓶。",
+      "skillText": "[[combatSkills:9161684a8c2342ba|臨場調配]]"
+    },
+    {
+      "id": "507a782ad93840d1",
+      "name": "製冷",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 1,
+      "six2": 0,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "有水或下雨的地方，他鋪的冰面多撐2輪；乾燥的地方，每場可以先倒一瓶瓶裝水，一樣算夠冷。很熱的地方融得快一倍。",
+      "skillText": "[[combatSkills:7a5b168f23f2410e|冰面滑行]]"
+    },
+    {
+      "id": "ded1896a436a4b96",
+      "name": "怕熱的貓",
+      "abilityType": "其他能力",
+      "inGame": false,
+      "six0": 0,
+      "six1": 0,
+      "six2": 1,
+      "six3": 0,
+      "six4": 0,
+      "six5": 0,
+      "effect": "冰面在的時候，敵人每次攻擊有一成機會滑倒落空，全隊逃跑+1。休息時，一個隊友會靠著他睡，理智+1。很熱的地方沒帶著雪糕，敏捷-1。",
+      "skillText": "[[combatSkills:2f402e13b56d40fc|溜之大吉]]"
     }
   ],
   "combatSkills": [
@@ -43492,13 +45152,16 @@
     {
       "id": "dedd15e0a6c6425b",
       "name": "尖牙",
-      "effect": "撲上去咬一口（用敏捷命中，手上拿著什麼都可以）：1d6穿刺傷害（每升一級+1），咬中的敵人開始流血；牠每流一次血，紅豆回1點體力（每場3次）。",
-      "internalCode": "紅豆的尖牙"
+      "effect": "撲上去咬一口，用敏捷命中：1D6穿刺傷害，咬中的敵人開始流血；牠每流一次血，紅豆回1點體力。（每場3次）",
+      "internalCode": "紅豆的尖牙",
+      "damageTypes": [
+        "穿刺"
+      ]
     },
     {
       "id": "272c2adb8dba4b4c",
       "name": "討一口血",
-      "effect": "問一個還站著、沒有[[statuses:mxaludjnxxncl|貧血]]的隊友能不能喝一口，對方要按「給他喝」才算。答應了：對方[[statuses:mxaludjnxxncl|貧血]]，紅豆體力+1d6+2，接下來三次自己的行動命中+3、傷害+3（再喝一次重新算）；不答應、或一直沒回答，這一次行動就浪費了。",
+      "effect": "問一個還站著的隊友能不能喝一口，對方答應才算：他[[statuses:mxaludjnxxncl|貧血]]，紅豆體力+1D6+2，接下來三次行動命中、傷害各+3。不答應的話，這一次行動就浪費了。",
       "internalCode": "紅豆的討一口血"
     },
     {
@@ -43655,6 +45318,158 @@
       "id": "8eb2032abd804a0d",
       "name": "迴旋重劈",
       "effect": "用全身的力氣轉一整圈：對每一個敵人各揮一次攻擊（命中-1、傷害+2）。每打一下都會磨損，再多消耗3耐久，而且露出破綻（防禦-2）。"
+    },
+    {
+      "id": "0263c2a906e74bde",
+      "name": "分你一半",
+      "effect": "把點心掰一半分出去：體力+2+感知÷3、理智+1，也吃飽一點；分給隊友的話，自己吃另一半。（每場一次）"
+    },
+    {
+      "id": "b57c536614c04d75",
+      "name": "召喚風刃",
+      "effect": "空著的手聚起一陣風，化成匕首：1D4揮砍、用感知，撐三個自己的回合。理智-1。",
+      "damageTypes": [
+        "揮砍"
+      ]
+    },
+    {
+      "id": "66a44fdcc5894524",
+      "name": "以傷換傷",
+      "effect": "直接犧牲現在體力的一半：犧牲多少，這一擊的傷害就多兩倍，而且無視2點防禦。（每場一次）"
+    },
+    {
+      "id": "587c56d6cb3440c8",
+      "name": "興致高昂",
+      "effect": "用主手的武器連續攻擊兩次。這一次打倒了敵人，就馬上再動一個回合，而且興致高昂又可以再用。（每場一次）"
+    },
+    {
+      "id": "19c79822fff44219",
+      "name": "連刺",
+      "effect": "對同一個目標快速刺兩下，每下命中-2。"
+    },
+    {
+      "id": "f60ddda780a14f05",
+      "name": "丟出史萊姆",
+      "effect": "把瓶子裡的史萊姆丟到敵人身上：不用擲骰，牠接下來兩次行動命中-2。戰鬥結束後，史萊姆會自己爬回瓶子裡。（每場一次）"
+    },
+    {
+      "id": "6e0c8ac91b674e15",
+      "name": "以盾為牆",
+      "effect": "擋在體力最危險的隊友前面：到你的下一次行動之前，打那個人的攻擊都改打你；手上拿著盾的話，受到的傷害-（1+體質÷3）。"
+    },
+    {
+      "id": "cf19e6bf3e604811",
+      "name": "印記閃耀",
+      "effect": "身上的印記發出聖光：怕光的敵人被照得錯過下一次行動，其他敵人下一次行動命中-（1+智力÷3）；隊友理智+1。（每場一次）"
+    },
+    {
+      "id": "8892b20d63b94afb",
+      "name": "念誦經文",
+      "effect": ""
+    },
+    {
+      "id": "811641579f1b4917",
+      "name": "預判動線",
+      "effect": "盯住一隻敵人：到你的下一次行動之前，牠的下一次攻擊命中減少2+感知÷2；那一下沒打中的話，你馬上還手一下，命中+2、傷害+感知÷2。（每場2次）"
+    },
+    {
+      "id": "7204ff259ac44c08",
+      "name": "調息",
+      "effect": "退半步，把呼吸和心跳拉回來：理智+1D4+智力÷2，自己身上的出血或中毒處理掉一種，下一次行動命中+2。（每場2次）"
+    },
+    {
+      "id": "39f57b1e19ec441a",
+      "name": "看穿破綻",
+      "effect": "擲感知。成功：到你下一次行動前，全隊打牠擲出19也算大成功，檢定大成功的話18也算；你下一次打牠命中+2。（每場2次）"
+    },
+    {
+      "id": "b11588b66c1f407c",
+      "name": "抓準空檔",
+      "effect": "到你下一次行動前防禦+（2+敏捷÷3）；沒打中你的敵人會被你用爪子還手，隊友下一次打牠命中+2。（每場2次）"
+    },
+    {
+      "id": "a537cce45dab4a6d",
+      "name": "星屑",
+      "effect": "手上要拿著塑膠星星劍。擲智力攻擊一隻敵人：打中1D4+智力÷2星光傷害，還會有一顆星星落下來，砸中另一隻隨機的敵人1D4。",
+      "damageTypes": [
+        "星光"
+      ]
+    },
+    {
+      "id": "939fb9d0c79740e5",
+      "name": "星座推演",
+      "effect": "擲智力。成功：到你的下一次行動開始，敵人打隊上任何人都擲兩次取低的；要過檢定的招式，大家擲兩次取高的。每場一次。"
+    },
+    {
+      "id": "9876af6a74b64eac",
+      "name": "問星",
+      "effect": "擲1D20，到你的下一次行動結束：單數，隊上擲出單數又打中的攻擊多1D4星光；雙數，敵人擲出雙數打中隊上的人，傷害-2。10以上加倍；擲出1摔一跤，20兩種都有。每場一次。",
+      "damageTypes": [
+        "星光"
+      ]
+    },
+    {
+      "id": "e56a2250e3a74fc6",
+      "name": "熟知習性的撤離",
+      "effect": "你知道這種東西的習性：自己逃跑，檢定多+感知÷2。每場一次。"
+    },
+    {
+      "id": "9366249fb3c84ac6",
+      "name": "戰術性鞭屍",
+      "effect": "把一個倒下或迷失的隊友拉回來，體力或理智回智力÷2。到你的下一次行動開始，敵人都衝著他，打他命中+2。每一層一次。"
+    },
+    {
+      "id": "889cbb8bf9364e8a",
+      "name": "按音效",
+      "effect": "隨機按到一種：罐頭笑聲，全隊理智+（1+智力÷4）；驚呼，選的那一隻下一次攻擊命中-（1+智力÷3）；倒數，到你的下一次行動開始，全隊下一下攻擊傷害+智力÷3。（每場2次）"
+    },
+    {
+      "id": "101d0e1966054f51",
+      "name": "援神啟動！",
+      "effect": ""
+    },
+    {
+      "id": "2af13c3ff898480e",
+      "name": "焚鋒",
+      "effect": "要拿著焱的巨劍。巨劍劈下：打中的受巨劍傷害+1D6火焰，火再沿著地面燒到其他每一隻敵人，各1D4火焰。每場一次。",
+      "damageTypes": [
+        "火焰"
+      ]
+    },
+    {
+      "id": "ada635cbddc84af8",
+      "name": "火垣",
+      "effect": "選一個隊友或自己：到你的下一次行動開始，打中他的第一下傷害減半，出手的那一隻燒起來。每場兩次。"
+    },
+    {
+      "id": "a6b2eae781c64595",
+      "name": "上帝不擲骰子",
+      "effect": "到你下一次行動開始：全隊擲出1只算普通的失敗，擲出20的人理智+1。每場一次。"
+    },
+    {
+      "id": "f00414d51f994239",
+      "name": "安安你好一起窩窩嗎",
+      "effect": "擲魅力：成功的話牠睡著，錯過下一次行動，被打中就醒；大成功再多一隻一起睡。每場一次。"
+    },
+    {
+      "id": "34366da267e24e6f",
+      "name": "水牢",
+      "effect": "手上要拿著潮汐法杖。擲智力困住一隻敵人：牠的下一次攻擊命中-（2+智力÷3）、傷害-（1+智力÷3），這場全身濕透，受到的雷擊傷害×1.5。（每場2次）"
+    },
+    {
+      "id": "9161684a8c2342ba",
+      "name": "臨場調配",
+      "effect": "用1份藥材，讓一個隊友當場喝下：補他比較缺的那一樣，體力1D4+智力÷2，或理智1D4。（每場2次）"
+    },
+    {
+      "id": "7a5b168f23f2410e",
+      "name": "冰面滑行",
+      "effect": "沒有冰面就先鋪一片（2輪），再溜過去打兩隻不同的敵人各一下；冰面本來就在的話打三隻。到你的下一次行動，敵人打你命中-2。每場兩次。"
+    },
+    {
+      "id": "2f402e13b56d40fc",
+      "name": "溜之大吉",
+      "effect": "鋪一大片冰面（3輪），自己馬上試著逃跑一次；到下一輪輪到你為止，全隊逃跑+5。每場一次。"
     }
   ],
   "characterSkills": [
@@ -45271,6 +47086,78 @@
       "type": "items",
       "name": "急救腰包",
       "source": "已確認為腰部裝備；背包內三個醫療用品不佔空位。取得來源、價格及醫療用品的適用範圍待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "items",
+      "name": "公會的見習徽章",
+      "source": "小羅自帶角色專屬道具，確認分類為道具；具體效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "來自異世界的貓",
+      "source": "危急時命中+2、防禦+2；具體觸發條件未顯示。",
+      "status": "待確認"
+    },
+    {
+      "type": "items",
+      "name": "破舊的經書",
+      "source": "小霏自帶角色專屬物品；理智上限+2、技能念誦經文。分類及裝備部位待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "combatSkills",
+      "name": "念誦經文",
+      "source": "小霏自帶道具破舊的經書所提供的技能；具體效果及使用次數待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "未知的適應",
+      "source": "卡卡能力；每3點長出新的變化，各種變化的具體效果待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "combatSkills",
+      "name": "援神啟動！",
+      "source": "天玄自帶武器嶄新的筆電技能，具體效果與使用次數待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "發白的縫",
+      "source": "The Worst Fate 最糟的命運；已確認依序三次魅力檢定成功後可能抵達 Level 398 或 0。每次難度、失敗結果及目的地機率待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "草原的邊緣",
+      "source": "Level 35；前往 Level 13 曾觀察到理智損失，數值待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "gameEvents",
+      "name": "有輻射標誌的鐵絲網",
+      "source": "Level 35；敏捷判定難度、失敗體力損失數值、其他檢定結果及切層機率待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "abilities",
+      "name": "半熟的吸血鬼",
+      "source": "紅豆；舊資料另記普通食物吃不太飽，最新技能介紹未提及，是否仍生效待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "combatSkills",
+      "name": "尖牙",
+      "source": "紅豆；舊資料另記手上拿著什麼都可以、每升一級傷害+1，最新技能介紹未提及，是否仍生效待確認。",
+      "status": "待確認"
+    },
+    {
+      "type": "combatSkills",
+      "name": "討一口血",
+      "source": "紅豆；舊資料另記隊友不能已有貧血、需按「給他喝」、再喝一次重新計算增益、一直未回答也浪費行動，最新技能介紹未提及這些細節，是否仍生效待確認。",
       "status": "待確認"
     }
   ],
