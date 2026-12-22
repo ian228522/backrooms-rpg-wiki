@@ -134,9 +134,9 @@
         {
           "code": "109",
           "name": "噪音污染",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         },
         {
           "code": "13",
@@ -748,6 +748,13 @@
           "event": "不該在這裡的車",
           "eventId": "4ce94b1683b44501",
           "detail": "坐進去看看"
+        },
+        {
+          "code": "109",
+          "name": "噪音污染",
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         }
       ],
       "entrances": [
@@ -1434,9 +1441,9 @@
         {
           "code": "37.2",
           "name": "陽光泳池",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "離開陽光",
+          "eventId": "680fbe31757a4a9a",
+          "detail": "走進暗暗的開口"
         },
         {
           "code": "37.6",
@@ -1605,6 +1612,13 @@
           "event": "待太久了",
           "eventId": "bf8baac979a8412a",
           "detail": "讓自己睡著"
+        },
+        {
+          "code": "37.2",
+          "name": "陽光泳池",
+          "event": "離開陽光",
+          "eventId": "680fbe31757a4a9a",
+          "detail": "臨走前，跟獨角獸道別"
         }
       ],
       "endingIds": []
@@ -2524,6 +2538,13 @@
           "event": "薰衣草色的畫",
           "eventId": "550bc638ec324800",
           "detail": "伸手摸畫"
+        },
+        {
+          "code": "109",
+          "name": "噪音污染",
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         }
       ],
       "entrances": [
@@ -3187,9 +3208,9 @@
         {
           "code": "109",
           "name": "噪音污染",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         },
         {
           "code": "14.2",
@@ -5408,6 +5429,13 @@
           "event": "很遠的歌聲",
           "eventId": "2f86796745274",
           "detail": "循著歌聲找過去"
+        },
+        {
+          "code": "109",
+          "name": "噪音污染",
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         }
       ],
       "entrances": [
@@ -6103,6 +6131,13 @@
           "event": "門",
           "eventId": "",
           "detail": "很會看的人，找出最真的那一扇（感知檢定）"
+        },
+        {
+          "code": "37.2",
+          "name": "陽光泳池",
+          "event": "離開陽光",
+          "eventId": "680fbe31757a4a9a",
+          "detail": "爬上天花板的梯子"
         }
       ],
       "endingIds": [
@@ -9009,9 +9044,9 @@
         {
           "code": "37",
           "name": "崇高",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "離開陽光",
+          "eventId": "680fbe31757a4a9a",
+          "detail": "走進暗暗的開口"
         },
         {
           "code": "11",
@@ -9019,6 +9054,20 @@
           "event": "天花板的梯子",
           "eventId": "",
           "detail": "爬上去推開（力量判定）"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
+          "event": "離開陽光",
+          "eventId": "680fbe31757a4a9a",
+          "detail": "爬上天花板的梯子"
+        },
+        {
+          "code": "37",
+          "name": "崇高",
+          "event": "離開陽光",
+          "eventId": "680fbe31757a4a9a",
+          "detail": "臨走前，跟獨角獸道別"
         }
       ],
       "entrances": [
@@ -9935,9 +9984,9 @@
         {
           "code": "0",
           "name": "大廳",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         },
         {
           "code": "2",
@@ -9949,9 +9998,9 @@
         {
           "code": "4",
           "name": "廢棄辦公室",
-          "event": "",
-          "eventId": "",
-          "detail": ""
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
         },
         {
           "code": "11",
@@ -9963,6 +10012,27 @@
         {
           "code": "188",
           "name": "窗之中庭",
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
+        },
+        {
+          "code": "1",
+          "name": "停車區",
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
+        },
+        {
+          "code": "5",
+          "name": "恐怖旅館",
+          "event": "一直在震的門",
+          "eventId": "f38e217feae94b14",
+          "detail": "打開門"
+        },
+        {
+          "code": "11",
+          "name": "水泥叢林",
           "event": "一直在震的門",
           "eventId": "f38e217feae94b14",
           "detail": "打開門"
@@ -21819,7 +21889,9 @@
       "id": "135b968dea4e4079",
       "name": "染黑的 M.E.G. 記錄器",
       "sellPrice": 8,
-      "kind": "道具"
+      "kind": "道具",
+      "price": 40,
+      "detail": "印著 M.E.G. 標誌的調查記錄器，整台都是黑的。不管放在哪裡，底下都會慢慢染出一圈黑。"
     },
     {
       "id": "2d7012591be84585",
@@ -26809,7 +26881,7 @@
       "name": "褪鱗盾",
       "kind": "武器",
       "characterExclusive": true,
-      "character": "綽悠",
+      "character": "絳悠",
       "characterIds": [
         "a4c78b9fa6af459a"
       ],
@@ -26833,7 +26905,7 @@
       "name": "金紋墜",
       "kind": "裝備",
       "characterExclusive": true,
-      "character": "綽悠",
+      "character": "絳悠",
       "characterIds": [
         "a4c78b9fa6af459a"
       ],
@@ -29125,6 +29197,19 @@
       "kind": "",
       "source": "Level 913「手搖車」事件幫受傷的人包紮後取得",
       "detail": "效果及類型待確認。"
+    },
+    {
+      "id": "0850b777b09b4be1",
+      "name": "裝著藍天倒影的瓶子",
+      "kind": "裝備",
+      "slot": "飾品",
+      "combatSanityReduction": 1,
+      "sanityMax": 4,
+      "statusImmune": true,
+      "immuneStatuses": "失落",
+      "characterExclusive": false,
+      "effect": "更容易察覺線索；開戰的恐懼檢定+2。",
+      "detail": "在一片黑色天空底下的池塘裡裝的水。瓶子裡的水，一直倒映著一小片藍天和白雲——不管拿到哪裡都一樣。每次拿出來看，心情都會好一點。"
     }
   ],
   "monsters": [
@@ -36426,7 +36511,7 @@
     },
     {
       "id": "a4c78b9fa6af459a",
-      "name": "綽悠",
+      "name": "絳悠",
       "alias": "偷學煉金的紋龍",
       "race": "龍",
       "stats": {
@@ -37648,6 +37733,12 @@
       "name": "12/19",
       "date": "12/19",
       "detail": "[[floors:mxbzm9ng0ouze|Level !]] 重做，可在進入時選擇正常的一條一條路走，或是全程QTE（多人則由房主決定）\n部分過場動畫再次重做，增加精細版的過場動畫選項\n增加背包整理、收藏櫃整理功能\n徽章介面優化\n介面調整\nbug修正"
+    },
+    {
+      "id": "4c65f025301542b9",
+      "name": "12/22",
+      "date": "12/22",
+      "detail": "新增三名角色\n[[characters:25e10eb6975f493a|瀾淵]]、[[characters:5af7db737ad14f6d|阿緋]]、[[characters:41a8ac1f6d244c0a|汛夜]]\n更多精緻背景\n更多精緻過場\n背包堆疊問題修復\n音樂問題修復\n部分 BUG 修復\nSteam 版本更新\n\n【Steam 版本差異】\n目前由於部分贊助者不希望自己的角色於 Steam 上架，因此 Steam 版本未收錄以下角色：\n【人類】赫曼特\n【犬與狼】御影\n【狐狸】阿七、洪洪\n【貓】小櫻與鳳凰、神話、千雪\n【龍】天雀、蘭龍龍、十龍\n【兔】拉菲\n【羊】比安卡\n\nSteam 版本額外支援 IP 連線及邀請 Steam 好友。除上述角色收錄差異及連線功能外，其餘與網頁版相同。"
     }
   ],
   "events": [],
@@ -51774,11 +51865,16 @@
       "name": "一直在震的門",
       "eventType": "切層事件",
       "triggerFloorIds": [
-        "mxav88ejqnp37"
+        "mxav88ejqnp37",
+        "mxaehjoikpqff",
+        "mxaehw9j5011i",
+        "mxb72ykapr4ky",
+        "mxb6l5b0haqmh",
+        "mxbzh5p2b9me3"
       ],
       "triggerName": "",
       "questIds": [],
-      "detail": "",
+      "detail": "有一扇門一直在震。門板咚、咚、咚地抖，門縫裡漏出好大好大的音樂——鼓、吉他、尖叫，全部混在一起，大得連地板都在晃。把手摸起來麻麻的。",
       "options": [
         {
           "name": "打開門",
@@ -51799,6 +51895,24 @@
               "quests": ""
             }
           ]
+        },
+        {
+          "name": "把耳朵貼上去聽",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "離開",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
         }
       ],
       "uniqueIds": [],
@@ -53095,7 +53209,18 @@
             "type": "角色專屬",
             "value": "[[characters:mxb52qg2debaj|諾亞]]"
           },
-          "results": []
+          "results": [
+            {
+              "tags": [
+                "獲得資源"
+              ],
+              "stats": {},
+              "text": "接下委託：[[quests:8d81fef9d46b4d60|給下一個讀者]]（★★★☆☆）；完成 Level 1 階段，委託進度 1/3。",
+              "items": "",
+              "floors": "",
+              "quests": "[[quests:8d81fef9d46b4d60|給下一個讀者]]"
+            }
+          ]
         },
         {
           "name": "不要碰別人的車",
@@ -58894,6 +59019,288 @@
         "任務事件",
         "安頓事件"
       ]
+    },
+    {
+      "id": "bf7c26c7456345de",
+      "name": "十字鎬的門",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "questIds": [],
+      "uniqueIds": [],
+      "endingIds": [],
+      "options": [
+        {
+          "name": "推開",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "不要",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "無事發生"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "detail": "停車場的角落有一扇鐵門，門上用黑色的油漆畫著一把十字鎬。門縫裡飄出煤灰的味道，還有發電機轟轟的聲音。",
+      "triggerName": ""
+    },
+    {
+      "id": "d6a3548becb440c5",
+      "name": "柱子裡的金屬",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxaehw9j5011i"
+      ],
+      "questIds": [],
+      "uniqueIds": [],
+      "endingIds": [],
+      "options": [
+        {
+          "name": "把它撬出來",
+          "effect": "",
+          "checkAttr": "力量",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [
+                "獲得資源"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "[[items:mxax3yuapgmmd|特里普斯合金]] ×2",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "看準裂縫最鬆的地方，一點一點敲",
+          "effect": "",
+          "checkAttr": "感知",
+          "requirement": {
+            "type": ""
+          },
+          "outcomes": {
+            "大成功": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "成功": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "失敗": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            },
+            "大失敗": {
+              "tags": [],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "",
+              "quests": ""
+            }
+          }
+        },
+        {
+          "name": "不要碰它",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ],
+      "detail": "一根水泥柱裂開了一道縫，縫裡露出一截銀灰色的金屬，摸起來冰冰的，很輕——跟車身一樣的那種金屬。",
+      "triggerName": "走向堆著木箱的地方"
+    },
+    {
+      "id": "680fbe31757a4a9a",
+      "name": "離開陽光",
+      "eventType": "岔路選擇事件",
+      "triggerFloorIds": [
+        "mxc05z284i2xn"
+      ],
+      "questIds": [],
+      "uniqueIds": [],
+      "endingIds": [],
+      "options": [
+        {
+          "name": "走進暗暗的開口",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "[[floors:mxb6ixf4vmpyv|崇高]]",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "爬上天花板的梯子",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "[[floors:mxbzh5p2b9me3|水泥叢林]]",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "踩上那塊搖晃的磁磚",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        },
+        {
+          "name": "臨走前，跟獨角獸道別",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "切層"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "",
+              "floors": "[[floors:mxb6ixf4vmpyv|崇高]]",
+              "quests": ""
+            }
+          ]
+        },
+        {
+          "name": "先不走，再多探索幾步",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": []
+        }
+      ],
+      "detail": "該走了。這裡太美了，美到再待下去，就不想走了。牆上有一個暗暗的開口，通往一般的泳池走廊；一間房間的天花板上垂下一道鐵梯；角落有一塊一直在微微搖晃的磁磚。牆的另一邊，有一間房間透著橘色的光——那個光，看起來不太對。",
+      "triggerName": ""
+    },
+    {
+      "id": "02f162054a454a46",
+      "name": "停在麥田裡的收割機",
+      "eventType": "普通事件",
+      "triggerFloorIds": [
+        "mxbzyxlo56q7k"
+      ],
+      "questIds": [],
+      "uniqueIds": [],
+      "endingIds": [],
+      "options": [
+        {
+          "name": "翻一翻駕駛座",
+          "effect": "",
+          "checkAttr": "",
+          "requirement": {
+            "type": ""
+          },
+          "results": [
+            {
+              "tags": [
+                "獲得資源"
+              ],
+              "stats": {},
+              "text": "",
+              "items": "[[items:mxallua2s1vtf|瓶裝水]] ×1",
+              "floors": "",
+              "quests": ""
+            }
+          ]
+        }
+      ],
+      "detail": "麥田中間停著一台綠色的收割機，比一間房子還高。割台上卡滿了麥稈，駕駛座的門開著，鑰匙還插在上面。輪胎旁邊已經長出了新的麥子。它停在這裡很久了。",
+      "triggerName": "往麥田中間那台綠色的大機器走"
     }
   ],
   "abilities": [
@@ -65858,7 +66265,7 @@
       "skillType": "主動",
       "cooldown": "每層一次",
       "effect": "戰鬥外每一層一次，把背包裡一樣東西煉掉，替一把武器或盾補4+智力點耐久。",
-      "owners": "綽悠"
+      "owners": "絳悠"
     },
     {
       "id": "0c1d158fef714cb5",
