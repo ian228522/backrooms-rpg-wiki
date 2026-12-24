@@ -22,17 +22,20 @@ button,input,textarea,select{font:inherit}button{cursor:pointer;border:1px solid
 .floor-route-grid{grid-column:1/-1;display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:12px;align-items:start;min-width:0}.floor-route-panel{min-width:0;overflow-wrap:anywhere}.floor-route-panel .search{min-width:0;width:100%;margin-bottom:8px}#refPreview .floor-route-grid{grid-template-columns:minmax(0,1fr)}@media(max-width:700px){.floor-route-grid{grid-template-columns:minmax(0,1fr)}}
 
 .update-detail{margin:1em 0 0;min-width:0}.update-line{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.6;min-height:1.6em}.update-toggle{margin-top:12px;min-height:36px}
+
+/* Public navigation and grouped index rows */
+.brand-home{background:transparent;border:0;padding:4px 0;cursor:pointer}.shortcut-bar{display:flex;align-items:center;gap:4px;flex:1 1 260px;flex-wrap:wrap;min-width:80px;min-height:38px}.shortcut-item{display:inline-flex;align-items:center;gap:2px}.shortcut-remove{padding:4px 8px;color:#ffd1d1;border-color:var(--danger)}.shortcut-tools{position:relative;flex:none}.nav-dropdown{position:absolute;background:var(--panel);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);padding:10px;max-height:min(70vh,calc(100dvh - var(--public-header-height,70px) - 30px));overflow:auto;overscroll-behavior:contain;z-index:35}.shortcut-dropdown{right:0;top:calc(100% + 6px);width:min(350px,calc(100vw - 30px))}.shortcut-menu-head{display:flex;align-items:center;justify-content:space-between;margin:5px 0 8px}.shortcut-add-list{display:flex;gap:6px;flex-wrap:wrap;margin-bottom:12px}.shortcut-add-list button{font-size:13px}.public-shell{display:flex;align-items:flex-start;max-width:1560px;margin:auto;min-width:0}.public-shell>.wrap{flex:1;min-width:0;width:100%;margin:0 auto}.index-rail{position:sticky;top:calc(var(--public-header-height,70px) + 12px);padding:16px 0 0 12px;flex:none;z-index:19}.index-toggle{background:var(--panel);border:1px solid var(--line);white-space:nowrap}.index-dropdown{left:12px;top:calc(100% + 6px);width:min(235px,calc(100vw - 30px));display:flex;flex-direction:column;gap:3px}.index-dropdown button{text-align:left;white-space:normal}.home-groups{display:grid;gap:14px}.home-row{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px}.home-row .homecard{min-width:0;overflow-wrap:anywhere}.home-row .homecard strong{line-height:1.3}
+.character-ability-group{padding:12px 14px;margin:10px 0;border:1px solid var(--line);border-radius:10px;background:var(--panel2);min-width:0}.character-ability-group h4{margin:0 0 8px;color:var(--accent)}.skill-name{font-weight:650;font-size:15px;overflow-wrap:anywhere}.ability-name{font-size:17px}.skill-effect{white-space:pre-wrap;overflow-wrap:anywhere;line-height:1.65;margin-top:5px}.skill-stat{color:var(--accent2);margin-top:4px;white-space:pre-wrap}.character-combat-group{border-left:2px solid var(--line);margin:10px 0 0 8px;padding-left:14px}.character-skill-row{padding:8px 0}.character-skill-row+.character-skill-row{border-top:1px solid var(--line)}
+@media(max-width:950px){.home-row{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:700px){.public-shell{display:block}.index-rail{position:relative;top:auto;padding:8px 15px 0}.index-dropdown{left:15px}.public-shell>.wrap{padding:15px}.shortcut-bar{flex-basis:100%;order:3;min-height:32px}.shortcut-tools{margin-left:auto}.topbar .brand-home{width:auto;font-size:13px}.shortcut-dropdown{position:fixed;top:var(--public-header-height,110px);right:10px}.home-row{gap:8px}.home-row .homecard{min-height:95px;padding:12px}.home-row .homecard strong{font-size:15px}.character-ability-group{padding:10px}.character-combat-group{padding-left:9px;margin-left:3px}}@media(max-width:350px){.home-row{grid-template-columns:1fr}}
 </style></head>
 <body>
-<header class="topbar">
- <div class="brand">▣ BACKROOMS RPG</div>
- <button class="navbtn active" data-page="home">⌂ HOME</button>
- <button class="navbtn" id="indexMenu">索引 ▾</button>
- <button class="navbtn" data-page="characters">角色介紹</button>
- <button class="navbtn" data-page="updates">遊戲更新</button>
- <div class="navspacer"></div><span class="hint">網頁版 v2.0.14</span>
+<header class="topbar" id="publicHeader">
+ <button type="button" class="brand brand-home" onclick="nav('home')" aria-label="返回首頁">▣ BACKROOMS RPG</button>
+ <div id="shortcutBar" class="shortcut-bar" aria-label="快捷工具列"></div>
+ <div class="shortcut-tools"><button type="button" id="shortcutManage" class="navbtn" aria-label="管理快捷項目" aria-expanded="false" onclick="toggleShortcutMenu()">＋ 管理快捷</button><div id="shortcutMenu" class="nav-dropdown shortcut-dropdown" hidden></div></div>
+ <span class="hint">網頁版 v2.0.15</span>
 </header><div id="globalPublicStatus"><span id="globalStatusText" role="status" aria-live="polite"></span><button onclick="loadPublic()">重新讀取資料</button></div>
-<main class="wrap" id="app"></main>
+<div class="public-shell"><aside id="indexRail" class="index-rail"><button type="button" class="navbtn index-toggle" id="indexMenu" aria-expanded="false" aria-controls="indexDropdown" onclick="toggleIndex()">索引 ▾</button><nav class="nav-dropdown index-dropdown" id="indexDropdown" aria-label="完整索引" hidden></nav></aside><main class="wrap" id="app"></main></div>
 <div class="modalback" id="modalback"><section class="modal"><div class="modalhead"><h2 id="modalTitle">新增資料</h2><button id="closeModal">✕</button></div><div id="modalBody"></div><div class="modalactions"><button id="cancelModal">取消</button><button class="primary" id="saveModal">儲存</button></div></section></div>
 <script>
 const sections={
@@ -49,11 +52,41 @@ function persist(){return; localStorage.setItem(storageKey,JSON.stringify(db))}
 function uid(){return Date.now().toString(36)+Math.random().toString(36).slice(2,7)}
 function esc(s=''){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}
 function val(v){return esc(v||'')}
-function nav(p){if(isPublicHidden(p))return;if(page===p&&!detailId)return;captureView();hidePreview();detailId=null;page=p;document.querySelectorAll('.navbtn[data-page]').forEach(b=>b.classList.toggle('active',b.dataset.page===p));render()}
-document.querySelectorAll('[data-page]').forEach(b=>b.onclick=()=>nav(b.dataset.page));
-document.getElementById('indexMenu').onclick=()=>{const choices=keys.filter(k=>!isPublicHidden(k)&&!['home','characters','updates','events','special'].includes(k));showIndexMenu(choices)};
-function showIndexMenu(list){const html=list.filter(k=>!isPublicHidden(k)).map(k=>`<button class="homecard" onclick="nav('${k}');closeIndex()" style="min-height:55px;padding:10px">${sections[k]}</button>`).join('');openModal('索引導覽',`<div class="homegrid">${html}</div>`,()=>{}) ;document.getElementById('saveModal').classList.add('hidden')}
-function closeIndex(){closeModal()}
+const homeGroups=[['floors','endings'],['characters','unique'],['items','craft','enchantAffixes','statuses'],['gameEvents','quests'],['monsters','monsterAffixes'],['updates','tutorial'],['abilities','combatSkills','characterSkills']];
+const indexOrder=['characters','floors','gameEvents','endings','quests','unique','items','statuses','craft','enchantAffixes','monsters','monsterAffixes','updates','tutorial','abilities','combatSkills','characterSkills'];
+const indexLabels={home:'HOME',characters:'角色介紹',floors:'樓層',gameEvents:'事件',endings:'安頓',quests:'任務',unique:'角色局內',items:'道具與裝備',statuses:'狀態',craft:'合成與強化',enchantAffixes:'附魔',monsters:'怪物',monsterAffixes:'怪物詞',updates:'遊戲更新',tutorial:'新手教學',abilities:'能力',combatSkills:'戰鬥能力',characterSkills:'角色技能'};
+const shortcutKey='backrooms_public_shortcuts_v1', defaultShortcuts=['home','characters','floors','gameEvents','updates'];
+const indexLabel=k=>indexLabels[k]||sections[k]||k;
+const validShortcut=k=>k==='home'||keys.includes(k);
+function orderedIndexes(){return [...new Set([...indexOrder,...keys])].filter(k=>keys.includes(k)&&!isPublicHidden(k))}
+function visibleHomeGroups(){const set=new Set(homeGroups.flat()),rows=homeGroups.map(g=>g.filter(k=>keys.includes(k)&&!isPublicHidden(k))).filter(g=>g.length);const other=keys.filter(k=>!set.has(k)&&!isPublicHidden(k));for(let i=0;i<other.length;i+=4)rows.push(other.slice(i,i+4));return rows}
+function readShortcuts(){try{const a=JSON.parse(localStorage.getItem(shortcutKey));if(Array.isArray(a))return [...new Set(a.filter(validShortcut))]}catch{}return [...defaultShortcuts]}
+let shortcuts=readShortcuts(),removeTarget=null,shortcutSignature='',indexSignature='';
+function saveShortcuts(){try{localStorage.setItem(shortcutKey,JSON.stringify(shortcuts))}catch{}}
+function addShortcut(k){if(!validShortcut(k)||isPublicHidden(k)||shortcuts.includes(k))return;shortcuts.push(k);saveShortcuts();removeTarget=null;syncNavigation();refreshShortcutMenu()}
+function removeShortcut(k){shortcuts=shortcuts.filter(x=>x!==k);saveShortcuts();removeTarget=null;syncNavigation();refreshShortcutMenu()}
+function visibleShortcuts(){return shortcuts.filter(k=>!isPublicHidden(k))}
+function shortcutHTML(){return visibleShortcuts().map(k=>`<span class="shortcut-item"><button type="button" class="navbtn ${page===k?'active':''}" data-page="${esc(k)}" aria-current="${page===k?'page':'false'}" onclick="nav(this.dataset.page)">${esc(indexLabel(k))}</button>${removeTarget===k?`<button type="button" class="shortcut-remove" aria-label="移除 ${esc(indexLabel(k))}" onclick="removeShortcut('${k}')">×</button>`:''}</span>`).join('')}
+function syncNavigation(){
+ const bar=document.getElementById('shortcutBar'),idx=document.getElementById('indexDropdown');
+ const a=JSON.stringify([visibleShortcuts(),page,removeTarget]);if(bar&&a!==shortcutSignature){bar.innerHTML=shortcutHTML();shortcutSignature=a}
+ const order=orderedIndexes(),b=JSON.stringify([order,page]);if(idx&&b!==indexSignature){idx.innerHTML=order.map(k=>`<button type="button" class="navbtn ${page===k?'active':''}" aria-current="${page===k?'page':'false'}" data-page="${esc(k)}" onclick="nav(this.dataset.page)">${esc(indexLabel(k))}</button>`).join('');indexSignature=b}
+ const menu=document.getElementById('shortcutMenu');if(menu&&!menu.hidden)refreshShortcutMenu();
+}
+function closeNavigationMenus(){const index=document.getElementById('indexDropdown'),short=document.getElementById('shortcutMenu');if(index)index.hidden=true;if(short)short.hidden=true;document.getElementById('indexMenu')?.setAttribute('aria-expanded','false');document.getElementById('shortcutManage')?.setAttribute('aria-expanded','false');if(removeTarget!==null){removeTarget=null;syncNavigation()}}
+function toggleIndex(){const el=document.getElementById('indexDropdown'),wasOpen=!el.hidden;closeNavigationMenus();if(!wasOpen){el.hidden=false;document.getElementById('indexMenu').setAttribute('aria-expanded','true');syncNavigation()}}
+function shortcutMenuHTML(){const candidates=['home',...orderedIndexes()].filter(k=>!shortcuts.includes(k));return `<div class="shortcut-menu-head"><b>新增快捷項目</b><button type="button" class="small" onclick="closeNavigationMenus()" aria-label="關閉">×</button></div><div class="shortcut-add-list">${candidates.length?candidates.map(k=>`<button type="button" onclick="addShortcut('${k}')">${esc(indexLabel(k))} ＋</button>`).join(''):'<span class="hint">已加入所有可用索引</span>'}</div><div class="shortcut-menu-head"><b>移除快捷項目</b></div><div class="shortcut-add-list">${visibleShortcuts().length?visibleShortcuts().map(k=>`<button type="button" onclick="removeShortcut('${k}')" aria-label="移除 ${esc(indexLabel(k))}">${esc(indexLabel(k))} ×</button>`).join(''):'<span class="hint">目前沒有快捷項目</span>'}</div>`}
+function refreshShortcutMenu(){const m=document.getElementById('shortcutMenu');if(m&&!m.hidden)m.innerHTML=shortcutMenuHTML()}
+function openShortcutMenu(){closeNavigationMenus();const m=document.getElementById('shortcutMenu');m.hidden=false;document.getElementById('shortcutManage').setAttribute('aria-expanded','true');refreshShortcutMenu()}
+function toggleShortcutMenu(){const m=document.getElementById('shortcutMenu');if(m.hidden)openShortcutMenu();else closeNavigationMenus()}
+document.getElementById('shortcutBar').addEventListener('contextmenu',e=>{e.preventDefault();const b=e.target.closest('[data-page]');if(b&&visibleShortcuts().includes(b.dataset.page)){closeNavigationMenus();removeTarget=b.dataset.page;syncNavigation()}else openShortcutMenu()});
+document.getElementById('publicHeader').addEventListener('contextmenu',e=>{if(e.target===e.currentTarget){e.preventDefault();openShortcutMenu()}});
+document.addEventListener('click',e=>{if(!e.target.closest?.('#shortcutBar,#shortcutManage,#shortcutMenu,#indexRail'))closeNavigationMenus()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeNavigationMenus()});
+function setupHeaderHeight(){const h=document.getElementById('publicHeader');if(!h||!document.documentElement?.style)return;const update=()=>document.documentElement.style.setProperty('--public-header-height',h.getBoundingClientRect().height+'px');update();if(typeof ResizeObserver!=='undefined')new ResizeObserver(update).observe(h);else window.addEventListener('resize',update)}
+document.addEventListener('DOMContentLoaded',setupHeaderHeight);
+
+function nav(p){if(!validShortcut(p)||isPublicHidden(p))return;closeNavigationMenus();if(page===p&&!detailId)return;captureView();hidePreview();detailId=null;page=p;render()}
 function render(){currentRecords=[];if(isPublicHidden(page)){page='home';detailId=null;}const root=document.getElementById('app');if(page==='home'){root.innerHTML=homeHTML();return}
  if(detailId){const x=byId(page,detailId);if(x){root.innerHTML=`<div class="pagehead"><button onclick="nav('${page}')">← 返回${sections[page]}</button></div>${detailHTML(page,x)}`;return;}detailId=null;}
  const title=sections[page]||'首頁';if(page==='items'){const a=viewState.get(page);itemKind=a?.kind||'全部';activeFilters=new Set(a?.filters||[]);}
@@ -61,7 +94,7 @@ function render(){currentRecords=[];if(isPublicHidden(page)){page='home';detailI
  ${page==='items'?itemFilters():page==='characters'?characterFilters():page==='statuses'?statusFilters():page==='floors'?floorFilters():page==='mechanisms'?mechanismFilters():extraSearch(page)}<div id="entries"></div>`;
  restoreView();renderEntries(true);const saved=viewState.get(page);if(saved)window.scrollTo(0,saved.scroll);
 }
-function homeHTML(){return `<div class="pagehead"><div><div class="eyebrow">WELCOME TO THE DATABASE</div><h1>狐霖的後室資料彙整 <small>v2.0.14</small></h1><p class="muted">記錄樓層、物品、怪物、任務與角色資訊。公開資料由管理者更新，重新整理即可取得最新內容。</p></div><div class="toolbar"><button onclick="loadPublic()">重新讀取資料</button></div></div><div class="notice" id="publicStatus"></div><div class="homegrid">${keys.filter(k=>!isPublicHidden(k)).map(k=>`<button class="homecard" onclick="nav('${k}')"><span class="count">${db[k].length} 筆紀錄</span><strong>${sections[k]}</strong><span>查看已建立內容 →</span></button>`).join('')}</div><div class="panel" style="margin-top:18px"><h3>資料概況</h3><div class="stats">${keys.filter(k=>!isPublicHidden(k)).map(k=>`<div class="stat">${sections[k]} <b>${db[k].length}</b></div>`).join('')}</div></div>`}
+function homeHTML(){return `<div class="pagehead"><div><div class="eyebrow">WELCOME TO THE DATABASE</div><h1>狐霖的後室資料彙整 <small>v2.0.15</small></h1><p class="muted">記錄樓層、物品、怪物、任務與角色資訊。公開資料由管理者更新，重新整理即可取得最新內容。</p></div><div class="toolbar"><button onclick="loadPublic()">重新讀取資料</button></div></div><div class="notice" id="publicStatus"></div><div class="home-groups">${visibleHomeGroups().map(row=>`<div class="home-row">${row.map(k=>`<button class="homecard" onclick="nav('${k}')"><span class="count">${db[k].length} 筆紀錄</span><strong>${esc(indexLabel(k))}</strong><span>查看已建立內容 →</span></button>`).join('')}</div>`).join('')}</div><div class="panel" style="margin-top:18px"><h3>資料概況</h3><div class="stats">${keys.filter(k=>!isPublicHidden(k)).map(k=>`<div class="stat">${sections[k]} <b>${db[k].length}</b></div>`).join('')}</div></div>`}
 const itemTagGroups={'道具':['補飢餓','補口渴','補體力','補理智','消耗品','彈藥','合成材料','強化材料','角色專屬','事件或其他特殊道具'],'裝備':['力量','敏捷','體質','感知','智力','魅力','合成材料','免疫狀態','逃跑','頭部','身體','手部','腳部','飾品','背包','腰包','斗篷'],'武器':['力量','敏捷','體質','感知','智力','魅力','合成材料','單手','雙手','近戰武器','遠程武器']};
 function filterTags(){return (itemTagGroups[itemKind]||[]).map(x=>`<button class="tagbtn ${activeFilters.has(x)?'on':''}" onclick="toggleFilter('${x}')">${x}</button>`).join('')}
 function changeItemKind(v){itemKind=v;activeFilters.clear();document.getElementById('itemTags').innerHTML=filterTags();renderEntries()}
@@ -130,6 +163,33 @@ function toggleUpdateDetail(button){
  more.hidden=!more.hidden;button.setAttribute('aria-expanded',String(!more.hidden));button.textContent=more.hidden?'展開全文':'收起';
 }
 
+// Respect explicit IDs and exact names. Unresolved legacy text is retained, never used to invent a relationship.
+function collectCharacterSkillRefs(value,types){
+ const raw=Array.isArray(value)?value.join('\n'):String(value??''),refs=[],notes=[],seen=new Set();
+ function add(type,x){const key=type+':'+x.id;if(!seen.has(key)){seen.add(key);refs.push({type,x})}}
+ function plain(text){for(const part of text.split(/[\r\n、，,;；]+/)){const name=part.trim();if(!name)continue;const exact=types.flatMap(type=>lookup(type,'trimName',name).map(x=>({type,x})));if(exact.length===1)add(exact[0].type,exact[0].x);else notes.push(name)}}
+ let pos=0;for(const m of raw.matchAll(/\[\[([a-zA-Z]+):([^|\]]+)\|([^\]]*)\]\]/g)){plain(raw.slice(pos,m.index));const x=types.includes(m[1])&&byId(m[1],m[2]);if(x)add(m[1],x);else notes.push(m[0]);pos=m.index+m[0].length}plain(raw.slice(pos));return {refs,notes}
+}
+function skillStatsHTML(x){return sixFields.filter(([k])=>Number.isFinite(Number(x[k]))&&Number(x[k])!==0).map(([k,label])=>esc(label)+' '+(Number(x[k])>0?'+':'')+esc(x[k])).join('　')}
+function characterSkillEffectHTML(x,type){const stats=skillStatsHTML(x);return (stats?`<div class="skill-stat">${stats}</div>`:'')+(type==='characterSkills'?[x.skillType?`<span class="pill">${esc(x.skillType)}</span>`:'',x.cooldown!=null&&String(x.cooldown).trim()?`<div class="skill-effect"><b>冷卻時間：</b>${rich(x.cooldown)}</div>`:'',x.trigger!=null&&String(x.trigger).trim()?`<div class="skill-effect"><b>觸發條件：</b>${rich(x.trigger)}</div>`:''].join(''):'')+`<div class="skill-effect">${rich(x.effect)||'—'}</div>`}
+function skillReferenceHTML(type,x){return `<div class="character-skill-row"><div class="skill-name">${refButton(type,x)}</div>${characterSkillEffectHTML(x,type)}</div>`}
+function characterSkillGroupsHTML(c){return memoRecord('characterSkillGroupsHTML',c,()=>{
+ const {refs,notes}=collectCharacterSkillRefs(c.characterSkills,['abilities','combatSkills','characterSkills']);
+ const grouped=new Set(),groups=[];
+ for(const {x:a} of refs.filter(r=>r.type==='abilities')){
+  const related=collectCharacterSkillRefs(a.skillText,['combatSkills']);for(const r of related.refs)grouped.add(String(r.x.id));
+  groups.push(`<section class="character-ability-group"><div class="skill-name ability-name">${refButton('abilities',a)}</div>${characterSkillEffectHTML(a,'abilities')}${related.refs.length||related.notes.length?`<div class="character-combat-group">${related.refs.map(r=>skillReferenceHTML('combatSkills',r.x)).join('')}${related.notes.map(n=>`<div class="skill-effect">${rich(n)}</div>`).join('')}</div>`:''}</section>`);
+ }
+ const independent=refs.filter(r=>r.type==='combatSkills'&&!grouped.has(String(r.x.id))||r.type==='characterSkills');
+ // The independent-skill index also carries an explicit owner field.
+ const owners=relationIndex('characterSkillOwners',()=>db.characterSkills.flatMap(x=>collectCharacterSkillRefs(x.owners,['characters']).refs.map(r=>[String(r.x.id),x])));
+ const ownIds=new Set(independent.filter(r=>r.type==='characterSkills').map(r=>String(r.x.id)));
+ for(const x of owners.get(String(c.id))||[])if(!ownIds.has(String(x.id))){ownIds.add(String(x.id));independent.push({type:'characterSkills',x})}
+ if(independent.length)groups.push(`<section class="character-ability-group"><h4>獨立角色技能／戰鬥能力</h4>${independent.map(r=>skillReferenceHTML(r.type,r.x)).join('')}</section>`);
+ if(notes.length)groups.push(`<div class="skill-effect">${notes.map(n=>rich(n)).join('<br>')}</div>`);
+ return `<div class="info-box wide"><h3>角色技能</h3>${groups.join('')||'—'}</div>`;
+})}
+
 function entryHTML(type,x){const actions='';
  if(type==='tutorial')return tutorialView(x);
  if(type==='endings')return endingView(x);
@@ -140,7 +200,7 @@ function entryHTML(type,x){const actions='';
  if(type==='quests')return `<article class="entry" id="quests-${val(x.id)}"><div class="entry-head"><h2>${val(x.name)}</h2>${actions}</div><div class="entry-grid">${box('完成條件',linkify(x.conditions),false,true)}${box('目標樓層',questTargetFloorView(x),false,true)}${box('需要回報任務',x.reportRequired?'是':'否')}${box('接取樓層',floorLink(x.source),false,true)}${box('獎勵',linkedList(x.rewards,'items'),false,true)}${box('相關任務事件',questEventLinks(x),true,true)}${questUniqueBox(x)}${box('詳細資訊',x.detail,true)}</div></article>`;
  if(type==='unique')return `<article class="entry" id="unique-${val(x.id)}"><div class="entry-head"><div><h2>${esc(uniqueDisplayName(x))}</h2>${uniqueItemTags(x).map(t=>`<span class="pill">${esc(t)}</span>`).join('')}</div>${actions}</div><div class="entry-grid">${box('專屬角色',characterLink(x),false,true)}${box('出處',floorLink(x.source),false,true)}${uniqueQuestBox(x)}${String(x.effect??'').trim()?box('效果',x.effect,true):''}</div></article>`;
  if(type==='craft')return `<article class="entry"><div class="entry-head"><h2>${val(x.name)}</h2>${actions}</div><div class="entry-grid">${box('類型',val(x.craftType),false,true)}${box('材料／合成表',recipeView(x),true,true)}${box('結果',autoNames(lines(x.result).join('、'),'items'),false,true)}${box('詳細資訊',x.detail,true)}</div></article>`;
- if(type==='characters')return `<article class="entry" id="characters-${val(x.id)}"><div class="entry-head"><div><h2>${val(x.name)}</h2><div class="muted">角色別稱：${val(x.alias)||'—'}</div><span class="pill">${val(x.race)}</span></div>${actions}</div><div class="stats">${['力量','敏捷','體質','感知','智力','魅力'].map(s=>`<div class="stat">${s} <b>${val(x.stats?.[s]||'—')}</b></div>`).join('')}</div><div class="info-box" style="margin-top:12px"><h3>詳細內容</h3><p>${rich(x.detail)}</p></div><div class="entry-grid" style="margin-top:12px">${box('初始道具',autoNames(x.initialItems,'items'),true,true)}${box('角色技能',autoNames(x.characterSkills,'characterSkills'),true,true)}${characterEventSections(x)}${box('角色專屬道具',characterItems(x),false,true)}</div></article>`;
+ if(type==='characters')return `<article class="entry" id="characters-${val(x.id)}"><div class="entry-head"><div><h2>${val(x.name)}</h2><div class="muted">角色別稱：${val(x.alias)||'—'}</div><span class="pill">${val(x.race)}</span></div>${actions}</div><div class="stats">${['力量','敏捷','體質','感知','智力','魅力'].map(s=>`<div class="stat">${s} <b>${val(x.stats?.[s]||'—')}</b></div>`).join('')}</div><div class="info-box" style="margin-top:12px"><h3>詳細內容</h3><p>${rich(x.detail)}</p></div><div class="entry-grid" style="margin-top:12px">${box('初始道具',autoNames(x.initialItems,'items'),true,true)}${characterSkillGroupsHTML(x)}${characterEventSections(x)}${box('角色專屬道具',characterItems(x),false,true)}</div></article>`;
  if(type==='gameEvents')return `<article class="entry" id="gameEvents-${val(x.id)}"><div class="entry-head"><h2>${val(x.name)}</h2>${actions}</div>${box('觸發名稱',isGlobalOption(x)?'任意事件選項':x.triggerName)}${box('觸發樓層',eventFloorView(x),true,true)}${eventTagsHTML(x)}${eventCharacterBox(x)}${eventEndingBox(x)}${box('詳細介紹',x.detail)}${eventOptionsView(x)}${box('相關樓層出入口',eventRoutes(x),true,true)}${(x.questIds||[]).length?box('相關任務',eventQuestLinks(x),true,true):''}</article>`;
  if(type==='abilities')return `<article class="entry"><div class="entry-head"><div><h2>${val(x.name)}</h2>${abilityTagsHTML(x)}</div>${actions}</div><div class="entry-grid">${box('六維屬性',sixFields.filter(([k])=>Number(x[k])!==0&&Number.isFinite(Number(x[k]))).map(([k,label])=>label+'：'+esc(x[k])).join('　'),true,true)}${box('效果',x.effect,true)}${(String(x.skillText||'').trim()?box('戰鬥技能',autoNames(x.skillText,'combatSkills'),true,true):'')}</div></article>`;
  if(type==='characterSkills')return `<article class="entry"><div class="entry-head"><div><h2>${val(x.name)}</h2><span class="pill">${val(x.skillType)}</span></div>${actions}</div><div class="entry-grid">${box('對應角色',autoNames(x.owners,'characters'),true,true)}${box('冷卻時間',x.cooldown)}${x.skillType==='被動'?box('觸發方式',x.trigger):''}${box('效果',x.effect,true)}</div></article>`;
@@ -624,7 +684,7 @@ async function refreshPublic(){
   setStatus('公開資料已確認為最新：'+new Date(checkedAt).toLocaleString('zh-TW'));const saved=await cacheOp('readwrite',validCache);if(!saved)setStatus(publicStatus+'（本機快取不可用）');
  }catch(e){console.warn(e);setStatus(validCache?'GitHub 更新確認失敗，目前保留上一份有效資料（上次確認：'+new Date(validCache.checkedAt||0).toLocaleString('zh-TW')+'）。可手動重試。':'無法讀取公開資料，請確認 database.json 已上傳後重試。'+(location.protocol==='file:'?' 請透過網站網址開啟。':''))}
 }
-const originalRender=render;render=function(){originalRender();updatePublicStatus();};
+const originalRender=render;render=function(){originalRender();syncNavigation();updatePublicStatus();};
 function eventRaceOptions(){return [...new Set(db.characters.map(c=>String(c.race??'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-TW'))}
 function toggleEventCharacterFilter(button){const panel=filterElement('eventCharacterFilters'),enabled=panel.hidden;panel.hidden=!enabled;button.setAttribute('aria-expanded',String(enabled));button.classList.toggle('on',enabled);button.textContent=enabled?'角色篩選：開啟':'角色篩選';renderEntries()}
 function uniqueFilters(){return `<div class="panel"><div class="filterrow"><input class="search" id="uniqueSearch" placeholder="輸入角色名稱或專屬道具名稱" oninput="scheduleEntries(event)"><select id="uniqueRace" aria-label="種族" onchange="renderEntries()"><option value="">全部</option>${eventRaceOptions().map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join('')}</select></div><div class="filterrow">${['一期專屬','二期專屬','特別專屬道具'].map(t=>`<label class="check"><input type="checkbox" class="uniqueTag" value="${t}" onchange="renderEntries()">${t}</label>`).join('')}</div></div>`}
