@@ -61,15 +61,18 @@ body.index-rail-open{--index-reserve:var(--index-expanded-width)}
  .favorite-panel-footer button{min-width:0;white-space:normal;overflow-wrap:anywhere}
  .favorite-panel-head h2{min-width:0;overflow-wrap:anywhere;font-size:17px}
 }
+.checker-host{flex:1;min-width:0;width:100%;padding:8px;max-width:1600px;margin:0 auto}.checker-actions{text-align:right;margin:0 2px 5px;font-size:12px}.checker-host iframe{display:block;width:100%;height:max(260px,calc(100dvh - var(--public-header-height,70px) - 88px));border:1px solid var(--line);border-radius:10px;background:var(--panel)}
+.home-row .homecard strong{overflow-wrap:anywhere}
+@media(max-width:700px){.checker-host{padding:4px}.checker-host iframe{border-radius:6px}}
 </style></head>
 <body>
 <header class="topbar" id="publicHeader">
  <button type="button" class="brand brand-home" onclick="nav('home')" aria-label="返回首頁">▣ BACKROOMS RPG</button>
  <div id="shortcutBar" class="shortcut-bar" aria-label="快捷工具列"></div>
  <div class="shortcut-tools"><button type="button" id="shortcutManage" class="navbtn" aria-label="管理快捷項目" aria-expanded="false" onclick="toggleShortcutMenu()">＋ 管理快捷</button><div id="shortcutMenu" class="nav-dropdown shortcut-dropdown" hidden></div></div>
- <span class="hint">網頁版 v2.0.17</span><button type="button" id="favoritePanelToggle" aria-label="我的最愛" title="我的最愛" aria-controls="favoritePanel" aria-expanded="false" onclick="toggleFavoritePanel()">☆</button>
+ <span class="hint">網頁版 v2.0.18</span><button type="button" id="favoritePanelToggle" aria-label="我的最愛" title="我的最愛" aria-controls="favoritePanel" aria-expanded="false" onclick="toggleFavoritePanel()">☆</button>
 </header><div id="globalPublicStatus"><span id="globalStatusText" role="status" aria-live="polite"></span><button onclick="loadPublic()">重新讀取資料</button></div>
-<div class="public-shell"><aside id="indexRail" class="index-rail" aria-label="索引側邊欄"><div class="index-rail-head"><strong id="indexRailTitle" hidden>索引</strong><button type="button" class="navbtn index-toggle" id="indexMenu" aria-expanded="false" aria-controls="indexDropdown" aria-label="展開索引" title="展開索引" onclick="toggleIndex()">›</button></div><nav class="index-dropdown" id="indexDropdown" aria-label="完整索引" hidden></nav></aside><main class="wrap" id="app"></main></div><aside id="favoritePanel" class="favorite-panel" aria-label="我的最愛" hidden><div class="favorite-panel-head"><h2>我的最愛 <span id="favoriteCount" class="hint"></span></h2><button type="button" class="small" onclick="setFavoritePanel(false)" aria-label="關閉我的最愛">×</button></div><div id="favoriteList" class="favorite-list"></div><div class="favorite-panel-footer"><button type="button" onclick="exportFavorites()">保存收藏</button><button type="button" onclick="document.getElementById('favoriteImport').click()">匯入收藏</button><input hidden id="favoriteImport" type="file" accept=".json,application/json" onchange="importFavorites(this)"></div></aside><div id="favoriteContext" class="favorite-context" hidden><button type="button" id="favoriteContextAction" onclick="toggleContextFavorite()"></button></div><div id="favoriteNotice" class="favorite-notice" role="status" hidden><span id="favoriteNoticeText"></span><button type="button" class="small" onclick="document.getElementById('favoriteNotice').hidden=true" aria-label="關閉通知">×</button></div>
+<div class="public-shell"><aside id="indexRail" class="index-rail" aria-label="索引側邊欄"><div class="index-rail-head"><strong id="indexRailTitle" hidden>索引</strong><button type="button" class="navbtn index-toggle" id="indexMenu" aria-expanded="false" aria-controls="indexDropdown" aria-label="展開索引" title="展開索引" onclick="toggleIndex()">›</button></div><nav class="index-dropdown" id="indexDropdown" aria-label="完整索引" hidden></nav></aside><main class="wrap" id="app"></main><section class="checker-host" id="checkerHost" hidden aria-label="樓層探索進度檢查器"><div class="checker-actions"><a class="linkref" href="./checker.html" target="_blank" rel="noopener">在獨立頁面開啟檢查器 ↗</a></div></section></div><aside id="favoritePanel" class="favorite-panel" aria-label="我的最愛" hidden><div class="favorite-panel-head"><h2>我的最愛 <span id="favoriteCount" class="hint"></span></h2><button type="button" class="small" onclick="setFavoritePanel(false)" aria-label="關閉我的最愛">×</button></div><div id="favoriteList" class="favorite-list"></div><div class="favorite-panel-footer"><button type="button" onclick="exportFavorites()">保存收藏</button><button type="button" onclick="document.getElementById('favoriteImport').click()">匯入收藏</button><input hidden id="favoriteImport" type="file" accept=".json,application/json" onchange="importFavorites(this)"></div></aside><div id="favoriteContext" class="favorite-context" hidden><button type="button" id="favoriteContextAction" onclick="toggleContextFavorite()"></button></div><div id="favoriteNotice" class="favorite-notice" role="status" hidden><span id="favoriteNoticeText"></span><button type="button" class="small" onclick="document.getElementById('favoriteNotice').hidden=true" aria-label="關閉通知">×</button></div>
 <div class="modalback" id="modalback"><section class="modal"><div class="modalhead"><h2 id="modalTitle">新增資料</h2><button id="closeModal">✕</button></div><div id="modalBody"></div><div class="modalactions"><button id="cancelModal">取消</button><button class="primary" id="saveModal">儲存</button></div></section></div>
 <script>
 const sections={
@@ -89,14 +92,15 @@ function val(v){return esc(v||'')}
 const homeGroups=[['floors','endings'],['characters','unique'],['items','craft','enchantAffixes','statuses'],['gameEvents','quests'],['monsters','monsterAffixes'],['updates','tutorial'],['abilities','combatSkills','characterSkills']];
 const indexOrder=['characters','floors','gameEvents','endings','quests','unique','items','statuses','craft','enchantAffixes','monsters','monsterAffixes','updates','tutorial','abilities','combatSkills','characterSkills'];
 const indexLabels={home:'HOME',characters:'角色介紹',floors:'樓層',gameEvents:'事件',endings:'安頓',quests:'任務',unique:'角色局內',items:'道具與裝備',statuses:'狀態',craft:'合成與強化',enchantAffixes:'附魔',monsters:'怪物',monsterAffixes:'怪物詞',updates:'遊戲更新',tutorial:'新手教學',abilities:'能力',combatSkills:'戰鬥能力',characterSkills:'角色技能'};
-const shortcutKey='backrooms_public_shortcuts_v1', defaultShortcuts=['home','characters','floors','gameEvents','updates'];
-const indexLabel=k=>indexLabels[k]||sections[k]||k;
-const validShortcut=k=>k==='home'||keys.includes(k);
+const shortcutKey='backrooms_public_shortcuts_v1', defaultShortcuts=['home','characters','floors','gameEvents','updates','floorChecker'];
+const checkerPage="floorChecker",checkerLabel="樓層探索進度檢查器";
+const indexLabel=k=>k===checkerPage?checkerLabel:indexLabels[k]||sections[k]||k;
+const validShortcut=k=>k==='home'||k===checkerPage||keys.includes(k);
 function orderedIndexes(){return [...new Set([...indexOrder,...keys])].filter(k=>keys.includes(k)&&!isPublicHidden(k))}
 function visibleHomeGroups(){const set=new Set(homeGroups.flat()),rows=homeGroups.map(g=>g.filter(k=>keys.includes(k)&&!isPublicHidden(k))).filter(g=>g.length);const other=keys.filter(k=>!set.has(k)&&!isPublicHidden(k));for(let i=0;i<other.length;i+=4)rows.push(other.slice(i,i+4));return rows}
-function readShortcuts(){try{const a=JSON.parse(localStorage.getItem(shortcutKey));if(Array.isArray(a))return [...new Set(a.filter(validShortcut))]}catch{}return [...defaultShortcuts]}
+function readShortcuts(){try{const a=JSON.parse(localStorage.getItem(shortcutKey));if(Array.isArray(a)){const result=[...new Set(a.filter(validShortcut))];const migration='backrooms_floor_checker_shortcut_added_v1';if(!localStorage.getItem(migration)){if(!result.includes(checkerPage))result.push(checkerPage);localStorage.setItem(shortcutKey,JSON.stringify(result));localStorage.setItem(migration,'1')}return result}}catch{}return [...defaultShortcuts]}
 let shortcuts=readShortcuts(),removeTarget=null,shortcutSignature='',indexSignature='';
-function saveShortcuts(){try{localStorage.setItem(shortcutKey,JSON.stringify(shortcuts))}catch{}}
+function saveShortcuts(){try{localStorage.setItem(shortcutKey,JSON.stringify(shortcuts));localStorage.setItem('backrooms_floor_checker_shortcut_added_v1','1')}catch{}}
 function addShortcut(k){if(!validShortcut(k)||isPublicHidden(k)||shortcuts.includes(k))return;shortcuts.push(k);saveShortcuts();removeTarget=null;syncNavigation();refreshShortcutMenu()}
 function removeShortcut(k){shortcuts=shortcuts.filter(x=>x!==k);saveShortcuts();removeTarget=null;syncNavigation();refreshShortcutMenu()}
 function visibleShortcuts(){return shortcuts.filter(k=>!isPublicHidden(k))}
@@ -121,7 +125,7 @@ function setIndexRail(open){
  if(indexRailOpen)syncNavigation();
 }
 function toggleIndex(){setIndexRail(!indexRailOpen)}
-function shortcutMenuHTML(){const candidates=['home',...orderedIndexes()].filter(k=>!shortcuts.includes(k));return `<div class="shortcut-menu-head"><b>新增快捷項目</b><button type="button" class="small" onclick="closeNavigationMenus()" aria-label="關閉">×</button></div><div class="shortcut-add-list">${candidates.length?candidates.map(k=>`<button type="button" onclick="addShortcut('${k}')">${esc(indexLabel(k))} ＋</button>`).join(''):'<span class="hint">已加入所有可用索引</span>'}</div><div class="shortcut-menu-head"><b>移除快捷項目</b></div><div class="shortcut-add-list">${visibleShortcuts().length?visibleShortcuts().map(k=>`<button type="button" onclick="removeShortcut('${k}')" aria-label="移除 ${esc(indexLabel(k))}">${esc(indexLabel(k))} ×</button>`).join(''):'<span class="hint">目前沒有快捷項目</span>'}</div>`}
+function shortcutMenuHTML(){const candidates=['home',...orderedIndexes(),checkerPage].filter(k=>!shortcuts.includes(k));return `<div class="shortcut-menu-head"><b>新增快捷項目</b><button type="button" class="small" onclick="closeNavigationMenus()" aria-label="關閉">×</button></div><div class="shortcut-add-list">${candidates.length?candidates.map(k=>`<button type="button" onclick="addShortcut('${k}')">${esc(indexLabel(k))} ＋</button>`).join(''):'<span class="hint">已加入所有可用索引</span>'}</div><div class="shortcut-menu-head"><b>移除快捷項目</b></div><div class="shortcut-add-list">${visibleShortcuts().length?visibleShortcuts().map(k=>`<button type="button" onclick="removeShortcut('${k}')" aria-label="移除 ${esc(indexLabel(k))}">${esc(indexLabel(k))} ×</button>`).join(''):'<span class="hint">目前沒有快捷項目</span>'}</div>`}
 function refreshShortcutMenu(){const m=document.getElementById('shortcutMenu');if(m&&!m.hidden)m.innerHTML=shortcutMenuHTML()}
 function openShortcutMenu(){closeNavigationMenus();const m=document.getElementById('shortcutMenu');m.hidden=false;document.getElementById('shortcutManage').setAttribute('aria-expanded','true');refreshShortcutMenu()}
 function toggleShortcutMenu(){const m=document.getElementById('shortcutMenu');if(m.hidden)openShortcutMenu();else closeNavigationMenus()}
@@ -140,7 +144,7 @@ function render(){currentRecords=[];if(isPublicHidden(page)){page='home';detailI
  ${page==='items'?itemFilters():page==='characters'?characterFilters():page==='statuses'?statusFilters():page==='floors'?floorFilters():page==='mechanisms'?mechanismFilters():extraSearch(page)}<div id="entries"></div>`;
  restoreView();renderEntries(true);const saved=viewState.get(page);if(saved)window.scrollTo(0,saved.scroll);
 }
-function homeHTML(){return `<div class="pagehead"><div><div class="eyebrow">WELCOME TO THE DATABASE</div><h1>狐霖的後室資料彙整 <small>v2.0.17</small></h1><p class="muted">記錄樓層、物品、怪物、任務與角色資訊。公開資料由管理者更新，重新整理即可取得最新內容。</p></div><div class="toolbar"><button onclick="loadPublic()">重新讀取資料</button></div></div><div class="notice" id="publicStatus"></div><div class="home-groups">${visibleHomeGroups().map(row=>`<div class="home-row">${row.map(k=>favoriteIndexCard(k,`<button class="homecard" onclick="nav('${k}')"><span class="count">${db[k].length} 筆紀錄</span><strong>${esc(indexLabel(k))}</strong><span>查看已建立內容 →</span></button>`)).join('')}</div>`).join('')}</div><div class="panel" style="margin-top:18px"><h3>資料概況</h3><div class="stats">${keys.filter(k=>!isPublicHidden(k)).map(k=>`<div class="stat">${sections[k]} <b>${db[k].length}</b></div>`).join('')}</div></div>`}
+function homeHTML(){return `<div class="pagehead"><div><div class="eyebrow">WELCOME TO THE DATABASE</div><h1>狐霖的後室資料彙整 <small>v2.0.18</small></h1><p class="muted">記錄樓層、物品、怪物、任務與角色資訊。公開資料由管理者更新，重新整理即可取得最新內容。</p></div><div class="toolbar"><button onclick="loadPublic()">重新讀取資料</button></div></div><div class="notice" id="publicStatus"></div><div class="home-groups">${visibleHomeGroups().map(row=>`<div class="home-row">${row.map(k=>favoriteIndexCard(k,`<button class="homecard" onclick="nav('${k}')"><span class="count">${db[k].length} 筆紀錄</span><strong>${esc(indexLabel(k))}</strong><span>查看已建立內容 →</span></button>`)).join('')}</div>`).join('')}<div class="home-row"><div class="favorite-home-card"><button type="button" class="homecard" onclick="nav('floorChecker')"><span class="count">實用工具</span><strong>樓層探索進度檢查器</strong><span>開啟檢查器 →</span></button></div></div></div><div class="panel" style="margin-top:18px"><h3>資料概況</h3><div class="stats">${keys.filter(k=>!isPublicHidden(k)).map(k=>`<div class="stat">${sections[k]} <b>${db[k].length}</b></div>`).join('')}</div></div>`}
 const itemTagGroups={'道具':['補飢餓','補口渴','補體力','補理智','消耗品','彈藥','合成材料','強化材料','角色專屬','事件或其他特殊道具'],'裝備':['力量','敏捷','體質','感知','智力','魅力','合成材料','免疫狀態','逃跑','頭部','身體','手部','腳部','飾品','背包','腰包','斗篷'],'武器':['力量','敏捷','體質','感知','智力','魅力','合成材料','單手','雙手','近戰武器','遠程武器']};
 function filterTags(){return (itemTagGroups[itemKind]||[]).map(x=>`<button class="tagbtn ${activeFilters.has(x)?'on':''}" onclick="toggleFilter('${x}')">${x}</button>`).join('')}
 function changeItemKind(v){itemKind=v;activeFilters.clear();document.getElementById('itemTags').innerHTML=filterTags();renderEntries()}
@@ -174,7 +178,7 @@ function pageBatch(n){const target=document.getElementById('entries');if(!target
 function scheduleEntries(e){if(e?.isComposing)return;listOffset=0;clearTimeout(searchTimer);const p=page;searchTimer=setTimeout(()=>{if(page===p&&!detailId)renderEntries()},200)}
 function scheduleRouteFilter(input,e){if(e?.isComposing)return;clearTimeout(input._routeTimer);input._routeTimer=setTimeout(()=>{if(input.isConnected)filterRoutes(input)},200)}
 const PAGE_SIZE=24,viewState=new Map();let listOffset=0,currentRecords=[],searchTimer;
-function captureView(){clearTimeout(searchTimer);if(page==='home'||detailId)return;const root=document.getElementById('app');if(!root?.querySelectorAll)return;
+function captureView(){clearTimeout(searchTimer);if(page==='home'||page===checkerPage||detailId)return;const root=document.getElementById('app');if(!root?.querySelectorAll)return;
  const values={};for(const e of root.querySelectorAll('input,select')){const k=e.id||e.className+':'+e.value;values[k]=e.type==='checkbox'?e.checked:e.value}
  viewState.set(page,{values,offset:listOffset,scroll:window.scrollY||0,kind:itemKind,filters:[...activeFilters],exclusive:exclusiveItemsVisible(),character:document.getElementById('eventCharacterToggle')?.getAttribute('aria-expanded')==='true',status:document.querySelector?.('#statusFilters .on')?.dataset.status});
 }
@@ -730,7 +734,23 @@ async function refreshPublic(){
   favoriteVerified=true;reconcileFavorites();setStatus('公開資料已確認為最新：'+new Date(checkedAt).toLocaleString('zh-TW'));const saved=await cacheOp('readwrite',validCache);if(!saved)setStatus(publicStatus+'（本機快取不可用）');
  }catch(e){console.warn(e);setStatus(validCache?'GitHub 更新確認失敗，目前保留上一份有效資料（上次確認：'+new Date(validCache.checkedAt||0).toLocaleString('zh-TW')+'）。可手動重試。':'無法讀取公開資料，請確認 database.json 已上傳後重試。'+(location.protocol==='file:'?' 請透過網站網址開啟。':''))}
 }
-const originalRender=render;render=function(){originalRender();syncNavigation();updatePublicStatus();syncFavoritePanel();};
+let checkerFrame=null;
+function showChecker(){
+ const host=document.getElementById('checkerHost');if(checkerFrame)return;
+ checkerFrame=document.createElement('iframe');checkerFrame.title=checkerLabel;
+ checkerFrame.setAttribute('allow','clipboard-write');
+ checkerFrame.src='./checker.html';
+ host.appendChild(checkerFrame);
+}
+function refreshCheckerIfReady(){
+ try{checkerFrame?.contentWindow?.loadLatestFloors?.()}catch(e){console.warn('樓層檢查器無法重新讀取資料',e)}
+}
+const originalRender=render;render=function(){
+ const tool=page===checkerPage,host=document.getElementById('checkerHost'),app=document.getElementById('app');const entering=tool&&host.hidden;
+ host.hidden=!tool;app.hidden=tool;
+ if(tool){const existed=!!checkerFrame;showChecker();if(entering){window.scrollTo(0,0);if(existed)refreshCheckerIfReady()}}else originalRender();
+ syncNavigation();updatePublicStatus();syncFavoritePanel();
+};
 function eventRaceOptions(){return [...new Set(db.characters.map(c=>String(c.race??'').trim()).filter(Boolean))].sort((a,b)=>a.localeCompare(b,'zh-TW'))}
 function toggleEventCharacterFilter(button){const panel=filterElement('eventCharacterFilters'),enabled=panel.hidden;panel.hidden=!enabled;button.setAttribute('aria-expanded',String(enabled));button.classList.toggle('on',enabled);button.textContent=enabled?'角色篩選：開啟':'角色篩選';renderEntries()}
 function uniqueFilters(){return `<div class="panel"><div class="filterrow"><input class="search" id="uniqueSearch" placeholder="輸入角色名稱或專屬道具名稱" oninput="scheduleEntries(event)"><select id="uniqueRace" aria-label="種族" onchange="renderEntries()"><option value="">全部</option>${eventRaceOptions().map(r=>`<option value="${esc(r)}">${esc(r)}</option>`).join('')}</select></div><div class="filterrow">${['一期專屬','二期專屬','特別專屬道具'].map(t=>`<label class="check"><input type="checkbox" class="uniqueTag" value="${t}" onchange="renderEntries()">${t}</label>`).join('')}</div></div>`}
